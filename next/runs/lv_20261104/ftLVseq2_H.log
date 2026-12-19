@@ -1,0 +1,94 @@
+[18:54:05] run dir D:\wnn_connectome_starterpack\next\runs\ftLVseq2_H_20261104_185405  device cuda
+[18:54:05] init runs\D_LVpre_s42_20261104_165817\checkpoints\epoch005.pt md5 8f43efe9193e format next+level weights ema epoch 5 stored best_val_wp 0.6732457015815818 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[18:54:05] level sequence model: learned transitions, lambda_seq 1.0; optimizer starts fresh
+[18:54:05] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[18:54:05] base cache for comparison: None
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\nn\modules\module.py:1329: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  return t.to(
+[18:54:08] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=373,118 loaded_state=False
+[level-seq] mean filter NLL over the last 100 chunks: 5.4564
+[level-seq] mean filter NLL over the last 100 chunks: 4.7303
+[level-seq] mean filter NLL over the last 100 chunks: 4.1088
+[level-seq] mean filter NLL over the last 100 chunks: 3.3684
+[18:55:00] epoch 1/6 batch 20/51 loss 5.49125 (level 1.01688 corr 0.3892) lr 9.99e-05 2.60s/batch gpu 2.63GB rss 3.81GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.1586
+[level-seq] mean filter NLL over the last 100 chunks: 3.2932
+[level-seq] mean filter NLL over the last 100 chunks: 3.3713
+[level-seq] mean filter NLL over the last 100 chunks: 3.0539
+[18:56:15] epoch 1/6 batch 40/51 loss 4.90891 (level 1.03169 corr 0.3974) lr 9.83e-05 3.18s/batch gpu 2.63GB rss 3.82GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.3552
+[level-seq] mean filter NLL over the last 100 chunks: 3.2232
+[18:57:32] epoch 1/6 batch 51/51 loss 4.78012 (level 1.02335 corr 0.3944) lr 9.65e-05 4.00s/batch gpu 2.63GB rss 2.87GB
+[18:57:42] epoch 1 eval (256 seqs, EMA): WP 0.673255 (t0 0.657228 t1 0.689281)
+[level-seq] mean filter NLL over the last 100 chunks: 3.2390
+[level-seq] mean filter NLL over the last 100 chunks: 3.0287
+[level-seq] mean filter NLL over the last 100 chunks: 3.1294
+[level-seq] mean filter NLL over the last 100 chunks: 3.2007
+[18:58:35] epoch 2/6 batch 20/51 loss 4.21910 (level 1.00415 corr 0.3889) lr 9.15e-05 2.64s/batch gpu 2.63GB rss 3.86GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.1449
+[level-seq] mean filter NLL over the last 100 chunks: 3.0916
+[level-seq] mean filter NLL over the last 100 chunks: 3.0364
+[level-seq] mean filter NLL over the last 100 chunks: 3.2006
+[18:59:25] epoch 2/6 batch 40/51 loss 4.20176 (level 1.01161 corr 0.3892) lr 8.47e-05 2.57s/batch gpu 2.63GB rss 3.87GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.0712
+[level-seq] mean filter NLL over the last 100 chunks: 3.3479
+[18:59:51] epoch 2/6 batch 51/51 loss 4.22676 (level 1.01197 corr 0.3890) lr 8.03e-05 2.53s/batch gpu 2.63GB rss 2.92GB
+[18:59:57] epoch 2 eval (256 seqs, EMA): WP 0.676719 (t0 0.661542 t1 0.691895)
+[level-seq] mean filter NLL over the last 100 chunks: 3.1961
+[level-seq] mean filter NLL over the last 100 chunks: 3.0867
+[level-seq] mean filter NLL over the last 100 chunks: 2.9623
+[level-seq] mean filter NLL over the last 100 chunks: 3.1703
+[19:00:47] epoch 3/6 batch 20/51 loss 4.16336 (level 1.01290 corr 0.3830) lr 7.13e-05 2.51s/batch gpu 2.63GB rss 3.87GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.2436
+[level-seq] mean filter NLL over the last 100 chunks: 3.3198
+[level-seq] mean filter NLL over the last 100 chunks: 3.1400
+[level-seq] mean filter NLL over the last 100 chunks: 3.1376
+[19:01:36] epoch 3/6 batch 40/51 loss 4.20997 (level 1.00643 corr 0.3825) lr 6.13e-05 2.50s/batch gpu 2.63GB rss 3.87GB
+[level-seq] mean filter NLL over the last 100 chunks: 2.9143
+[level-seq] mean filter NLL over the last 100 chunks: 3.0519
+[19:02:03] epoch 3/6 batch 51/51 loss 4.18464 (level 0.99987 corr 0.3843) lr 5.56e-05 2.47s/batch gpu 2.63GB rss 2.93GB
+[19:02:08] epoch 3 eval (256 seqs, EMA): WP 0.678060 (t0 0.663882 t1 0.692237)
+[level-seq] mean filter NLL over the last 100 chunks: 3.3447
+[level-seq] mean filter NLL over the last 100 chunks: 3.2740
+[level-seq] mean filter NLL over the last 100 chunks: 3.2283
+[level-seq] mean filter NLL over the last 100 chunks: 3.1165
+[19:02:58] epoch 4/6 batch 20/51 loss 4.23980 (level 0.98769 corr 0.3802) lr 4.51e-05 2.51s/batch gpu 2.63GB rss 3.87GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.0812
+[level-seq] mean filter NLL over the last 100 chunks: 3.1309
+[level-seq] mean filter NLL over the last 100 chunks: 2.9486
+[level-seq] mean filter NLL over the last 100 chunks: 2.9788
+[19:03:48] epoch 4/6 batch 40/51 loss 4.18114 (level 0.99426 corr 0.3813) lr 3.50e-05 2.50s/batch gpu 2.63GB rss 3.68GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.1638
+[level-seq] mean filter NLL over the last 100 chunks: 3.0858
+[19:04:15] epoch 4/6 batch 51/51 loss 4.15888 (level 0.99377 corr 0.3818) lr 2.97e-05 2.48s/batch gpu 2.63GB rss 2.73GB
+[19:04:20] epoch 4 eval (256 seqs, EMA): WP 0.677875 (t0 0.663687 t1 0.692063)
+[level-seq] mean filter NLL over the last 100 chunks: 2.8748
+[level-seq] mean filter NLL over the last 100 chunks: 3.1476
+[level-seq] mean filter NLL over the last 100 chunks: 3.0854
+[level-seq] mean filter NLL over the last 100 chunks: 3.1363
+[19:05:10] epoch 5/6 batch 20/51 loss 4.14123 (level 0.99971 corr 0.3820) lr 2.09e-05 2.50s/batch gpu 2.63GB rss 3.68GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.0111
+[level-seq] mean filter NLL over the last 100 chunks: 3.0662
+[level-seq] mean filter NLL over the last 100 chunks: 3.2159
+[level-seq] mean filter NLL over the last 100 chunks: 3.0567
+[19:06:00] epoch 5/6 batch 40/51 loss 4.14675 (level 0.99831 corr 0.3829) lr 1.36e-05 2.49s/batch gpu 2.63GB rss 3.68GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.1237
+[level-seq] mean filter NLL over the last 100 chunks: 3.1089
+[level-seq] mean filter NLL over the last 100 chunks: 3.1244
+[19:06:26] epoch 5/6 batch 51/51 loss 4.14786 (level 0.99007 corr 0.3801) lr 1.02e-05 2.47s/batch gpu 2.63GB rss 2.74GB
+[19:06:31] epoch 5 eval (256 seqs, EMA): WP 0.678412 (t0 0.664251 t1 0.692573)
+[level-seq] mean filter NLL over the last 100 chunks: 3.1003
+[level-seq] mean filter NLL over the last 100 chunks: 3.0841
+[level-seq] mean filter NLL over the last 100 chunks: 3.1414
+[level-seq] mean filter NLL over the last 100 chunks: 3.0961
+[19:07:21] epoch 6/6 batch 20/51 loss 4.13713 (level 0.97572 corr 0.3729) lr 5.73e-06 2.51s/batch gpu 2.63GB rss 3.68GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.1352
+[level-seq] mean filter NLL over the last 100 chunks: 3.2544
+[level-seq] mean filter NLL over the last 100 chunks: 3.0680
+[level-seq] mean filter NLL over the last 100 chunks: 3.1021
+[19:08:15] epoch 6/6 batch 40/51 loss 4.15918 (level 0.98051 corr 0.3732) lr 3.35e-06 2.58s/batch gpu 2.63GB rss 3.68GB
+[level-seq] mean filter NLL over the last 100 chunks: 3.0878
+[level-seq] mean filter NLL over the last 100 chunks: 2.9193
+[19:08:41] epoch 6/6 batch 51/51 loss 4.14152 (level 0.98956 corr 0.3788) lr 3.00e-06 2.54s/batch gpu 2.63GB rss 2.74GB
+[19:08:46] epoch 6 eval (256 seqs, EMA): WP 0.678765 (t0 0.664823 t1 0.692707)
+[19:08:46] done

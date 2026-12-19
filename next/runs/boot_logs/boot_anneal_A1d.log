@@ -1,0 +1,32 @@
+== probe
+0, NVIDIA GeForce RTX 5090, 32607 MiB
+cpus 16
+Mem:              61           3          54           0           4          57
+/lium-cipher    509G  551M  508G   1% /root
+torch 2.12.0+cu130 cuda True
+== dataset download (detached)
+download-running
+== installs
+pyarrow 26.0.1 numpy 2.5.2
+== upload code
+137
+upload 1 s
+== labels
+Connection closed by 45.13.107.249 port 40050
+Connection closed by 45.13.107.249 port 40050
+Connection closed by 45.13.107.249 port 40050
+Connection closed by 45.13.107.249 port 40050
+[23:08:57]   pass 1: 26 chunks to push
+[23:09:21]   pass 2: 4 chunks to push
+[23:09:31] trainLA_LAe2e_la.npy OK md5 9a2595811d19ce664d7941a966c7d702
+[23:09:31] UPLOAD_DONE
+trainBig2_causal_mean md5 ok
+trainLA_LAe2e_la md5 ok
+labels 77 s
+== control checkpoints
+runs/DBT_L3H320_s42_20261108_004503 ok
+== launch pod_anneal.sh (LANES=A1d:320:0.2:1.0)
+chain-running
+[2026-11-11 23:09:41] START lanes: A1d:320:0.2:1.0
+[23:08:10] DL_START
+BOOT_DONE: watcher script /d/wnn_connectome_starterpack/next/runs/pod_anneal_20261111/watch.sh (pull log /d/wnn_connectome_starterpack/next/runs/pod_anneal_20261111/pull.log; pod removal after the pull: OFF)

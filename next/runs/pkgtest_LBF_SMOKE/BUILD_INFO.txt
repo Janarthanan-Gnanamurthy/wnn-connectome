@@ -1,0 +1,6 @@
+engine_lbf package (engine2 + lattice hold head), K=1, fp32
+member: LBF_SMOKE_20261027_051328/epoch001.pt: model stream/highway H=128 L=2 (torch-module vs float64-ref max|d| 4.07e-15) + lattice hold head
+md5 solution.py 8331e7fe15907a3ec39260423b934a79
+md5 gru_engine.c 61c91c5e3bc5d0e5a946d986c1d8e262
+md5 weights.npz cb3f08cb795b71c87ad35b50d0515530
+md5 model_fallback.onnx 5c582864e7de3f424e4c3c3622a96c98

@@ -1,0 +1,10 @@
+5251379d4ba45fd67f94417e7e1eaffe  runs/LAT3_s44_20261108_080110/log.txt
+b4a814747b58cbf9d7de9bbad006d9ae  runs/LAT3_s44_20261108_080110/split.json
+333a7a0c70e8199014e56b776082e845  runs/LAT3_s44_20261108_080110/config.json
+b29ee211da25953d4f4534c6b15c2e51  runs/LAT3_s44_20261108_080110/optimizer_info.json
+be9a2efcc4186c12f37829a937690113  runs/LAT3_s44_20261108_080110/metrics.jsonl
+6067c8bc8faccebb7a93b36bddd78e14  runs/LAT3_s44_20261108_080110/summary.json
+b80ad7e89fe2836a6c8dd9217768009b  runs/lat_chain.log
+d1619266dd00927c32ccd25dac072e19  runs/lat_smoke_labels_try1.log
+00083023e97c04252dcf503573fc6b0b  runs/lat_smoke_teacher_try1.log
+75f075d1895055d7acfc4c12c5c26d87  runs/lat_teacher_try1.log

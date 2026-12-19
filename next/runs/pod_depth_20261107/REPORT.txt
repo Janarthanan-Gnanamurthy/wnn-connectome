@@ -1,0 +1,25 @@
+H by epoch (all 256 H seqs):
+   3x256 7-ep pretrain (LB model's)  0.6713 0.6739 0.6746 0.6755 0.6761 0.6765 0.6768
+   3x256 fine-tune (LB 0.66366)      0.6772 0.6798 0.6798 0.6778 0.6760 0.6725
+   L3e12 pretrain (12 ep)            0.6702 0.6727 0.6736 0.6747 0.6754 0.6759 0.6760 0.6762 0.6760 0.6762 0.6762 0.6761
+   L3e12 fine-tune                    0.6774 0.6796 0.6766 0.6658 0.6547 0.6468
+   L4    pretrain (7 ep)            0.6716 0.6738 0.6747 0.6759 0.6760 0.6764 0.6767
+   L4    fine-tune                    0.6771 0.6797 0.6800 0.6774 0.6742 0.6694
+
+pretrain final epoch vs the 3x256 7-ep pretrain (all H / unchained H):
+   L3e12 e12: 0.67614 (-0.0006) | unchained -0.0013
+   L4 e7: 0.67665 (-0.0001) | unchained -0.0006
+
+== vs REF3 3x256 ft e2 (LB 0.66366)
+   L3e12 ft e2: 0.67956 | gain -0.0002, unchained -0.0004, drop best 3 -0.0013, helped 48% | fine -0.0017 u.241 -0.0000 u.469 -0.0020 coarse +0.0011  <- packaged (pre-registered)
+   L3e12 ft e3: 0.67662 | gain -0.0032, unchained -0.0042, drop best 3 -0.0061, helped 62% | fine -0.0012 u.241 -0.0005 u.469 -0.0028 coarse -0.0081
+   L4    ft e2: 0.67968 | gain -0.0001, unchained -0.0012, drop best 3 -0.0008, helped 45% | fine -0.0009 u.241 +0.0009 u.469 -0.0016 coarse +0.0005  <- packaged (pre-registered)
+   L4    ft e3: 0.68002 | gain +0.0002, unchained -0.0016, drop best 3 -0.0018, helped 48% | fine +0.0021 u.241 +0.0009 u.469 -0.0030 coarse -0.0015
+
+== vs REF2 2x256 ft e3 (LB 0.66235)
+   L3e12 ft e2: 0.67956 | gain -0.0002, unchained +0.0001, drop best 3 -0.0017, helped 51% | fine -0.0018 u.241 +0.0009 u.469 -0.0013 coarse +0.0011  <- packaged (pre-registered)
+   L3e12 ft e3: 0.67662 | gain -0.0032, unchained -0.0038, drop best 3 -0.0060, helped 61% | fine -0.0014 u.241 +0.0004 u.469 -0.0021 coarse -0.0080
+   L4    ft e2: 0.67968 | gain -0.0001, unchained -0.0008, drop best 3 -0.0009, helped 50% | fine -0.0010 u.241 +0.0018 u.469 -0.0009 coarse +0.0006  <- packaged (pre-registered)
+   L4    ft e3: 0.68002 | gain +0.0002, unchained -0.0011, drop best 3 -0.0012, helped 50% | fine +0.0019 u.241 +0.0018 u.469 -0.0023 coarse -0.0014
+
+Reminder: sub-0.003 H differences are noise here (3x256 was +0.0000 on H, +0.0013 on LB); upload both e2 zips.

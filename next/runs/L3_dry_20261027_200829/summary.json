@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 1.6,
+      "n_eval": 2,
+      "wp": 0.18789715357886566,
+      "t0": 0.14667105004218597,
+      "t1": 0.22912325711554532,
+      "rows": 2146,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.9626055598258972,
+        "level": 0.747016717493534,
+        "corr": 1.0614760041236877,
+        "jump": 1.0497908417135478,
+        "delta": 0.07755757477134466,
+        "hard_total": 1.2038837373256683,
+        "hard_level": 0.9955886200070381,
+        "hard_corr": 1.012851282954216
+      },
+      "train_seconds": 2.7,
+      "batches": 1,
+      "global_step": 0,
+      "lr": 0.0006,
+      "dry_run": true,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "c7b57ec1cd8a5b1a",
+    "end_digest": "c7b57ec1cd8a5b1a"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\L3_dry_20261027_200829"
+}

@@ -1,0 +1,103 @@
+{
+ "format": "softlabels-manifest-v1",
+ "kind": "train",
+ "n": 10607,
+ "tag": "trainLA_LAe2e",
+ "out_dir": "D:\\wnn_connectome_starterpack\\next\\labels",
+ "created": "2026-10-27T00:40:55",
+ "outputs": {
+  "la": "trainLA_LAe2e_la.npy"
+ },
+ "series": [
+  "la"
+ ],
+ "teachers": [
+  {
+   "role": "la",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\epoch005.pt",
+   "md5": "5db7fa472bfd",
+   "weights": "raw",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "teacher_path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\teacher_epoch005.pt",
+   "teacher_md5": "6df067dd17c4",
+   "teacher_arch": {
+    "hidden": 128,
+    "in_dim": 224,
+    "C": 64,
+    "K": 25,
+    "head_dim": 64,
+    "dilations": [
+     1,
+     2,
+     4,
+     8,
+     9
+    ],
+    "gamma": 1.0,
+    "reader_off": false
+   },
+   "teacher_epoch": 5,
+   "trained_on_valid": [],
+   "id": "la",
+   "key": "la:5db7fa472bfd:raw:6df067dd17c4"
+  }
+ ],
+ "combine": "causal_mean = (sum of causal teacher float32 predictions in teacher order) / count, stored fp16; la = look-ahead teacher output (student raw z) stored fp16",
+ "done_file": "trainLA_LAe2e_done.npy",
+ "moments_file": null,
+ "passes": [
+  {
+   "time": "2026-10-27T00:44:10",
+   "argv": [
+    "write_labels.py",
+    "--kind",
+    "train",
+    "--groups",
+    "all",
+    "--out-dir",
+    "labels",
+    "--tag",
+    "trainLA_LAe2e",
+    "--batch",
+    "32",
+    "--la",
+    "runs/LAe2e_s44_20261027_000640/checkpoints/epoch005.pt"
+   ],
+   "n_requested": 10607,
+   "n_skipped_done": 0,
+   "n_written": 10607,
+   "groups": [
+    [
+     0,
+     10606
+    ]
+   ],
+   "batch": 32,
+   "chunk": 1000,
+   "seconds": 195.5,
+   "rss_gb": 1.8514442443847656
+  }
+ ],
+ "covered": 10607,
+ "covered_ranges": [
+  [
+   0,
+   10606
+  ]
+ ],
+ "file_md5": {
+  "la": "9a2595811d19"
+ }
+}

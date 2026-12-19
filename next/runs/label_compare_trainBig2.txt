@@ -1,0 +1,21 @@
+A. H, 256 held-out valid seqs (out of sample for every teacher)
+   old: four 2x128 hard-label teachers
+      T0 s42     0.66962
+      T0 s43     0.66776
+      Tms s11    0.66866
+      Traw s12   0.66617
+      MEAN       0.67116 | fine 0.7767 u.241 0.7593 u.469 0.7264 coarse 0.4262
+   new: three big distilled pretrains
+      3x256 e7   0.67679
+      3x256 e12  0.67614
+      4x256 e7   0.67665
+      MEAN       0.67698 | fine 0.7826 u.241 0.7676 u.469 0.7318 coarse 0.4350
+   new mean - old mean: +0.00582 | fine +0.0060 u.241 +0.0083 u.469 +0.0054 coarse +0.0088
+
+B. 600 random train seqs (in sample: every teacher trained on them), labels vs the true targets
+   old causal               0.48483 | fine 0.6415 u.241 0.5604 u.469 0.4573 coarse 0.3243
+   new causal               0.50095 | fine 0.6550 u.241 0.5819 u.469 0.4713 coarse 0.3508
+   LA25                     0.67469 | fine 0.8043 u.241 0.8011 u.469 0.6222 coarse 0.5952
+   old target 0.5C+0.5LA    0.64581 | fine 0.7733 u.241 0.7628 u.469 0.6024 coarse 0.5662
+   new target 0.5C+0.5LA    0.64727 | fine 0.7750 u.241 0.7647 u.469 0.6029 coarse 0.5676
+   corr(old causal, new causal) on all post-warm-up rows: 0.9887; rms old 0.678 new 0.694

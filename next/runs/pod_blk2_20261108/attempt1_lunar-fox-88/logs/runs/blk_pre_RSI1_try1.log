@@ -1,0 +1,13 @@
+[14:15:37] run dir /root/wnn_connectome_starterpack/next/runs/DBLK_RSI1_s42_20261108_141536 device cuda params 2,869,734 arch {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'resscale', 'use_out_norm': True} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[14:15:39] label check: WARNING 10607 (sequence, producer) pairs with unknown provenance (train labels)
+[14:15:39] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.3s)
+[14:15:39] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=2,869,734 loaded_state=False
+[14:15:39] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+/root/wnn_connectome_starterpack/next/softlabels.py:752: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[14:16:25] epoch 1/7 batch 20/166 loss 0.34273 (level 0.26508 corr 0.3634) lr 2.07e-04 2.31s/batch gpu 4.39GB rss 5.88GB
+[14:17:10] epoch 1/7 batch 40/166 loss 0.26553 (level 0.20898 corr 0.2754) lr 4.14e-04 2.28s/batch gpu 4.39GB rss 5.88GB
+[14:17:55] epoch 1/7 batch 60/166 loss 0.23019 (level 0.18255 corr 0.2352) lr 6.00e-04 2.27s/batch gpu 4.39GB rss 5.88GB
+[14:18:41] epoch 1/7 batch 80/166 loss 0.21008 (level 0.16737 corr 0.2120) lr 5.99e-04 2.27s/batch gpu 4.39GB rss 5.89GB
+[14:19:26] epoch 1/7 batch 100/166 loss 0.19538 (level 0.15593 corr 0.1966) lr 5.98e-04 2.27s/batch gpu 4.39GB rss 5.89GB

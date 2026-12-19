@@ -1,0 +1,16 @@
+{
+ "format": "softlabels-v1",
+ "kind": "train",
+ "n": 10607,
+ "shape": [
+  10607,
+  20000,
+  2
+ ],
+ "dtype": "float16",
+ "output": "la",
+ "producers": [],
+ "group_producers": "all",
+ "cross_fitted": null,
+ "note": "0.5 * trainLA_LAe2e_la + 0.5 * trainTD_l97_la (2026-11-08, TD-at-3x320 hedge lane)"
+}

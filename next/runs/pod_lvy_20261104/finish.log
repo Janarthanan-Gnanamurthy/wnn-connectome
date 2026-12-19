@@ -1,0 +1,11 @@
+[2026-11-04 20:35:27] finisher start
+[2026-11-04 20:54:52] finisher v2 start (also waits for the dataset copy to /mnt)
+[2026-11-04 21:09:18] finisher paused 21:07 (posterior step failed: no matplotlib on the pod); fixed on the pod, posteriors rerun OK; finisher restarted
+[2026-11-04 21:09:19] finisher v2 start (also waits for the dataset copy to /mnt)
+[2026-11-04 21:24:26] posterior files locally: 8/8; waiting for the dataset copy
+[2026-11-04 21:24:27] copy finished: [20:58:06] valid.parquet copied in 155 s [21:13:06] train.parquet copied in 900 s [21:13:08] COPY_DONE ok 
+Workspace: Janarthanan Gnanamurthy's workspace (owner) · personal
+Removed 1 pod(s): lunar-hawk-45
+removed Fair Cloud Legend — 51m at $0.79/h ≈ $0.68
+[2026-11-04 21:24:30] POD_REMOVED
+[2026-11-04 21:24:32] FINISH_DONE

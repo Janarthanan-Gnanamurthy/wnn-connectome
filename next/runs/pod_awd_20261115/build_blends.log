@@ -1,0 +1,40 @@
+===== ENS2_BT320_M1: runs/ftDBT_L3H320_H_20261108_012924 + runs/ftDMET_M1_H_20261112_215932
+[19:05:31] member runs/ftDBT_L3H320_H_20261108_012924/checkpoints/epoch002.pt: md5 3e3e00db8d72 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0
+[19:05:32] member runs/ftDMET_M1_H_20261112_215932/checkpoints/epoch002.pt: md5 2ce5eab69a50 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1,
+  m0 w=0.5 stream/highway H=320 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=320 L=3 (torch-module vs float64-ref max|d| 1.11e-15)
+  m1 w=0.5 stream/highway H=320 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=320 L=3 (torch-module vs float64-ref max|d| 1.33e-15)
+[19:05:35] wrote D:\wnn_connectome_starterpack\next\runs\ensemble_ENS2_BT320_M1_20261115_190531\candidate_c.zip (15801778 bytes)
+[19:05:58] group 1: engine c max|C ensemble - torch weighted member mean| = 2.23e-04
+22 matrices int8-stored; weights.npz 5.3 MB, model_fallback.onnx 2.7 MB
+wrote ready_zips\solc_ENS2_BT320_M1_e3q8q4wrg.zip (7382386 bytes) from candidate_c.zip
+wrote ready_zips\solc_ENS2_BT320_M1_e3q8q4wrg_vpemu.zip (7384755 bytes), engine md5 8b0bf427f2d70b81d25579dda837cbed
+engine c variant native-i8 wfmt 2 self-test err 5.50e-03 (build 2s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_4yl7xp6v: OK err=5.50e-03 isa=47 i8_layout=1 q4=14 child=True
+i8: WP 0.680872 vs torch 0.680338 (diff +0.000534) on 256 H seqs | |engine - torch| on required rows: mean 3.38e-02, p99 1.47e-01, max 7.69e-01, rows > 0.05: 1718669
+BLEND_CHECK ENS2_BT320_M1: engine zip WP on 256 H 0.68087 | torch blend 0.68109 | diff -0.00022 | mean |engine - torch| on scored rows 0.0116
+c730e7fefe7664fb2d7f339cc11ff0b6 *ready_zips/solc_ENS2_BT320_M1_e3q8q4wrg_vpemu.zip
+7384755 ready_zips/solc_ENS2_BT320_M1_e3q8q4wrg_vpemu.zip
+===== ENS2_HS2_M1: runs/ftDHS_HS2_H_20261109_000646 + runs/ftDMET_M1_H_20261112_215932
+[19:10:43] member runs/ftDHS_HS2_H_20261109_000646/checkpoints/epoch002.pt: md5 f5b1c6487963 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1,
+[19:10:44] member runs/ftDMET_M1_H_20261112_215932/checkpoints/epoch002.pt: md5 2ce5eab69a50 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1,
+  m0 w=0.5 stream/highway H=256 L=3 in_norm=True out_norm=True alphas=[0.1] slow=3x384: epoch002.pt model stream/highway H=256 L=3 two-speed slow 3x384 (torch-module vs float64-ref max|d| 1.11e-15)
+  m1 w=0.5 stream/highway H=320 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=320 L=3 (torch-module vs float64-ref max|d| 1.33e-15)
+[19:10:48] wrote D:\wnn_connectome_starterpack\next\runs\ensemble_ENS2_HS2_M1_20261115_191043\candidate_c.zip (27984636 bytes)
+[19:11:09] group 1: engine c max|C ensemble - torch weighted member mean| = 1.73e-04
+32 matrices int8-stored; weights.npz 8.3 MB, model_fallback.onnx 5.6 MB
+wrote ready_zips\solc_ENS2_HS2_M1_e3q8q4wrg.zip (12838285 bytes) from candidate_c.zip
+wrote ready_zips\solc_ENS2_HS2_M1_e3q8q4wrg_vpemu.zip (12840653 bytes), engine md5 8b0bf427f2d70b81d25579dda837cbed
+engine c variant native-i8 wfmt 2 self-test err 1.10e-02 (build 2s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_1aohjnb3: OK err=1.10e-02 isa=47 i8_layout=1 q4=14 child=True
+i8: WP 0.681903 vs torch 0.681683 (diff +0.000220) on 256 H seqs | |engine - torch| on required rows: mean 4.14e-02, p99 1.85e-01, max 6.74e-01, rows > 0.05: 2231516
+BLEND_CHECK ENS2_HS2_M1: engine zip WP on 256 H 0.68190 | torch blend 0.68204 | diff -0.00014 | mean |engine - torch| on scored rows 0.0107
+f76deed0ad14b03491b3a720b8749666 *ready_zips/solc_ENS2_HS2_M1_e3q8q4wrg_vpemu.zip
+12840653 ready_zips/solc_ENS2_HS2_M1_e3q8q4wrg_vpemu.zip
+===== timing (pinned): public pair (real 42 min typical / 55m16s slow host), W384 (34m46s), S416 (39m17s)
+timing rows: valid group 1, a6 marker rows 4.1%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_ENS2_BT320_HS2_e3q8q4wrg_vpemu.zip             56.7 us/row (reps 57, 58, 57, 55, 54) | x1.00 vs reference | projected 42.0 min (x1.0) .. 52.5 min (x1.25 margin)
+  solc_RA_W384_ft2_e3q4wrg_vpemu.zip                  37.0 us/row (reps 37, 38, 38, 36, 35) | x0.65 vs reference | projected 27.4 min (x1.0) .. 34.2 min (x1.25 margin)
+  solc_ISW_S416_ft2_e3q8q4wrg_vpemu.zip               49.7 us/row (reps 51, 51, 50, 49, 47) | x0.88 vs reference | projected 36.8 min (x1.0) .. 46.0 min (x1.25 margin)
+  solc_ENS2_BT320_M1_e3q8q4wrg_vpemu.zip              65.8 us/row (reps 68, 68, 66, 63, 65) | x1.16 vs reference | projected 48.8 min (x1.0) .. 60.9 min (x1.25 margin)
+  solc_ENS2_HS2_M1_e3q8q4wrg_vpemu.zip                56.5 us/row (reps 58, 59, 57, 55, 56) | x1.00 vs reference | projected 41.8 min (x1.0) .. 52.3 min (x1.25 margin)
+BUILD_BLENDS_DONE

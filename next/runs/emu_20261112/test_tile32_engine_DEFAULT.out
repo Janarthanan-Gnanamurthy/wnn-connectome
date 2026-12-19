@@ -1,0 +1,16 @@
+H group 1: 6000 rows, hidden 352 = 5 full 64-tiles + one 32-tile
+member: tile32_test model stream/highway H=352 L=3 (torch-module vs float64-ref max|d| 7.22e-16)
+wrote C:\Users\janag\AppData\Local\Temp\tile32_engine_bw9mhtng\e3.zip (12769873 bytes) from e2f16.zip
+wrote C:\Users\janag\AppData\Local\Temp\tile32_engine_bw9mhtng\e3_from_f32.zip (22973478 bytes) from e2f32.zip  WARNING: over the 20 MB limit
+PASS  e2 fp32 C vs torch  max|d| 7.15e-07, corr 1.000000
+PASS  e3 f32 C (fp32 weights) vs torch  max|d| 7.15e-07, corr 1.000000
+PASS  e3 f16 C vs torch  max|d| 3.03e-04, corr 1.000000
+PASS  e3 i8 C vs torch  max|d| 1.14e-02, corr 0.99967
+PASS  ORT fallback vs e3 f32 C  engine ort, max|d| 1.13e-06 over 2500 rows
+11 matrices int8-stored; weights.npz 3.2 MB, model_fallback.onnx 12.4 MB
+wrote C:\Users\janag\AppData\Local\Temp\tile32_engine_bw9mhtng\e3q8.zip (9320426 bytes) from e2f16.zip
+zip sizes: e3 12.77 MB, e3 --q8 9.32 MB
+PASS  q8 store: i8 C == plain e3 i8 C  max|d| 0.00e+00
+PASS  q8 store: f32 C (int8-rounded weights) vs torch  corr 0.99994, max|d| 6.00e-03
+PASS  q8 store: ORT fallback (int8 graph) vs q8 f32 C  max|d| 6.26e-07
+ALL PASS

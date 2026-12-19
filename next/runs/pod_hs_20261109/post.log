@@ -1,0 +1,12 @@
+[2026-11-08 23:50:23] post start; waiting for FINISH_DONE
+[2026-11-09 00:41:26] finisher done: [2026-11-09 00:40:40] REPORT_DONE [2026-11-09 00:40:43] POD_REMOVED 
+[2026-11-09 00:41:57] exported HS1: [00:41:56] EXPORT_OK D:\wnn_connectome_starterpack\next\ready_zips\solc_HS_HS1_ft2_e3q8.zip (14.61 MB)
+[2026-11-09 00:49:35] int8 checked HS1: i8: WP 0.681347 vs torch 0.681430 (diff -0.000083) on 256 H seqs | |engine - torch| on req | valzip VALZIP FAIL
+[2026-11-09 00:50:06] exported HS2: [00:50:05] EXPORT_OK D:\wnn_connectome_starterpack\next\ready_zips\solc_HS_HS2_ft2_e3q8.zip (10.38 MB)
+[2026-11-09 00:57:49] int8 checked HS2: i8: WP 0.681703 vs torch 0.681683 (diff +0.000019) on 256 H seqs | |engine - torch| on req | valzip VALZIP FAIL
+[2026-11-09 00:58:06] timing: pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):;  solc_BT_L3H320_ft2_e3i8.zip                         94.2 us/row | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.2 min (x1.25 margin;  solc_HS_HS1_ft2_e3q8.zip                            81.8 us/row | x0.87 vs reference | projected 36.9 min (x1.0) .. 46.2 min (x1.25 margin;  solc_HS_HS2_ft2_e3q8.zip                            83.6 us/row | x0.89 vs reference | projected 37.8 min (x1.0) .. 47.2 min (x1.25 margin;
+ca95658b402f27b8b729c8186be251aa *ready_zips/solc_HS_HS1_ft2_e3q8.zip
+b651bb9b8bfb7be529c566a6ea2fd72d *ready_zips/solc_HS_HS2_ft2_e3q8.zip
+-rw-r--r-- 1 janag 197609 14614717 Nov  9 00:41 ready_zips/solc_HS_HS1_ft2_e3q8.zip
+-rw-r--r-- 1 janag 197609 10382527 Nov  9 00:50 ready_zips/solc_HS_HS2_ft2_e3q8.zip
+[2026-11-09 00:58:06] POST_DONE

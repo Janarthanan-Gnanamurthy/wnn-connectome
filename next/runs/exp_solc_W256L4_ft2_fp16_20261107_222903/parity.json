@@ -1,0 +1,109 @@
+{
+  "export": {
+    "nodes": 154,
+    "op_counts": {
+      "Add": 28,
+      "Clip": 1,
+      "Concat": 4,
+      "Constant": 28,
+      "Div": 8,
+      "Erf": 2,
+      "GRU": 4,
+      "MatMul": 9,
+      "Mul": 19,
+      "Pow": 6,
+      "ReduceMean": 12,
+      "Sigmoid": 5,
+      "Sqrt": 6,
+      "Squeeze": 4,
+      "Sub": 10,
+      "Transpose": 8
+    },
+    "opset": 14,
+    "bytes": 8927349,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1",
+      "hidden_2",
+      "hidden_3"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1",
+      "next_hidden_2",
+      "next_hidden_3"
+    ]
+  },
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_W256L4_ft2_fp16_20261107_222903\\candidate_ort.zip",
+  "c_package": null,
+  "c2_package": {
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_W256L4_ft2_fp16_20261107_222903\\candidate_c2.zip",
+    "zip_bytes": 9360077,
+    "fp16": true,
+    "md5": {
+      "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+      "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+      "weights.npz": "a8bf3cef6d2a49060a50f04663e70524",
+      "model_fallback.onnx": "6b26f3b2dc9633951bd708a0ac4ebed4"
+    },
+    "packager": "engine2 (next/engine2/e2_package.py)"
+  },
+  "groups": [
+    1,
+    6
+  ],
+  "steps": 20000,
+  "alpha": [
+    1.0,
+    1.0
+  ],
+  "beta": [
+    0.0,
+    0.0
+  ],
+  "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 4,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+  },
+  "cache": null,
+  "per_group": [
+    {
+      "group": 1,
+      "onnx_seconds": 20.0,
+      "onnx_vs_torch": 1.2814998626708984e-06,
+      "c2_pkg_seconds": 9.2,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.00023043155670166016,
+      "c2_pkg_vs_torch": 0.00023066997528076172,
+      "ort_pkg_vs_onnx": 0.0
+    },
+    {
+      "group": 6,
+      "onnx_seconds": 20.0,
+      "onnx_vs_torch": 2.1457672119140625e-06,
+      "c2_pkg_seconds": 7.1,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.0003050267696380615,
+      "c2_pkg_vs_torch": 0.00030472874641418457,
+      "ort_pkg_vs_onnx": 0.0
+    }
+  ],
+  "wp_on_parity_groups": {
+    "torch": 0.7092224232904734,
+    "onnx": 0.7092224282105617,
+    "c2_pkg": 0.7092227310954746,
+    "ort_pkg": 0.7092224282105617
+  },
+  "max_onnx_vs_torch": 2.1457672119140625e-06,
+  "pass_1e-5": true
+}

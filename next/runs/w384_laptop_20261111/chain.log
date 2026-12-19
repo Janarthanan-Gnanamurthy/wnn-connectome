@@ -1,0 +1,15 @@
+[2026-11-11 03:28:39] chain start (pid 26361)
+[2026-11-11 03:28:39] START pre
+[2026-11-11 05:56:11] END pre exit=0
+[2026-11-11 05:56:12] pre H: e1 0.673764 e2 0.675404 e3 0.676325 e4 0.676035 e5 0.675592 e6 0.675462 e7 0.675506 
+[2026-11-11 05:56:12] START ft from runs/DRA_W384_s42_20261111_032842/checkpoints/epoch007.pt
+[2026-11-11 06:09:59] END ft exit=0
+[2026-11-11 06:09:59] ft H: e1 0.676179 e2 0.679919 e3 0.678876 
+[2026-11-11 06:09:59] GPU_DONE
+[2026-11-11 06:12:52] fp16 packaged
+[2026-11-11 06:20:25] e3q4wr validated: i8: WP 0.679830 vs torch 0.679919 (diff -0.000089) on 256 H seqs | |engine - torch| on required rows
+[2026-11-11 06:27:15] e3q4wrg validated: i8: WP 0.679808 vs torch 0.679919 (diff -0.000111) on 256 H seqs | |engine - torch| on required rows
+[2026-11-11 06:27:35] timing: 5 zips timed (see post_timing.log)
+4e2c230389c1b3d4ea57befe2cd3ed91 *ready_zips/solc_RA_W384_ft2_e3q4wr.zip
+25b8f0f7c0a1c5c8519e528e1e6d8d94 *ready_zips/solc_RA_W384_ft2_e3q4wrg.zip
+[2026-11-11 06:27:36] CHAIN_DONE

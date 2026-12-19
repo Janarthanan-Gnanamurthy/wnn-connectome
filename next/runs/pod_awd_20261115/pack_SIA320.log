@@ -1,0 +1,45 @@
+[17:30:54] ckpt runs\ftDSIAMS_SIA320_H_20261115_172025\checkpoints\epoch002.pt md5 123de183d15e weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when runn
+[17:31:00] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_SIAM_SIA320_ft2_fp16_20261115_173054\candidate_c2.zip (11155224 bytes)
+[17:32:12] WP on parity groups: {'torch': 0.7129353224100274, 'onnx': 0.7129353252709024, 'c2_pkg': 0.7129349204122409, 'ort_pkg': 0.7129353252709024}
+[17:32:12] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_SIAM_SIA320_ft2_fp16_20261115_173054
+3531c304757c8649d736fd8e6101c13a *ready_zips/solc_SIAM_SIA320_ft2_fp16.zip
+-rw-r--r-- 1 janag 197609 11155224 Nov 15 17:32 ready_zips/solc_SIAM_SIA320_ft2_fp16.zip
+engine2 package
+members:
+  m0 w=1 stream/highway H=320 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=320 L=3 (torch-module vs float64-ref max|d| 9.44e-16)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+zip members: solution.py 29181, gru_engine.c 31833, weights.npz 5223676, model_fallback.onnx 10388407, BUILD_INFO.txt 470
+engine: c
+rows 320000 in 67s (207.9 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 1.19e-01, mean 4.20e-05, rows > 0.01: 14 of 318416
+WP on 16 H seqs: zip 0.550256 vs torch 0.550256 (diff -0.000000)
+VALZIP FAIL
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_W256L3_ft2_fp16.zip                           128.8 us/row (reps 128, 129, 129, 130, 132) | x1.00 vs reference | projected 38.8 min (x1.0) .. 48.5 min (x1.25 margin)
+  solc_SIAM_SIA320_ft2_fp16.zip                      193.7 us/row (reps 193, 197, 194, 199, 194) | x1.50 vs reference | projected 58.3 min (x1.0) .. 72.9 min (x1.25 margin)
+PACKAGE_DONE ready_zips/solc_SIAM_SIA320_ft2_fp16.zip
+wrote ready_zips\solc_SIAM_SIA320_ft2_e3q4wrg.zip (11162274 bytes) from solc_SIAM_SIA320_ft2_fp16.zip
+wrote ready_zips\solc_SIAM_SIA320_ft2_e3q4wrg_vpemu.zip (11164646 bytes), engine md5 8b0bf427f2d70b81d25579dda837cbed
+== valzip (16 H seqs, DataPoint path)
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_96qfb3w9: OK err=4.16e-03 isa=47 i8_layout=1 q4=14 child=True
+zip members: solution.py 39127, gru_engine.c 58840, weights.npz 5223676, model_fallback.onnx 10388407, BUILD_INFO.txt 740
+engine: c
+rows 320000 in 19s (60.3 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 2.08e-01, mean 1.53e-02, rows > 0.01: 217833 of 318416
+WP on 16 H seqs: zip 0.553689 vs torch 0.550256 (diff +0.003433)
+VALZIP FAIL
+== engine on all 256 H seqs
+engine c variant native-i8 wfmt 2 self-test err 4.16e-03 (build 3s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_iouq85ha: OK err=4.16e-03 isa=47 i8_layout=1 q4=14 child=True
+i8: WP 0.679368 vs torch 0.678924 (diff +0.000443) on 256 H seqs | |engine - torch| on required rows: mean 1.53e-02, p99 6.77e-02, max 3.05e-01, rows > 0.05: 290237
+== timing vs LB-best int8 (42.5 min) and W384 (34.8 min)
+timing rows: valid group 1, a6 marker rows 4.1%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                        126.5 us/row (reps 124, 127, 125, 127, 129) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.1 min (x1.25 margin)
+  solc_RA_W384_ft2_e3q4wrg_vpemu.zip                  75.2 us/row (reps 77, 76, 75, 75, 75) | x0.59 vs reference | projected 25.3 min (x1.0) .. 31.6 min (x1.25 margin)
+  solc_SIAM_SIA320_ft2_e3q4wrg_vpemu.zip              46.7 us/row (reps 46, 47, 47, 47, 46) | x0.37 vs reference | projected 15.7 min (x1.0) .. 19.6 min (x1.25 margin)
+b286299950b5f07b13639095191ddb4c *ready_zips/solc_SIAM_SIA320_ft2_e3q4wrg_vpemu.zip
+-rw-r--r-- 1 janag 197609 11164646 Nov 15 17:33 ready_zips/solc_SIAM_SIA320_ft2_e3q4wrg_vpemu.zip
+PACK_DONE ready_zips/solc_SIAM_SIA320_ft2_e3q4wrg_vpemu.zip

@@ -1,0 +1,8 @@
+[["L3H320_best","minGRU_4x256"],
+ ["L3H320_best","minGRU_4x256","Transformer_4x256"],
+ ["L3H320_best","minGRU_4x256","Hybrid_TCN_GRU_attn"],
+ ["L3H320_best","minGRU_4x256","Transformer_4x256","Hybrid_TCN_GRU_attn"],
+ ["L3H320_best","minGRU_4x256","Transformer_4x256","Hybrid_TCN_GRU_attn","SSM_mamba2"],
+ ["L3H320_best","L4H256_big2","HS2_twospeed","L3H320_TD97labels"],
+ ["L3H320_best","L3H320_laptop_twin"],
+ ["L3H320_best","L4H256_big2","minGRU_4x256","Transformer_4x256","Hybrid_TCN_GRU_attn","SSM_mamba2","HS2_twospeed","L3H320_TD97labels"]]

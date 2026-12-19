@@ -1,0 +1,20 @@
+All-valid pretrain (1873 seqs). Gate: non-fine delta >= +0.0010 vs the lane's control.
+
+tag              all  nonfine    fine    u241    u469  coarse
+L3H320_big2   0.6903   0.6043  0.8018  0.7761  0.7354  0.4432
+A1d           0.6732   0.5786  0.7990  0.7705  0.7247  0.4001
+A1d_e3        0.6881   0.6018  0.7994  0.7738  0.7336  0.4394
+A1d_e5        0.6868   0.5991  0.8004  0.7737  0.7327  0.4345
+
+A1d vs L3H320_big2: NON-FINE -0.0257 [-0.0331,-0.0192] P>0 0.00 -> FAIL | all -0.0171 | fine -0.0028 u241 -0.0056 u469 -0.0107 coarse -0.0431
+A1d_e3 vs L3H320_big2: NON-FINE -0.0026 [-0.0037,-0.0013] P>0 0.00 -> FAIL | all -0.0022 | fine -0.0024 u241 -0.0023 u469 -0.0018 coarse -0.0037
+A1d_e5 vs L3H320_big2: NON-FINE -0.0052 [-0.0080,-0.0027] P>0 0.00 -> FAIL | all -0.0035 | fine -0.0014 u241 -0.0024 u469 -0.0027 coarse -0.0087
+
+Next-lane rule (user 2026-11-11: run A1d first, then A5 or A1 based on its result):
+  A1d: non-fine e3 0.6018 e5 0.5991 e7 0.5786 | e7 vs L3H320_big2 -0.0257 -> late all-truth phase HURTS (mid-ramp checkpoint beats the end) -> next lane A5 (ramp ends at 0.5)
+
+Fine-tune on R, H WP per epoch (packaging uses e2):
+  L3H320_big2  e1 0.677345 e2 0.680338 e3 0.679687 e4 0.674598 e5 0.667961 e6 0.660206  [ftDBT_L3H320_H_20261108_012924]
+  A1d          e1 0.675723 e2 0.676520 e3 0.668946  [ftANN_A1d_H_20261111_234258]
+  A1d_e3       (no fine-tune run found)
+  A1d_e5       (no fine-tune run found)

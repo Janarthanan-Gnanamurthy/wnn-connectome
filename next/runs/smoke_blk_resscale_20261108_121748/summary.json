@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 34.1,
+      "n_eval": 256,
+      "wp": 0.40422882097872004,
+      "t0": 0.35893557292312045,
+      "t1": 0.4495220690343196,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.47400896102190015,
+        "level": 0.35531500205397604,
+        "corr": 0.5468081533908844,
+        "jump": 0.44852289408445356,
+        "delta": 0.2849319726228714,
+        "hard_total": 1.9845511436462402,
+        "hard_level": 1.830942565202713,
+        "hard_corr": 0.7795721173286438
+      },
+      "train_seconds": 16.7,
+      "batches": 1,
+      "global_step": 20,
+      "lr": 1.7999999999999997e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainBig2_causal_mean.npy + 0.5*trainTD_l97_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "55e53e3f5659b1df",
+    "end_digest": "9358e94668e33fae"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\smoke_blk_resscale_20261108_121748"
+}

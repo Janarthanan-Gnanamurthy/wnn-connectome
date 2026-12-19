@@ -1,0 +1,215 @@
+{
+ "format": "softlabels-v1",
+ "kind": "train",
+ "n": 10607,
+ "shape": [
+  10607,
+  20000,
+  2
+ ],
+ "dtype": "float16",
+ "output": "causal_mean",
+ "coverage": "trainC8_done.npy",
+ "producers": [
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/T0_trainonly_s42_20261026_193451/checkpoints/epoch005.pt",
+   "md5": "c0a05075c01b",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal0",
+   "key": "causal:c0a05075c01b:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/T0_trainonly_s43_20261026_225336/checkpoints/epoch005.pt",
+   "md5": "5ac9f0a78789",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal1",
+   "key": "causal:5ac9f0a78789:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/Tms_trainonly_s11_20261026_231736/checkpoints/epoch005.pt",
+   "md5": "d708eb0daa62",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "multiscale",
+    "use_in_norm": true,
+    "clamp_value": 8.0,
+    "ema_alphas": [
+     0.1,
+     0.01,
+     0.002
+    ],
+    "block": "highway",
+    "use_out_norm": true
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal2",
+   "key": "causal:d708eb0daa62:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/Traw_trainonly_s12_20261026_234932/checkpoints/epoch005.pt",
+   "md5": "0fcb2f04cfd9",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "raw_std",
+    "use_in_norm": false,
+    "clamp_value": 8.0,
+    "ema_alphas": null,
+    "block": "plain",
+    "use_out_norm": false
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal3",
+   "key": "causal:0fcb2f04cfd9:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/T0_trainonly_s44_20261027_122033/checkpoints/epoch005.pt",
+   "md5": "340ffb5f8df1",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal4",
+   "key": "causal:340ffb5f8df1:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/T0_trainonly_s45_20261027_124049/checkpoints/epoch005.pt",
+   "md5": "5833b9a95648",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal5",
+   "key": "causal:5833b9a95648:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/Tms_trainonly_s13_20261027_130100/checkpoints/epoch005.pt",
+   "md5": "72a3e24c137b",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "multiscale",
+    "use_in_norm": true,
+    "clamp_value": 8.0,
+    "ema_alphas": [
+     0.1,
+     0.01,
+     0.002
+    ],
+    "block": "highway",
+    "use_out_norm": true
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal6",
+   "key": "causal:72a3e24c137b:ema"
+  },
+  {
+   "role": "causal",
+   "path": "/root/wnn_connectome_starterpack/next/runs/Traw_trainonly_s14_20261027_131801/checkpoints/epoch005.pt",
+   "md5": "ea1c85f22131",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "raw_std",
+    "use_in_norm": false,
+    "clamp_value": 8.0,
+    "ema_alphas": null,
+    "block": "plain",
+    "use_out_norm": false
+   },
+   "format": "next",
+   "epoch": 5,
+   "trained_on_valid": [],
+   "id": "causal7",
+   "key": "causal:ea1c85f22131:ema"
+  }
+ ],
+ "group_producers": "all",
+ "cross_fitted": null,
+ "manifest": "trainC8_manifest.json",
+ "note": "cross-fitting is judged per sequence from producers[].trained_on_valid"
+}

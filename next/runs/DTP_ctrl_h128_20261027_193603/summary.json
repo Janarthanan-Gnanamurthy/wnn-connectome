@@ -1,0 +1,72 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 5.4,
+      "n_eval": 256,
+      "wp": 0.6684847199658269,
+      "t0": 0.6530640465133409,
+      "t1": 0.6839053934183129,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.15877498832520043,
+        "level": 0.12583082908517632,
+        "corr": 0.16593682785709224,
+        "jump": 0.09049023593248544,
+        "delta": 0.07058243991650014,
+        "hard_total": 1.38542026746345,
+        "hard_level": 1.2917557324361366,
+        "hard_corr": 0.5707393226269855
+      },
+      "train_seconds": 305.5,
+      "batches": 332,
+      "global_step": 6640,
+      "lr": 0.0002220203930216325,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 5.1,
+      "n_eval": 256,
+      "wp": 0.6706786139693698,
+      "t0": 0.6549218520591593,
+      "t1": 0.6864353758795803,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.12310302317120052,
+        "level": 0.09825035611571502,
+        "corr": 0.12571308122252128,
+        "jump": 0.059228282026015204,
+        "delta": 0.06068579918138273,
+        "hard_total": 1.3488064008035572,
+        "hard_level": 1.2607913195548281,
+        "hard_corr": 0.5467958353459835
+      },
+      "train_seconds": 297.9,
+      "batches": 332,
+      "global_step": 13280,
+      "lr": 1.2000024059583299e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "9164a65714ffe79c",
+    "end_digest": "6790d9b0fcf4f31b"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\DTP_ctrl_h128_20261027_193603"
+}

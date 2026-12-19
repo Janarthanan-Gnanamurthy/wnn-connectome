@@ -1,0 +1,27 @@
+[2026-11-13 16:47:52] R11_START 3x416 heavy-reg lanes TR416 (true targets) + SR416 (soft labels); GPUs 1
+[2026-11-13 16:54:06] SMOKE_OK
+[2026-11-13 17:42:11] PRE_TR416_FAILED (runs/labb_pre_TR416_try1.log)
+[2026-11-13 17:42:11] LANE_TR416_DONE
+[2026-11-13 17:42:16] TR416 STOPPED by hand after e7 (H e5 0.67424 peak, e6 0.67337, e7 0.66941 = overfitting)
+[2026-11-13 17:59:35] PRE_SR416_DONE runs/DBR_SR416_s42_20261113_165507
+[2026-11-13 18:04:33] FT_SR416_DONE
+[2026-11-13 18:04:33] LANE_SR416_DONE
+[2026-11-13 18:04:39] runs/labb_results.zip 4d00358b3ef0c49db8eba69d9c1ceae7 959851233
+[2026-11-13 18:04:39] R11_DONE
+[2026-11-13 17:38:32] R11B_START dropout-0.25 fine-tunes for TR416 + SR416
+[2026-11-13 17:42:32] SKIP_TR416 (pretrain failed)
+[2026-11-13 18:05:01] FTD25_SR416_DONE
+[2026-11-13 18:05:03] runs/labb2_results.zip 1acfbfdcdb501232934079c0f73b6509 193168501
+[2026-11-13 18:05:03] R11B_DONE
+[2026-11-13 17:44:01] R11C_START TR416 fine-tunes from runs/DBR_TR416_s42_20261113_165407/checkpoints/epoch005.pt
+[2026-11-13 17:51:51] FTE5_std_DONE
+[2026-11-13 17:51:51] FTE5_d25_DONE
+[2026-11-13 17:51:54] runs/labb3_results.zip b36f5c1a5a9e277cf0fdbd44d1e33a55 456588869
+[2026-11-13 17:51:54] R11C_DONE
+labb_pre_SR416_try1.log: [17:59:34] epoch 10 eval (256 seqs, EMA): WP 0.677365 (t0 0.660664 t1 0.694066)
+labb_pre_TR416_try1.log: [17:41:48] epoch 8/10 batch 20/166 loss 1.16920 (level 1.09574 corr 0.4507) lr 1.08e-04 2.41s/batch gpu 5.21GB rss 5.95GB
+labb_ft_SR416_try1.log: [18:04:32] epoch 3 eval (256 seqs, EMA): WP 0.674789 (t0 0.656421 t1 0.693156)
+labb_ftd25_SR416_try1.log: [18:05:01] epoch 3 eval (256 seqs, EMA): WP 0.676975 (t0 0.659059 t1 0.694891)
+labb_fte5_d25_try1.log: [17:51:50] epoch 3 eval (256 seqs, EMA): WP 0.678230 (t0 0.664366 t1 0.692093)
+labb_fte5_std_try1.log: [17:51:50] epoch 3 eval (256 seqs, EMA): WP 0.678096 (t0 0.664022 t1 0.692170)
+[16:53:49] DL_DONE

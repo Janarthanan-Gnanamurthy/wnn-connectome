@@ -1,0 +1,8 @@
+[2026-11-04 16:58:14] LV2 chain start (free RAM 5.5 GB)
+[2026-11-04 16:58:14] START D_LVpre_s42
+[2026-11-04 17:52:59] END D_LVpre_s42 exit=0
+[2026-11-04 17:52:59] START ftLVpre_H
+[2026-11-04 17:59:32] END ftLVpre_H exit=0
+[2026-11-04 17:59:32] START eval_LVpre
+[2026-11-04 18:01:01] END eval_LVpre exit=0
+[2026-11-04 18:01:01] LV2_DONE

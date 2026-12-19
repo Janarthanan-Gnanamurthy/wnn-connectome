@@ -1,0 +1,221 @@
+{
+  "argv": [
+    "train_distill.py",
+    "--name",
+    "D_LB1_s42",
+    "--no-include-valid",
+    "--seed",
+    "42",
+    "--epochs",
+    "5",
+    "--batch",
+    "32",
+    "--labels-causal",
+    "labels/trainC_causal_mean.npy",
+    "--w-la",
+    "0.5",
+    "--alpha",
+    "0.0",
+    "--no-export",
+    "--base-cache",
+    "none",
+    "--labels-la",
+    "labels/trainLA_LB1_la.npy"
+  ],
+  "args": {
+    "name": "D_LB1_s42",
+    "runs_root": null,
+    "hidden": 128,
+    "layers": 2,
+    "head_dim": 64,
+    "input": "stream",
+    "ema_alphas": null,
+    "block": "highway",
+    "no_in_norm": false,
+    "no_out_norm": false,
+    "std_seqs": 64,
+    "dropout": 0.1,
+    "no_include_valid": true,
+    "valid_scored_u": null,
+    "max_train_seqs": 0,
+    "drop_cols": null,
+    "loss": "trainy",
+    "w_floor": null,
+    "lambda_corr": null,
+    "lambda_jump": null,
+    "lambda_delta": null,
+    "norm": null,
+    "labels_causal": "labels/trainC_causal_mean.npy",
+    "labels_la": "labels/trainLA_LB1_la.npy",
+    "labels_causal_valid": null,
+    "labels_la_valid": null,
+    "la_schedule": null,
+    "w_la": 0.5,
+    "alpha": 0.0,
+    "no_label_scan": false,
+    "epochs": 5,
+    "batch": 32,
+    "chunk_len": 1000,
+    "lr": 0.0004,
+    "wd": 0.01,
+    "warmup_frac": 0.05,
+    "lr_floor": 0.03,
+    "sched": "cosine",
+    "clip": 1.0,
+    "ema_decay": 0.999,
+    "seed": 42,
+    "no_amp": false,
+    "nondeterministic": false,
+    "base_cache": "none",
+    "ram_cache_gb": 0.0,
+    "prefetch": 2,
+    "eval_batch": 32,
+    "no_export": true,
+    "fp16_pkg": false,
+    "resume": null,
+    "dry_run": false,
+    "dry_train_seqs": 2,
+    "dry_eval_seqs": 2
+  },
+  "train_cfg": {
+    "epochs": 5,
+    "batch": 32,
+    "chunk": 1000,
+    "lr": 0.0004,
+    "wd": 0.01,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "warmup_frac": 0.05,
+    "lr_floor": 0.03,
+    "sched": "cosine",
+    "clip": 1.0,
+    "ema_decay": 0.999,
+    "amp": true,
+    "seed": 42,
+    "head_only": false,
+    "u": null,
+    "prefetch": 2,
+    "ram_cache_gb": 0.0,
+    "eval_batch": 32,
+    "save_oof": true,
+    "eval_raw": false,
+    "export": false,
+    "export_fp16_pkg": false,
+    "deterministic": true,
+    "log_every": 20,
+    "max_batches": 0,
+    "dry_run": false
+  },
+  "loss_cfg": {
+    "w_floor": 0.1,
+    "lambda_jump": 0.05,
+    "lambda_delta": 0.05,
+    "lambda_corr": 0.15,
+    "tau": 0.05,
+    "huber_delta": 1.0,
+    "pos_weight": [
+      3.5,
+      3.5
+    ],
+    "norm": "chunk",
+    "eps": 1e-06
+  },
+  "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+  },
+  "input_stats": null,
+  "repo": "/root/wnn_connectome_starterpack",
+  "base_cache": null,
+  "soft_labels": {
+    "alpha": 0.0,
+    "w_la": 0.5,
+    "labels": {
+      "train": [
+        {
+          "weight": 0.5,
+          "path": "/root/wnn_connectome_starterpack/next/labels/trainC_causal_mean.npy",
+          "shape": [
+            10607,
+            20000,
+            2
+          ],
+          "dtype": "float16",
+          "kind": "train",
+          "sidecar": "/root/wnn_connectome_starterpack/next/labels/trainC_causal_mean.json",
+          "covered": 10607,
+          "cross_fitted": null,
+          "producers": [
+            {
+              "id": "causal0",
+              "role": "causal",
+              "path": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s42_20261026_193451\\checkpoints\\epoch005.pt",
+              "md5": "c0a05075c01b",
+              "n_trained_on_valid": 0
+            },
+            {
+              "id": "causal1",
+              "role": "causal",
+              "path": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336\\checkpoints\\epoch005.pt",
+              "md5": "5ac9f0a78789",
+              "n_trained_on_valid": 0
+            },
+            {
+              "id": "causal2",
+              "role": "causal",
+              "path": "D:\\wnn_connectome_starterpack\\next\\runs\\Tms_trainonly_s11_20261026_231736\\checkpoints\\epoch005.pt",
+              "md5": "d708eb0daa62",
+              "n_trained_on_valid": 0
+            },
+            {
+              "id": "causal3",
+              "role": "causal",
+              "path": "D:\\wnn_connectome_starterpack\\next\\runs\\Traw_trainonly_s12_20261026_234932\\checkpoints\\epoch005.pt",
+              "md5": "0fcb2f04cfd9",
+              "n_trained_on_valid": 0
+            }
+          ]
+        },
+        {
+          "weight": 0.5,
+          "path": "/root/wnn_connectome_starterpack/next/labels/trainLA_LB1_la.npy",
+          "shape": [
+            10607,
+            20000,
+            2
+          ],
+          "dtype": "float16",
+          "kind": "train",
+          "sidecar": "/root/wnn_connectome_starterpack/next/labels/trainLA_LB1_la.json",
+          "covered": 10607,
+          "cross_fitted": null,
+          "producers": [
+            {
+              "id": "la",
+              "role": "la",
+              "path": "/root/wnn_connectome_starterpack/next/runs/T_LB1_s44_20261104_003949/checkpoints/epoch005.pt",
+              "md5": "9c1514738598",
+              "n_trained_on_valid": 0
+            }
+          ]
+        }
+      ]
+    },
+    "la_schedule": null,
+    "label_md5": null
+  },
+  "valid_provenance": {
+    "trained_on_valid": [],
+    "parents": [],
+    "how": "valid items + the label producers' training sets + the --resume checkpoint's chain"
+  }
+}

@@ -1,0 +1,63 @@
+[00:44:59] run dir D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458 device cuda; fold 0/5 (folds/folds_K5_chain2026.json, md5 cfa48e7ac575): train T_i 1294 R-seqs, label L_i 323 R-seqs, H 256 untouched
+[00:44:59] init student runs\LAe2e_s44_20261027_000640\checkpoints\epoch005.pt md5 5db7fa472bfd weights raw arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}; teacher runs\LAe2e_s44_20261027_000640\checkpoints\teacher_epoch005.pt md5 6df067dd17c4 {'hidden': 128, 'in_dim': 224, 'C': 64, 'K': 25, 'head_dim': 64, 'dilations': [1, 2, 4, 8, 9], 'gamma': 1.0, 'reader_off': False}; init provenance: train-only
+[00:45:02] optimizer: AdamW lr=0.0002 wd=0.0001 betas=(0.9, 0.98) trainable=333,670 loaded_state=False | teacher group lr=0.0005 params=155,330
+[00:45:02] teacher CUDA graphs: backbone output z dtype under autocast = torch.float32
+[00:45:03] teacher CUDA graph captured + verified: {'key': "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)", 'capture_seconds': 0.31, 'max_rel_diff': 0.0, 'n_bitwise_equal': 33, 'n_compared': 33, 'none_mismatch': 0, 'outputs_bitwise_equal': True, 'passed': True}
+[00:45:03] teacher CUDA graph captured + verified: {'key': "((14, 1000, 128), (14, 1024, 225), (14, 1000, 2), (14, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)", 'capture_seconds': 0.18, 'max_rel_diff': 0.0, 'n_bitwise_equal': 33, 'n_compared': 33, 'none_mismatch': 0, 'outputs_bitwise_equal': True, 'passed': True}
+[00:45:03] initial params digest: student 67314e5698399a3c teacher 45a122ec480f7aff | arm A2 alpha 1 -> 1.0 over 0 steps, gamma 1.0, reader_off False, K 25, teacher params 155,330, teacher CUDA graphs True
+[00:45:22] epoch 1/6 batch 20/41 loss 1.09093 (level 1.03036 corr 0.4038) lr 1.99e-04 0.96s/batch gpu 2.24GB rss 3.54GB | soft L_S 1.09093 (level 1.03036 corr 0.4038) teacher 0.78011 (level 0.74057 corr 0.2637) alpha 1.000
+[00:45:40] epoch 1/6 batch 40/41 loss 1.07399 (level 1.01421 corr 0.3985) lr 1.93e-04 0.93s/batch gpu 2.24GB rss 2.85GB | soft L_S 1.07399 (level 1.01421 corr 0.3985) teacher 0.76224 (level 0.72348 corr 0.2584) alpha 1.000
+[00:45:41] epoch 1/6 batch 41/41 loss 1.07569 (level 1.01588 corr 0.3988) lr 1.93e-04 0.92s/batch gpu 2.24GB rss 2.57GB | soft L_S 1.07569 (level 1.01588 corr 0.3988) teacher 0.76347 (level 0.72469 corr 0.2585) alpha 1.000
+[00:45:47] epoch 1 steps: 820 optimizer steps, 3 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 3, both 0); mean pre-clip grad norm (finite steps) student 1.7028 teacher 1.6941
+[00:45:47] epoch 1 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:45:47] epoch 1 eval (323 seqs, EMA): WP 0.682738 (t0 0.689357 t1 0.676120)
+[00:45:54] epoch 1 teacher eval (323 seqs, raw student z): teacher WP 0.777712 (t0 0.785289 t1 0.770136) | student raw WP 0.681721 | teacher - student(EMA) +0.0950 (7.2s)
+[00:46:12] epoch 2/6 batch 20/41 loss 1.04365 (level 0.98536 corr 0.3886) lr 1.80e-04 0.91s/batch gpu 3.03GB rss 3.56GB | soft L_S 1.04365 (level 0.98536 corr 0.3886) teacher 0.73933 (level 0.70149 corr 0.2523) alpha 1.000
+[00:46:30] epoch 2/6 batch 40/41 loss 1.06699 (level 1.00807 corr 0.3928) lr 1.62e-04 0.90s/batch gpu 3.03GB rss 2.87GB | soft L_S 1.06699 (level 1.00807 corr 0.3928) teacher 0.75744 (level 0.71919 corr 0.2550) alpha 1.000
+[00:46:31] epoch 2/6 batch 41/41 loss 1.06515 (level 1.00603 corr 0.3942) lr 1.61e-04 0.89s/batch gpu 3.03GB rss 2.60GB | soft L_S 1.06515 (level 1.00603 corr 0.3942) teacher 0.75713 (level 0.71869 corr 0.2563) alpha 1.000
+[00:46:37] epoch 2 steps: 820 optimizer steps, 0 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 0, both 0); mean pre-clip grad norm (finite steps) student 1.7490 teacher 1.7475
+[00:46:37] epoch 2 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:46:37] epoch 2 eval (323 seqs, EMA): WP 0.681046 (t0 0.687747 t1 0.674345)
+[00:46:44] epoch 2 teacher eval (323 seqs, raw student z): teacher WP 0.774489 (t0 0.780259 t1 0.768718) | student raw WP 0.678689 | teacher - student(EMA) +0.0934 (7.2s)
+[00:47:03] epoch 3/6 batch 20/41 loss 1.04967 (level 0.99147 corr 0.3880) lr 1.38e-04 0.91s/batch gpu 3.03GB rss 3.57GB | soft L_S 1.04967 (level 0.99147 corr 0.3880) teacher 0.73963 (level 0.70207 corr 0.2504) alpha 1.000
+[00:47:21] epoch 3/6 batch 40/41 loss 1.05739 (level 0.99880 corr 0.3906) lr 1.13e-04 0.90s/batch gpu 3.03GB rss 2.88GB | soft L_S 1.05739 (level 0.99880 corr 0.3906) teacher 0.74719 (level 0.70928 corr 0.2527) alpha 1.000
+[00:47:21] epoch 3/6 batch 41/41 loss 1.05673 (level 0.99827 corr 0.3897) lr 1.11e-04 0.89s/batch gpu 3.03GB rss 2.61GB | soft L_S 1.05673 (level 0.99827 corr 0.3897) teacher 0.74635 (level 0.70855 corr 0.2520) alpha 1.000
+[00:47:27] epoch 3 steps: 820 optimizer steps, 0 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 0, both 0); mean pre-clip grad norm (finite steps) student 1.8031 teacher 1.6602
+[00:47:27] epoch 3 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:47:27] epoch 3 eval (323 seqs, EMA): WP 0.681893 (t0 0.688771 t1 0.675015)
+[00:47:35] epoch 3 teacher eval (323 seqs, raw student z): teacher WP 0.775475 (t0 0.783606 t1 0.767344) | student raw WP 0.678934 | teacher - student(EMA) +0.0936 (7.2s)
+[00:47:53] epoch 4/6 batch 20/41 loss 1.03857 (level 0.98062 corr 0.3863) lr 8.53e-05 0.91s/batch gpu 3.03GB rss 3.57GB | soft L_S 1.03857 (level 0.98062 corr 0.3863) teacher 0.73207 (level 0.69458 corr 0.2500) alpha 1.000
+[00:48:11] epoch 4/6 batch 40/41 loss 1.04669 (level 0.98901 corr 0.3846) lr 6.06e-05 0.90s/batch gpu 3.03GB rss 2.88GB | soft L_S 1.04669 (level 0.98901 corr 0.3846) teacher 0.73564 (level 0.69846 corr 0.2478) alpha 1.000
+[00:48:11] epoch 4/6 batch 41/41 loss 1.04515 (level 0.98750 corr 0.3844) lr 5.94e-05 0.89s/batch gpu 3.03GB rss 2.61GB | soft L_S 1.04515 (level 0.98750 corr 0.3844) teacher 0.73479 (level 0.69761 corr 0.2479) alpha 1.000
+[00:48:18] epoch 4 steps: 820 optimizer steps, 1 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 1, both 0); mean pre-clip grad norm (finite steps) student 1.9886 teacher 1.5884
+[00:48:18] epoch 4 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:48:18] epoch 4 eval (323 seqs, EMA): WP 0.680690 (t0 0.687569 t1 0.673811)
+[00:48:25] epoch 4 teacher eval (323 seqs, raw student z): teacher WP 0.776268 (t0 0.784485 t1 0.768051) | student raw WP 0.679490 | teacher - student(EMA) +0.0956 (7.1s)
+[00:48:43] epoch 5/6 batch 20/41 loss 1.03015 (level 0.97313 corr 0.3801) lr 3.80e-05 0.91s/batch gpu 3.03GB rss 3.58GB | soft L_S 1.03015 (level 0.97313 corr 0.3801) teacher 0.71898 (level 0.68260 corr 0.2425) alpha 1.000
+[00:49:01] epoch 5/6 batch 40/41 loss 1.03408 (level 0.97720 corr 0.3792) lr 2.12e-05 0.90s/batch gpu 3.03GB rss 2.88GB | soft L_S 1.03408 (level 0.97720 corr 0.3792) teacher 0.72333 (level 0.68689 corr 0.2430) alpha 1.000
+[00:49:01] epoch 5/6 batch 41/41 loss 1.03705 (level 0.97987 corr 0.3812) lr 2.05e-05 0.89s/batch gpu 3.03GB rss 2.61GB | soft L_S 1.03705 (level 0.97987 corr 0.3812) teacher 0.72537 (level 0.68876 corr 0.2440) alpha 1.000
+[00:49:08] epoch 5 steps: 820 optimizer steps, 0 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 0, both 0); mean pre-clip grad norm (finite steps) student 2.1614 teacher 1.6077
+[00:49:08] epoch 5 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:49:08] epoch 5 eval (323 seqs, EMA): WP 0.680113 (t0 0.687025 t1 0.673202)
+[00:49:15] epoch 5 teacher eval (323 seqs, raw student z): teacher WP 0.775883 (t0 0.783554 t1 0.768213) | student raw WP 0.678751 | teacher - student(EMA) +0.0958 (7.2s)
+[00:49:33] epoch 6/6 batch 20/41 loss 1.00614 (level 0.95090 corr 0.3683) lr 9.91e-06 0.91s/batch gpu 3.03GB rss 3.58GB | soft L_S 1.00614 (level 0.95090 corr 0.3683) teacher 0.68833 (level 0.65359 corr 0.2316) alpha 1.000
+[00:49:51] epoch 6/6 batch 40/41 loss 1.02740 (level 0.97083 corr 0.3771) lr 6.01e-06 0.90s/batch gpu 3.03GB rss 2.88GB | soft L_S 1.02740 (level 0.97083 corr 0.3771) teacher 0.71406 (level 0.67795 corr 0.2407) alpha 1.000
+[00:49:51] epoch 6/6 batch 41/41 loss 1.03221 (level 0.97531 corr 0.3793) lr 6.00e-06 0.89s/batch gpu 3.03GB rss 2.61GB | soft L_S 1.03221 (level 0.97531 corr 0.3793) teacher 0.72038 (level 0.68392 corr 0.2431) alpha 1.000
+[00:49:58] epoch 6 steps: 820 optimizer steps, 1 skipped by GradScaler (non-finite grads: student-only 0, teacher-only 1, both 0); mean pre-clip grad norm (finite steps) student 2.3436 teacher 1.5916
+[00:49:58] epoch 6 teacher path: {'graphed': 820, 'eager': 0} (2 CUDA graphs, disabled=False)
+[00:49:58] epoch 6 eval (323 seqs, EMA): WP 0.679108 (t0 0.686007 t1 0.672209)
+[00:50:05] epoch 6 teacher eval (323 seqs, raw student z): teacher WP 0.776087 (t0 0.783766 t1 0.768408) | student raw WP 0.678896 | teacher - student(EMA) +0.0970 (7.1s)
+[00:50:05] writing held-out look-ahead labels for 323 L_0 sequences -> D:\wnn_connectome_starterpack\next\labels\xfit_LAe2e\valid_la_fold0.partial.npy (-> valid_la_fold0.npy when complete)
+[00:50:06]   32/323 valid seqs (1s, 0.03s/seq, rss 3.27GB)
+[00:50:07]   64/323 valid seqs (2s, 0.03s/seq, rss 3.31GB)
+[00:50:07]   96/323 valid seqs (2s, 0.02s/seq, rss 3.32GB)
+[00:50:08]   128/323 valid seqs (3s, 0.02s/seq, rss 3.32GB)
+[00:50:09]   160/323 valid seqs (4s, 0.02s/seq, rss 3.32GB)
+[00:50:09]   192/323 valid seqs (4s, 0.02s/seq, rss 3.32GB)
+[00:50:10]   224/323 valid seqs (5s, 0.02s/seq, rss 3.32GB)
+[00:50:11]   256/323 valid seqs (6s, 0.02s/seq, rss 3.32GB)
+[00:50:11]   288/323 valid seqs (6s, 0.02s/seq, rss 3.07GB)
+[00:50:12]   320/323 valid seqs (7s, 0.02s/seq, rss 2.80GB)
+[00:50:12]   323/323 valid seqs (7s, 0.02s/seq, rss 2.52GB)
+[00:50:12] fold 0 teacher (stored fp16) official WP on L_0: 0.776087 (t0 0.783766 t1 0.768408)
+[00:50:12] fold 0 labels written: D:\wnn_connectome_starterpack\next\labels\xfit_LAe2e\valid_la_fold0.npy (323 seqs, md5 ae791e5090fd); done

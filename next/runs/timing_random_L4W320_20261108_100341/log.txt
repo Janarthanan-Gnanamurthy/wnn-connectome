@@ -1,0 +1,6 @@
+[10:03:41] ckpt C:\Users\janag\AppData\Local\Temp\claude\8b04305891a6bd71\b073e63e-b889-470a-ae91-e69085291d85\scratchpad\l4_timing\random_L4W320.pt md5 769a8972f612 weights raw alpha [1.0, 1.0] beta [0.0, 0.0]
+[10:03:41] ONNX: 165 nodes, ops {'Add': 28, 'Clip': 1, 'Concat': 4, 'Constant': 28, 'Div': 8, 'Erf': 2, 'GRU': 4, 'Identity': 11, 'MatMul': 9, 'Mul': 19, 'Pow': 6, 'ReduceMean': 12, 'Sigmoid': 5, 'Sqrt': 6, 'Squeeze': 4, 'Sub': 10, 'Transpose': 8}
+[10:03:46] engine2 package: D:\wnn_connectome_starterpack\next\runs\timing_random_L4W320_20261108_100341\candidate_c2.zip (13919696 bytes)
+[10:04:24] group 1: {'group': 1, 'onnx_seconds': 9.9, 'onnx_vs_torch': 6.183981895446777e-07, 'c2_pkg_seconds': 5.9, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.0004945471882820129, 'c2_pkg_vs_torch': 0.0004944503307342529, 'ort_pkg_vs_onnx': 0.0}
+[10:04:24] WP on parity groups: {'torch': -0.11484846960743526, 'onnx': -0.11484844432643307, 'c2_pkg': -0.11487646261224788, 'ort_pkg': -0.11484844432643307}
+[10:04:24] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\timing_random_L4W320_20261108_100341

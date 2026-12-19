@@ -1,0 +1,6 @@
+[08:01:03] write_labels write_labels.py --kind train --groups first:2 --out-dir runs/smoke_labels --tag smokeLA --batch 2 --la runs/smoke_LAT3_20261108_080040/checkpoints/epoch001.pt
+[08:01:04] look-ahead teacher: student runs/smoke_LAT3_20261108_080040/checkpoints/epoch001.pt (raw) teacher /root/wnn_connectome_starterpack/next/runs/smoke_LAT3_20261108_080040/checkpoints/teacher_epoch001.pt md5 d692b722a57f K 25 trained_on_valid 0
+[08:01:05] created /root/wnn_connectome_starterpack/next/runs/smoke_labels/smokeLA_la.npy (10607 x 20000 x 2 fp16 NaN, 809 MB, 1.0s)
+[08:01:05] train: 2 groups requested, 0 already done, 2 to write; outputs ['la']; teachers: la=epoch001.pt(raw)
+[08:01:06]   2/2 train seqs (1s, 0.48s/seq, rss 2.18GB)
+[08:01:08] done: 2 groups written in 1.0s; coverage 2/10607; manifest /root/wnn_connectome_starterpack/next/runs/smoke_labels/smokeLA_manifest.json

@@ -1,0 +1,22 @@
+[17:59:36] run dir /root/wnn_connectome_starterpack/next/runs/ftDBR_SR416_H_20261113_175935  device cuda
+[17:59:36] init runs/DBR_SR416_s42_20261113_165507/checkpoints/epoch010.pt md5 ba62562f4a89 format next weights ema epoch 10 stored best_val_wp 0.6773650012458996 arch {'raw_input_dim': 112, 'hidden_dim': 416, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[17:59:36] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[17:59:36] base cache for comparison: None
+[17:59:36] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=4,386,726 loaded_state=True
+/root/wnn_connectome_starterpack/next/trainloop.py:429: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[17:59:55] epoch 1/6 batch 20/51 loss 1.04702 (level 0.99049 corr 0.3768) lr 9.99e-05 0.95s/batch gpu 2.73GB rss 4.43GB
+[18:00:24] epoch 1/6 batch 40/51 loss 1.06619 (level 1.00838 corr 0.3854) lr 9.83e-05 1.19s/batch gpu 2.73GB rss 4.43GB
+[18:00:44] epoch 1/6 batch 51/51 loss 1.05873 (level 1.00128 corr 0.3830) lr 9.64e-05 1.33s/batch gpu 2.73GB rss 3.49GB
+[18:00:57] epoch 1 eval (256 seqs, EMA): WP 0.676588 (t0 0.656051 t1 0.697126)
+[18:01:35] epoch 2/6 batch 20/51 loss 1.02582 (level 0.97007 corr 0.3717) lr 9.15e-05 1.89s/batch gpu 2.73GB rss 4.48GB
+[18:02:11] epoch 2/6 batch 40/51 loss 1.03148 (level 0.97576 corr 0.3714) lr 8.47e-05 1.86s/batch gpu 2.73GB rss 4.48GB
+[18:02:32] epoch 2/6 batch 51/51 loss 1.03331 (level 0.97756 corr 0.3717) lr 8.02e-05 1.86s/batch gpu 2.73GB rss 3.54GB
+[18:02:45] epoch 2 eval (256 seqs, EMA): WP 0.678756 (t0 0.659210 t1 0.698302)
+[18:03:23] epoch 3/6 batch 20/51 loss 0.99091 (level 0.93868 corr 0.3482) lr 7.12e-05 1.89s/batch gpu 2.73GB rss 4.48GB
+[18:03:59] epoch 3/6 batch 40/51 loss 0.98196 (level 0.92994 corr 0.3468) lr 6.13e-05 1.86s/batch gpu 2.73GB rss 4.48GB
+[18:04:20] epoch 3/6 batch 51/51 loss 0.97791 (level 0.92552 corr 0.3493) lr 5.56e-05 1.86s/batch gpu 2.73GB rss 3.54GB
+[18:04:32] epoch 3 eval (256 seqs, EMA): WP 0.674789 (t0 0.656421 t1 0.693156)
+[18:04:33] stop after epoch 3 (--stop-after; schedule length 6 epochs)
+[18:04:33] done

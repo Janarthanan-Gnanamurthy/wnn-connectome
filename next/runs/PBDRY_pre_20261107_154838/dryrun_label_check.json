@@ -1,0 +1,11 @@
+{
+  "items": [
+    [
+      "train",
+      0
+    ]
+  ],
+  "max_abs_label_err_vs_memmap": 0.0,
+  "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy",
+  "label_absmean": 0.5669487714767456
+}

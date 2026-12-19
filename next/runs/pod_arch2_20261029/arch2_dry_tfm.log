@@ -1,0 +1,12 @@
+[01:20:00] run dir /root/dryruns/DRY_TFM_20261029_011958 device cuda params 2,379,766 arch {'model': 'StreamTransformer', 'version': 1, 'input_variant': 'stream', 'use_in_norm': True, 'raw_input_dim': 112, 'dim': 256, 'n_layers': 4, 'attn_heads': 4, 'attn_head_dim': 64, 'attn_window': 128, 'ff_dim': 512, 'event_slots': 0, 'head': 'direct', 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06}
+[01:20:00] label check: WARNING 2 (sequence, producer) pairs with unknown provenance (train labels)
+[01:20:00] label check OK: 1 sequences, 1 label rows scanned finite, eval-leak free (0.0s)
+[01:20:02] optimizer: AdamW lr=0.0003 wd=0.1 betas=(0.9, 0.98) trainable=2,379,766 loaded_state=False
+[01:20:02] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[01:20:03] weight check: {'max_abs_weight_err': 0.0, 'warmup_weight_sum': 0.0, 'frac_scored': 0.0, 'u': None, 'w_floor': 0.1, 'scored_weight_share': 0.0}
+[01:20:03] label check (dry run, first batch): {'items': [['train', 0]], 'max_abs_label_err_vs_memmap': 0.0, 'labels': 'train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy', 'label_absmean': 0.5669487118721008}
+[01:20:03] epoch 1/1 batch 1/1 loss 0.88338 (level 0.67098 corr 1.0393) lr 1.50e-04 0.55s/batch gpu 0.11GB rss 3.13GB
+[01:20:03] epoch 1 eval (2 seqs, EMA): WP -0.020492 (t0 -0.032407 t1 -0.008576)
+[01:20:03] dry run: weights unchanged (digest 5a1d52a0d90c7eac)
+[01:20:03] done
+[01:20:03] archfam tfm: {'model': 'StreamTransformer', 'version': 1, 'input_variant': 'stream', 'use_in_norm': True, 'raw_input_dim': 112, 'dim': 256, 'n_layers': 4, 'attn_heads': 4, 'attn_head_dim': 64, 'attn_window': 128, 'ff_dim': 512, 'event_slots': 0, 'head': 'direct', 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1} params {'in_norm': 672, 'input_proj': 86272, 'out_norm': 512, 'head_direct': 16578, 'head_p': 16578, 'head_delta': 16578, 'layers': 2242576, 'total': 2379766} step MACs/row 2,594,944

@@ -1,0 +1,74 @@
+{
+ "E6fit(R scored,|y|) causal": {
+  "H scored |y| (metric)": 0.6638198965883626,
+  "H unscored |y|": 0.46092309746347276,
+  "H all |y|+0.1": 0.4792833128367415,
+  "TRAIN all |y|+0.1": 0.4564851676056675
+ },
+ "E6fit(R scored,|y|) +K10": {
+  "H scored |y| (metric)": 0.693993332807347,
+  "H unscored |y|": 0.526528996200235,
+  "H all |y|+0.1": 0.5383369319843271,
+  "TRAIN all |y|+0.1": 0.5293500458497027
+ },
+ "E6fit(R scored,|y|) +K10,25": {
+  "H scored |y| (metric)": 0.72151784478267,
+  "H unscored |y|": 0.5887922808681342,
+  "H all |y|+0.1": 0.5958063863751277,
+  "TRAIN all |y|+0.1": 0.598720788877266
+ },
+ "E6fit(R scored,|y|) +K10,25,50": {
+  "H scored |y| (metric)": 0.7490201940836658,
+  "H unscored |y|": 0.647362003453565,
+  "H all |y|+0.1": 0.6507640379301677,
+  "TRAIN all |y|+0.1": 0.6601977496572098
+ },
+ "studentfit(R all,|y|+0.1) causal": {
+  "H scored |y| (metric)": 0.6726586817350482,
+  "H unscored |y|": 0.4765884519626723,
+  "H all |y|+0.1": 0.4938173623732748,
+  "TRAIN all |y|+0.1": 0.4652050886855953
+ },
+ "studentfit(R all,|y|+0.1) +K10": {
+  "H scored |y| (metric)": 0.700066018597508,
+  "H unscored |y|": 0.5505195047068745,
+  "H all |y|+0.1": 0.560321161545667,
+  "TRAIN all |y|+0.1": 0.5430516519880393
+ },
+ "studentfit(R all,|y|+0.1) +K10,25": {
+  "H scored |y| (metric)": 0.7259645997794193,
+  "H unscored |y|": 0.6142142857122918,
+  "H all |y|+0.1": 0.6192090612776942,
+  "TRAIN all |y|+0.1": 0.6132793959810563
+ },
+ "studentfit(R all,|y|+0.1) +K10,25,50": {
+  "H scored |y| (metric)": 0.7514346737676685,
+  "H unscored |y|": 0.6710997209948257,
+  "H all |y|+0.1": 0.6725016933226499,
+  "TRAIN all |y|+0.1": 0.6725817051793788
+ },
+ "trainfit(T all,|y|+0.1;in-sample on T) causal": {
+  "H scored |y| (metric)": 0.6673211311393863,
+  "H unscored |y|": 0.46133508913559085,
+  "H all |y|+0.1": 0.48075354471737214,
+  "TRAIN all |y|+0.1": 0.4946199774990223
+ },
+ "trainfit(T all,|y|+0.1;in-sample on T) +K10": {
+  "H scored |y| (metric)": 0.6961277508351336,
+  "H unscored |y|": 0.5355508900393311,
+  "H all |y|+0.1": 0.5474993211288153,
+  "TRAIN all |y|+0.1": 0.5738433669117659
+ },
+ "trainfit(T all,|y|+0.1;in-sample on T) +K10,25": {
+  "H scored |y| (metric)": 0.7225945848188876,
+  "H unscored |y|": 0.5997606585437467,
+  "H all |y|+0.1": 0.6066664904161376,
+  "TRAIN all |y|+0.1": 0.6437608949718845
+ },
+ "trainfit(T all,|y|+0.1;in-sample on T) +K10,25,50": {
+  "H scored |y| (metric)": 0.7488888702531136,
+  "H unscored |y|": 0.656333064394883,
+  "H all |y|+0.1": 0.6594945406038084,
+  "TRAIN all |y|+0.1": 0.7037416926098252
+ }
+}

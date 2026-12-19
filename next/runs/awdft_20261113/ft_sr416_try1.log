@@ -1,0 +1,18 @@
+[20:08:16] run dir D:\wnn_connectome_starterpack\next\runs\ftAWD_SR416_H_20261113_200816  device cuda
+[20:08:16] init runs\DBR_SR416_s42_20261113_165507\checkpoints\epoch010.pt md5 ba62562f4a89 format next weights ema epoch 10 stored best_val_wp 0.6773650012458996 arch {'raw_input_dim': 112, 'hidden_dim': 416, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.25, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[20:08:16] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[20:08:16] base cache for comparison: None
+[20:08:17] AWD RNN REGULARISATION: weight-drop 0.3 on weight_hh (per chunk), locked output dropout on, locked input dropout 0.1 -> 3 GRU blocks (training only)
+[20:08:18] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=4,386,726 loaded_state=True
+[20:10:25] epoch 1/6 batch 20/51 loss 1.05892 (level 1.00154 corr 0.3826) lr 9.99e-05 6.34s/batch gpu 2.71GB rss 3.54GB
+[20:12:33] epoch 1/6 batch 40/51 loss 1.07706 (level 1.01843 corr 0.3909) lr 9.83e-05 6.36s/batch gpu 2.71GB rss 3.55GB
+[20:13:46] epoch 1/6 batch 51/51 loss 1.06991 (level 1.01162 corr 0.3886) lr 9.64e-05 6.42s/batch gpu 2.71GB rss 2.60GB
+[20:14:16] epoch 1 eval (256 seqs, EMA): WP 0.676558 (t0 0.656570 t1 0.696546)
+[20:17:29] epoch 2/6 batch 20/51 loss 1.04802 (level 0.99077 corr 0.3817) lr 9.15e-05 9.66s/batch gpu 2.71GB rss 2.20GB
+[20:21:28] epoch 2/6 batch 40/51 loss 1.05537 (level 0.99808 corr 0.3820) lr 8.47e-05 10.81s/batch gpu 2.71GB rss 2.08GB
+[20:23:38] epoch 2/6 batch 51/51 loss 1.05656 (level 0.99924 corr 0.3821) lr 8.02e-05 11.03s/batch gpu 2.71GB rss 0.74GB
+[20:24:35] epoch 2 eval (256 seqs, EMA): WP 0.678810 (t0 0.659915 t1 0.697705)
+[20:28:36] epoch 3/6 batch 20/51 loss 1.04816 (level 0.99230 corr 0.3724) lr 7.12e-05 12.01s/batch gpu 2.71GB rss 1.65GB
+[20:31:21] epoch 3/6 batch 40/51 loss 1.04139 (level 0.98557 corr 0.3721) lr 6.13e-05 10.13s/batch gpu 2.71GB rss 1.61GB
+[20:32:16] epoch 3/6 batch 51/51 loss 1.03565 (level 0.97954 corr 0.3740) lr 5.56e-05 9.02s/batch gpu 2.71GB rss 0.68GB
+[20:32:40] epoch 3 eval (256 seqs, EMA): WP 0.677316 (t0 0.658724 t1 0.695907)

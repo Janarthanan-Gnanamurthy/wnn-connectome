@@ -1,0 +1,13 @@
+[2026-11-07 14:10:20] START ADP42_pre
+[2026-11-07 14:46:23] END ADP42_pre exit=0
+[2026-11-07 14:46:23] START ADP42_ft
+[2026-11-07 14:51:40] END ADP42_ft exit=0
+seed 42: G3 0.6788 vs control 0.6767 | gain +0.0021, drop best 3 -0.0012, drop worst 3 +0.0034, seqs helped 40%
+   by class: fine +0.0091 | u.241 +0.0005 | u.469 -0.0009 | coarse -0.0022 | unchained H +0.0038
+seed 43: missing (None, None)
+[2026-11-07 14:51:44] START ADP43_pre
+[2026-11-07 15:37:05] END ADP43_pre exit=0
+[2026-11-07 15:37:05] START ADP43_ft
+[2026-11-07 15:45:00] END ADP43_ft exit=0
+[2026-11-07 15:45:00] START C43_pre
+[2026-11-07 17:13:28] STOPPED by user during C43_pre (epoch 4); C43 control incomplete -> seed-43 control falls back to ftD2_H. ADP_DONE (stopped)

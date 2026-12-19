@@ -1,0 +1,79 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 14.8,
+      "n_eval": 256,
+      "wp": 0.6781872113323033,
+      "t0": 0.6590590792157253,
+      "t1": 0.6973153434488812,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0634930729866028,
+        "level": 1.0057410130898157,
+        "corr": 0.3850137233149772,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 155.0,
+      "batches": 51,
+      "global_step": 1020,
+      "lr": 9.644481762268565e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 14.7,
+      "n_eval": 256,
+      "wp": 0.6821743066326229,
+      "t0": 0.6662372124783329,
+      "t1": 0.698111400786913,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0438531547200451,
+        "level": 0.9874315932393073,
+        "corr": 0.3761437338064698,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 151.5,
+      "batches": 51,
+      "global_step": 2040,
+      "lr": 8.026562627460262e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 14.7,
+      "n_eval": 256,
+      "wp": 0.6817472908321036,
+      "t0": 0.6668314448863026,
+      "t1": 0.6966631367779045,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0077882749777218,
+        "level": 0.9535519041559272,
+        "corr": 0.3615757950672916,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 151.6,
+      "batches": 51,
+      "global_step": 3060,
+      "lr": 5.555733079887837e-05,
+      "dry_run": false
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "ae975b43f107ffe4",
+    "end_digest": "e94f3f519d5aa060"
+  },
+  "run_dir": "C:\\Users\\qb26545\\wnn\\wnn_connectome_starterpack\\next\\runs\\ftDBT_L3H352_H_20261109_130105"
+}

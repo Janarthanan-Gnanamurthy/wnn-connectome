@@ -1,0 +1,18 @@
+[2026-11-06 07:19:40] waiting for the end-to-end run (LVY_DONE in runs/latch_local_chain.log)
+[2026-11-06 07:20:10] START pre_LATCHdet (try 1)
+[2026-11-06 10:22:52] END pre_LATCHdet exit=0
+  [07:37:24] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.625399 (t0 0.612910 t1 0.637888) | flat 89.8% (target 90.3%) jumps/1k 101.7 off-marker 10.0 | peak exact 0.008 small exact 0.471 (16s)
+  [07:37:24] epoch 1 eval (256 seqs, EMA): WP 0.669912 (t0 0.653940 t1 0.685884)
+  [07:54:02] epoch 2 STAIRCASE eval (256 seqs, EMA): WP 0.633009 (t0 0.618111 t1 0.647907) | flat 89.9% (target 90.3%) jumps/1k 101.0 off-marker 10.1 | peak exact 0.012 small exact 0.470 (16s)
+  [07:54:02] epoch 2 eval (256 seqs, EMA): WP 0.673352 (t0 0.657575 t1 0.689128)
+  [08:10:43] epoch 3 STAIRCASE eval (256 seqs, EMA): WP 0.634570 (t0 0.621479 t1 0.647660) | flat 89.8% (target 90.3%) jumps/1k 102.1 off-marker 10.0 | peak exact 0.013 small exact 0.471 (16s)
+  [08:10:43] epoch 3 eval (256 seqs, EMA): WP 0.675398 (t0 0.661371 t1 0.689424)
+  [08:27:25] epoch 4 STAIRCASE eval (256 seqs, EMA): WP 0.637936 (t0 0.622913 t1 0.652958) | flat 89.7% (target 90.3%) jumps/1k 103.1 off-marker 10.7 | peak exact 0.016 small exact 0.465 (16s)
+  [08:27:25] epoch 4 eval (256 seqs, EMA): WP 0.676112 (t0 0.662568 t1 0.689657)
+  [08:44:07] epoch 5 STAIRCASE eval (256 seqs, EMA): WP 0.637159 (t0 0.623061 t1 0.651257) | flat 89.7% (target 90.3%) jumps/1k 103.3 off-marker 10.9 | peak exact 0.016 small exact 0.465 (17s)
+  [08:44:07] epoch 5 eval (256 seqs, EMA): WP 0.675767 (t0 0.661511 t1 0.690023)
+  [09:45:44] epoch 6 STAIRCASE eval (256 seqs, EMA): WP 0.637974 (t0 0.623383 t1 0.652565) | flat 89.8% (target 90.3%) jumps/1k 102.5 off-marker 10.5 | peak exact 0.018 small exact 0.462 (20s)
+  [09:45:44] epoch 6 eval (256 seqs, EMA): WP 0.676318 (t0 0.662059 t1 0.690576)
+  [10:22:48] epoch 7 STAIRCASE eval (256 seqs, EMA): WP 0.637463 (t0 0.621964 t1 0.652962) | flat 89.8% (target 90.3%) jumps/1k 102.4 off-marker 10.4 | peak exact 0.017 small exact 0.461 (49s)
+  [10:22:48] epoch 7 eval (256 seqs, EMA): WP 0.676273 (t0 0.661934 t1 0.690613)
+[2026-11-06 10:22:52] DET_DONE

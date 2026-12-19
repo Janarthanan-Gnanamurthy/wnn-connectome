@@ -1,0 +1,9 @@
+[21:34:37] START I1B_drop
+[21:54:10] END I1B_drop exit=0
+[21:54:10] START I1B_ctrl
+[22:04:36] END I1B_ctrl exit=0
+[21:44:20] epoch 1 eval (256 seqs, EMA): WP 0.669062 (t0 0.654242 t1 0.683883)
+[21:54:07] epoch 2 eval (256 seqs, EMA): WP 0.670058 (t0 0.654137 t1 0.685980)
+[21:59:29] epoch 1 eval (256 seqs, EMA): WP 0.668485 (t0 0.653064 t1 0.683905)
+[22:04:35] epoch 2 eval (256 seqs, EMA): WP 0.670679 (t0 0.654922 t1 0.686435)
+[22:04:37] I1B_DONE

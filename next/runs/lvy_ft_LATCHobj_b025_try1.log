@@ -1,0 +1,25 @@
+[12:58:50] run dir D:\wnn_connectome_starterpack\next\runs\ftLATCHobj_b025_H_20261106_125850  device cuda
+[12:58:50] init runs\D_LATCHdet_s42_20261106_072028\checkpoints\epoch007.pt md5 faf118492483 format next+latch weights ema epoch 7 stored best_val_wp 0.6762733319598585 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[12:58:50] confidence gate: tau learned per class, init 0.200, 0.200, 0.200, 0.200 keep 0.5 (x tau) big 1.0 in training (soft width 0.05, head detached) and at evaluation | hit loss 0.25 (|y| >= 1.0)
+[12:58:50] init checkpoint lacks ['conf_tau_logit']: default values, AdamW moments kept for every other parameter
+[12:58:50] Lattice Latch: {'band': 4, 'gamma': 2.0, 'w_floor': 0.10000000149011612, 'tau': 0.5, 'latch_mid': 64, 'level_mid': 128} | loss stair 1.0 (floor 0.1, corr 0.15) jump-kernel 0.1 revision-rate target 0.02 (dual lr 1.0) ramp 0 | optimizer load
+[12:58:50] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[12:58:50] base cache for comparison: None
+[12:58:53] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=1,276,052 loaded_state=True
+[level] mean CE over the last 200 chunks: 1.5795
+[latch] last 200 chunks: stair mse 1.0820 corr 0.4371 | jump CE 0.4425 acc 0.860 | revisions/no-marker row 0.0333 (target 0.02) price 1.188 | flat 0.870 | hit loss 0.8122 | gate fires 3.29% of rows, tau c0=0.200 c1=0.200 c2=0.201 c3=0.200 | ramp 1.00 step 200
+[level] mean CE over the last 200 chunks: 1.6366
+[latch] last 200 chunks: stair mse 1.0451 corr 0.4259 | jump CE 0.4922 acc 0.844 | revisions/no-marker row 0.0257 (target 0.02) price 3.418 | flat 0.882 | hit loss 0.8588 | gate fires 2.11% of rows, tau c0=0.200 c1=0.200 c2=0.203 c3=0.201 | ramp 1.00 step 400
+[13:00:24] epoch 1/6 batch 20/51 loss 4.29612 (level 1.00040 corr 0.3820) lr 9.99e-05 4.56s/batch gpu 2.50GB rss 3.85GB
+[level] mean CE over the last 200 chunks: 1.5608
+[latch] last 200 chunks: stair mse 1.0742 corr 0.4590 | jump CE 0.4508 acc 0.861 | revisions/no-marker row 0.0178 (target 0.02) price 3.596 | flat 0.884 | hit loss 0.8843 | gate fires 1.84% of rows, tau c0=0.199 c1=0.200 c2=0.205 c3=0.201 | ramp 1.00 step 600
+[level] mean CE over the last 200 chunks: 1.5867
+[latch] last 200 chunks: stair mse 1.0625 corr 0.4502 | jump CE 0.4763 acc 0.853 | revisions/no-marker row 0.0171 (target 0.02) price 3.035 | flat 0.888 | hit loss 0.8756 | gate fires 2.02% of rows, tau c0=0.199 c1=0.201 c2=0.206 c3=0.202 | ramp 1.00 step 800
+[13:01:54] epoch 1/6 batch 40/51 loss 4.31665 (level 1.01806 corr 0.3907) lr 9.83e-05 4.54s/batch gpu 2.51GB rss 3.85GB
+[level] mean CE over the last 200 chunks: 1.6394
+[latch] last 200 chunks: stair mse 1.0436 corr 0.4332 | jump CE 0.5145 acc 0.841 | revisions/no-marker row 0.0194 (target 0.02) price 2.779 | flat 0.885 | hit loss 0.8610 | gate fires 2.90% of rows, tau c0=0.199 c1=0.200 c2=0.209 c3=0.202 | ramp 1.00 step 1000
+[13:02:44] epoch 1/6 batch 51/51 loss 4.31499 (level 1.01068 corr 0.3880) lr 9.65e-05 4.52s/batch gpu 2.51GB rss 2.91GB
+[13:03:15] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.635804 (t0 0.616382 t1 0.655226) | flat 89.5% (target 90.3%) jumps/1k 105.1 off-marker 12.3 | peak exact 0.117 small exact 0.449 (17s)
+[13:03:15] epoch 1 eval (256 seqs, EMA): WP 0.677195 (t0 0.660324 t1 0.694066)
+[level] mean CE over the last 200 chunks: 1.5717
+[latch] last 200 chunks: stair mse 1.0165 corr 0.4331 | jump CE 0.4774 acc 0.855 | revisions/no-marker row 0.0189 (target 0.02) price 2.447 | flat 0.882 | hit loss 0.8671 | gate fires 2.50% of rows, tau c0=0.199 c1=0.200 c2=0.211 c3=0.203 | ramp 1.00 step 1200

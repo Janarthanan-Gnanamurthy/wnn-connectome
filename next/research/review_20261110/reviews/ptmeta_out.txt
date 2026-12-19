@@ -1,0 +1,222 @@
+== artifacts_attngru/attngru_best_checkpoint.pt 1185637
+  storages: 75  pickle bytes: 11755
+    [int] step = 19500
+    [int] epoch = 3
+    raw_wp = 0.6598466909782805
+    cal_wp = 0.6598718690724328
+    mu_0 = -0.2719438672065735
+    std_0 = 0.7937381267547607
+    mu_1 = -0.24768023192882538
+    std_1 = 0.830027163028717
+    best_tau = 0.8
+    alpha_0 = 1.0078890921755785
+    alpha_1 = 0.9638238790654154
+    beta_0 = 0.27408925744154944
+    beta_1 = 0.23872012190546224
+    wp_calibrated = 0.6598718693236321
+    t0_calibrated = 0.6420379463712917
+    t1_calibrated = 0.6777057922759723
+== artifacts_baseline/baseline_best_checkpoint.pt 2317098
+  storages: 24  pickle bytes: 4118
+    [int] step = 39000
+    [int] epoch = 3
+    raw_wp = 0.6602590022358619
+    cal_wp = 0.6602585215506473
+    mu_0 = -0.28374359011650085
+    std_0 = 0.820832371711731
+    mu_1 = -0.24684004485607147
+    std_1 = 0.846193253993988
+    best_tau = 0.75
+    alpha_0 = 0.91370665418078
+    alpha_1 = 0.8863223577593405
+    beta_0 = 0.2592584063705906
+    beta_1 = 0.21877985054625465
+    wp_calibrated = 0.6602585210119668
+    t0_calibrated = 0.6442168680825734
+    t1_calibrated = 0.6763001739413602
+== artifacts_discrete_resgru/resgru_discrete_best_checkpoint.pt 1340710
+  storages: 48  pickle bytes: 7994
+    [int] epoch = 1
+    cal_wp = 0.14860098579809494
+== artifacts_joint_resgru/resgru_joint_best_checkpoint.pt 1301810
+  storages: 36  pickle bytes: 6320
+    [int] epoch = 3
+    cal_wp = 0.6717290563757696
+== artifacts_mdn_resgru_compact/mdn_resgru_t0focus_best_checkpoint.pt 804186
+  storages: 33  pickle bytes: 6335
+    [int] epoch = 3
+    blend_wp = 0.6720812826268094
+    cal_wp = 0.6727004745115872
+    best_calibrated_wp_seen = 0.6727004745115872
+    target0_loss_weight = 1.2
+    target1_loss_weight = 1.0
+== artifacts_mdn_resgru_transition_weighted/mdn_resgru_transition_weighted_best_checkpoint.pt 1052346
+  storages: 34  pickle bytes: 6519
+    [int] epoch = 1
+    blend_wp = 0.6607211874599701
+    cal_wp = 0.6617314555547895
+    best_calibrated_wp_seen = 0.6617314555547895
+    target0_loss_weight = 1.2
+    target1_loss_weight = 1.0
+    transition_level_boost = 1.0
+== artifacts_peak_joint_resgru/resgru_peak_joint_best_checkpoint.pt 1304759
+  storages: 47  pickle bytes: 7764
+    [int] epoch = 3
+    cal_wp = 0.6691542975486005
+== artifacts_regime_joint_resgru/regime_joint_best_checkpoint.pt 1280972
+  storages: 41  pickle bytes: 6974
+    [int] epoch = 1
+    cal_wp = 0.6659108389586366
+== artifacts_resgru/resgru_best_checkpoint.pt 2681434
+  storages: 54  pickle bytes: 8363
+    [int] step = 48000
+    [int] epoch = 4
+    raw_wp = 0.6632838540306196
+    cal_wp = 0.6632814429181787
+    mu_0 = -0.29454243183135986
+    std_0 = 0.8041009902954102
+    mu_1 = -0.2306085228919983
+    std_1 = 0.8392049074172974
+    best_tau = 0.8
+    alpha_0 = 0.9948999064235656
+    alpha_1 = 0.9532832719747163
+    beta_0 = 0.2930402378667894
+    beta_1 = 0.2198352472477404
+    wp_calibrated = 0.6632814427315281
+    t0_calibrated = 0.6464424039201169
+    t1_calibrated = 0.6801204815429395
+== artifacts_resgru_auxiliary/checkpoint_best.pt 5389162
+  storages: 164  pickle bytes: 17283
+    [int] epoch = 7
+    [int] global_step = 53480
+    best_val_wp = 0.6740249223591067
+    decay = 0.999
+    [str] 28 -> 'cpu'
+    lr = 9.9920178341076e-05
+    betas = 0.9
+    eps = 1e-08
+    weight_decay = 0.01
+    amsgrad = False
+    maximize = False
+    capturable = False
+    differentiable = False
+    fused = True
+    initial_lr = 0.0004
+    [int] last_epoch = 53476
+    verbose = False
+    [int] _step_count = 7637
+    _get_lr_called_within_step = False
+    scale = 32768.0
+    growth_factor = 2.0
+    backoff_factor = 0.5
+    [int] growth_interval = 2000
+    [int] _growth_tracker = 39
+== artifacts_resgru_auxiliary/checkpoint_latest.pt 5389498
+  storages: 164  pickle bytes: 17288
+    [int] epoch = 13
+    [int] global_step = 99320
+    best_val_wp = 0.6740249223591067
+    decay = 0.999
+    [str] 28 -> 'cpu'
+    lr = 1.7417936182487692e-05
+    betas = 0.9
+    eps = 1e-08
+    weight_decay = 0.01
+    amsgrad = False
+    maximize = False
+    capturable = False
+    differentiable = False
+    fused = True
+    initial_lr = 0.0004
+    [int] last_epoch = 99298
+    verbose = False
+    [int] _step_count = 53459
+    _get_lr_called_within_step = False
+    scale = 65536.0
+    growth_factor = 2.0
+    backoff_factor = 0.5
+    [int] growth_interval = 2000
+    [int] _growth_tracker = 343
+== artifacts_resgru_auxiliary/resgru_auxiliary_best_checkpoint.pt 1346722
+  storages: 28  pickle bytes: 5081
+    [int] epoch = 3
+    best_val_wp = 0.6699377460331764
+    [int] global_step = 45840
+== artifacts_resgru_auxiliary/resgru_auxiliary_epoch1.pt 1346434
+  storages: 28  pickle bytes: 5078
+    [int] epoch = 1
+    best_val_wp = 0.6629576125955167
+    [int] global_step = 15280
+== artifacts_resgru_auxiliary/resgru_auxiliary_epoch2.pt 1346434
+  storages: 28  pickle bytes: 5078
+    [int] epoch = 2
+    best_val_wp = 0.669336598939769
+    [int] global_step = 30560
+== artifacts_resgru_auxiliary/resgru_auxiliary_epoch3.pt 1346434
+  storages: 28  pickle bytes: 5081
+    [int] epoch = 3
+    best_val_wp = 0.6699377460331764
+    [int] global_step = 45840
+== artifacts_resgru_auxiliary/resgru_auxiliary_epoch5.pt 1346960
+  storages: 34  pickle bytes: 4385
+    [int] epoch = 5
+    [str] 0 -> 'cpu'
+    best_val_wp = 0.671972
+== artifacts_resgru_gated_jump/resgru_gated_jump_best_checkpoint.pt 961866
+  storages: 20  pickle bytes: 3455
+    [int] epoch = 3
+    cal_wp = 0.6479572670734779
+== artifacts_resgru_peak_aware/resgru_peak_aware_best_checkpoint.pt 1033904
+  storages: 30  pickle bytes: 5230
+    [int] epoch = 3
+    cal_wp = 0.6672320833361013
+== artifacts_resgru_transition/resgru_trans_best_checkpoint.pt 1789462
+  storages: 38  pickle bytes: 6399
+    [int] epoch = 3
+    t0 = 0.6661823148381977
+    t1 = 0.6657098020488368
+    weighted_pearson = 0.6659460584435173
+    [int] blocks = 256
+    [int] blocks_with_scored_rows = 256
+    [int] selected_rows = 480513
+    [int] effective_scored_rows = 480513
+    [str] metric_specification -> 'global_wp'
+    [str] global_wp -> 'aggregation'
+    mu_0 = -0.22636331617832184
+    std_0 = 0.5139214992523193
+    mu_1 = -0.2001149207353592
+    std_1 = 0.5253005027770996
+    best_tau_0 = 0.85
+    best_tau_1 = 0.85
+    alpha_0 = 1.6539490977447446
+    alpha_1 = 1.6181214286038479
+    beta_0 = 0.37439340255564374
+    beta_1 = 0.32381024142524517
+    w0_cal = 0.6671253390921164
+    w1_cal = 0.6668670713364091
+    wp_cal = 0.6669962052142627
+== artifacts_resgru_v2/resgru_v2_best_checkpoint.pt 1763874
+  storages: 60  pickle bytes: 8802
+    [int] epoch = 4
+    t0 = 0.6844666112932568
+    t1 = 0.6739316686470121
+    weighted_pearson = 0.6791991399701345
+    [int] blocks = 256
+    [int] blocks_with_scored_rows = 256
+    [int] selected_rows = 480513
+    [int] effective_scored_rows = 480513
+    [str] metric_specification -> 'global_wp'
+    [str] global_wp -> 'aggregation'
+    mu_0 = -0.28334638476371765
+    std_0 = 0.8208828568458557
+    mu_1 = -0.22003944218158722
+    std_1 = 0.8501795530319214
+    best_tau_0 = 0.8
+    best_tau_1 = 0.8
+    alpha_0 = 0.9745604909741987
+    alpha_1 = 0.9409776995306811
+    beta_0 = 0.2761381918510929
+    beta_1 = 0.20705220811004427
+    w0_cal = 0.6844871340421689
+    w1_cal = 0.6739391865479478
+    wp_cal = 0.6792131602950584

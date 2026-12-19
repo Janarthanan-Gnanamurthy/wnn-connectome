@@ -1,0 +1,39 @@
+== [11:18:44] CMP start
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_024stt57: OK err=1.10e-02 isa=47 i8_layout=1 q4=14 child=True
+A: engine c variant native-i8 wfmt 2 self-test 1.10e-02 build 9s q4='WX,RH,GATE'
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_x339m8ot: OK err=1.10e-02 isa=111 i8_layout=1 q4=14 child=True
+B: engine c variant native-i8 wfmt 2 self-test 1.10e-02 build 8s q4='WX,RH,GATE'
+  valid 1: bit-identical True max|d| 0.0e+00 finite True
+  valid 6: bit-identical True max|d| 0.0e+00 finite True
+  valid 13: bit-identical True max|d| 0.0e+00 finite True
+  valid 23: bit-identical True max|d| 0.0e+00 finite True
+  valid 39: bit-identical True max|d| 0.0e+00 finite True
+  valid 51: bit-identical True max|d| 0.0e+00 finite True
+  valid 54: bit-identical True max|d| 0.0e+00 finite True
+  valid 61: bit-identical True max|d| 0.0e+00 finite True
+  valid 65: bit-identical True max|d| 0.0e+00 finite True
+  valid 88: bit-identical True max|d| 0.0e+00 finite True
+  valid 93: bit-identical True max|d| 0.0e+00 finite True
+  valid 96: bit-identical True max|d| 0.0e+00 finite True
+  valid 114: bit-identical True max|d| 0.0e+00 finite True
+  valid 118: bit-identical True max|d| 0.0e+00 finite True
+  valid 130: bit-identical True max|d| 0.0e+00 finite True
+  valid 135: bit-identical True max|d| 0.0e+00 finite True
+RESULT 16 H seqs (320000 rows): sequences not bit-identical 0, max|d| 0.0e+00 | engine us/row A 100.2 B 128.1 (unpinned) ratio 1.278
+== [11:20:17] TIMING start
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_zixpjlw6: OK err=5.27e-04 isa=15 child=True
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_u_5uuwio: OK err=1.10e-02 isa=47 i8_layout=1 q4=14 child=True
+solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_9e9m0r81: OK err=1.10e-02 isa=111 i8_layout=1 q4=14 child=True
+pair_vpemu_FORCEEMU.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_7rtv3_d5: OK err=7.63e-04 isa=47 i8_layout=0 q4=0 child=True
+pair_vp_L0.zip: engine c
+timing rows: valid group 1, a6 marker rows 4.1%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                         79.7 us/row (reps 82, 80, 79, 80, 79) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.1 min (x1.25 margin)
+  solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip                69.8 us/row (reps 70, 70, 70, 70, 70) | x0.88 vs reference | projected 37.2 min (x1.0) .. 46.5 min (x1.25 margin)
+  pair_vpemu_FORCEEMU.zip                             80.6 us/row (reps 81, 81, 80, 80, 81) | x1.01 vs reference | projected 42.9 min (x1.0) .. 53.7 min (x1.25 margin)
+  pair_vp_L0.zip                                     142.9 us/row (reps 150, 142, 143, 144, 143) | x1.79 vs reference | projected 76.2 min (x1.0) .. 95.3 min (x1.25 margin)
+== [11:20:39] CHECKS_DONE

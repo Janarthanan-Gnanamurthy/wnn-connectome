@@ -1,0 +1,8 @@
+[2026-11-08 07:51:00] finisher start (pod golden-matrix-6f 82.67.147.193:35099)
+[2026-11-08 08:39:15] PULLED_GATE_LOGS
+[2026-11-08 08:39:15] GATE_FAILED:  TEACHER_DONE runs/LAT3_s44_20261108_080110 teacher H WP 0.757998 (LAe2e 2x128: 0.757982; gate > 0.760)
+Workspace: Janarthanan Gnanamurthy's workspace (owner) · personal
+Removed 1 pod(s): golden-matrix-6f
+removed Pure Lion Apricot — 51m at $0.67/h ≈ $0.57
+[2026-11-08 08:39:34] POD_REMOVED
+[2026-11-08 08:39:34] FINISH_DONE

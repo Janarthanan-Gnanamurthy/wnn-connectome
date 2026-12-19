@@ -1,0 +1,108 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 14.6,
+      "n_eval": 256,
+      "wp": 0.06550554986636503,
+      "t0": 0.030586523815303645,
+      "t1": 0.10042457591742641,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "stair": {
+        "wp": 0.0,
+        "t0": 0.0,
+        "t1": 0.0,
+        "look": {
+          "0": {
+            "flat": 1.0,
+            "target_flat": 0.8598032810792542,
+            "jumps_per_1k": 0.0,
+            "offmarker_jumps_per_1k": 0.0,
+            "peak_exact": 0.0,
+            "small_exact": 0.0
+          },
+          "1": {
+            "flat": 1.0,
+            "target_flat": 0.9100394492185537,
+            "jumps_per_1k": 0.0,
+            "offmarker_jumps_per_1k": 0.0,
+            "peak_exact": 0.0,
+            "small_exact": 0.0
+          },
+          "2": {
+            "flat": 1.0,
+            "target_flat": 0.9605511933625465,
+            "jumps_per_1k": 0.0,
+            "offmarker_jumps_per_1k": 0.0,
+            "peak_exact": 0.0,
+            "small_exact": 0.0
+          },
+          "3": {
+            "flat": 1.0,
+            "target_flat": 0.8862393106018728,
+            "jumps_per_1k": 0.0,
+            "offmarker_jumps_per_1k": 0.0,
+            "peak_exact": 0.0,
+            "small_exact": 0.0
+          },
+          "all": {
+            "flat": 1.0,
+            "target_flat": 0.903142412150108,
+            "jumps_per_1k": 0.0,
+            "offmarker_jumps_per_1k": 0.0,
+            "peak_exact": 0.0,
+            "small_exact": 0.0
+          }
+        },
+        "seconds": 17.0,
+        "latch": {
+          "band": 4,
+          "gamma": 1.0,
+          "w_floor": 0.1,
+          "tau": 0.5,
+          "latch_mid": 64,
+          "level_mid": 128
+        },
+        "kappa_m": [
+          0.9994755387306213,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "theta0": [
+          -2.9941179752349854,
+          -2.993868589401245
+        ],
+        "price": 0.0
+      },
+      "train_loss": {
+        "total": 2.581737780570984,
+        "level": 0.7460131958127022,
+        "corr": 0.9940850734710693,
+        "jump": 0.5554686054587364,
+        "delta": 0.29845916107296944,
+        "hard_total": 2.823395186662674,
+        "hard_level": 2.1999253898859026,
+        "hard_corr": 1.0291315972805024
+      },
+      "train_seconds": 5.3,
+      "batches": 1,
+      "global_step": 20,
+      "lr": 0.00028392891238267616,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "4d501e8231375973",
+    "end_digest": "68b448b48cd12e36"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\smoke_D_LATCH_20261106_003557"
+}

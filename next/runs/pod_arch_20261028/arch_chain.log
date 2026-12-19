@@ -1,0 +1,32 @@
+[22:20:14] dataset + labels ready; lanes: ctrl tfm mingru hyb
+[22:20:29] dry-run ctrl ok
+[22:20:40] dry-run tfm ok
+[22:20:52] dry-run mingru ok
+[22:21:05] dry-run hyb ok
+[22:21:05] START CTRL_D256 gpu0
+[22:21:25] START TFM256L4 gpu1
+[22:21:45] START MGU256L4 gpu0
+[22:22:05] START HYB256 gpu1
+[23:08:49] END CTRL_D256 exit=0
+[23:09:14] copied CTRL_D256 to volume
+[23:09:14] START ftCTRL_H gpu0 (init runs/CTRL_D256_20261028_222106/checkpoints/epoch007.pt)
+[23:18:07] END ftCTRL_H exit=0
+[23:18:29] copied ftCTRL_H to volume
+[23:20:41] END HYB256 exit=0
+[23:21:08] copied HYB256 to volume
+[23:21:08] START ftHYB256_H gpu1 (init runs/HYB256_20261028_222206/checkpoints/epoch007.pt)
+[23:31:31] END ftHYB256_H exit=0
+[23:31:40] END MGU256L4 exit=0
+[23:31:57] copied ftHYB256_H to volume
+[23:32:11] copied MGU256L4 to volume
+[23:32:11] START ftMGU256L4_H gpu0 (init runs/MGU256L4_20261028_222146/checkpoints/epoch007.pt)
+[23:38:55] END ftMGU256L4_H exit=0
+[23:39:18] copied ftMGU256L4_H to volume
+[23:42:07] START ftMGU256L4_lr5e5_H gpu0 (extra, user OK)
+[23:47:46] END TFM256L4 exit=0
+[23:48:14] copied TFM256L4 to volume
+[23:48:14] START ftTFM256L4_H gpu1 (init runs/TFM256L4_20261028_222126/checkpoints/epoch007.pt)
+[23:48:51] END ftMGU256L4_lr5e5_H exit=0
+[23:55:34] END ftTFM256L4_H exit=0
+[23:55:58] copied ftTFM256L4_H to volume
+[23:55:58] ARCH_DONE

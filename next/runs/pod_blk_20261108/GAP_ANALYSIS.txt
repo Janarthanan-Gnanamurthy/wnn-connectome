@@ -1,0 +1,44 @@
+1. FIT vs GENERALISATION, final pretrain epoch (losses are epoch averages with dropout; comparable within a label group)
+   model                      labels    params | soft lvl soft corr | TRUE lvl TRUE corr |   H pre  H ft e2
+   2x256 highway              old     missing
+   3x256 highway              old        1.68M |  0.08756   0.10861 |  1.22655   0.51599 |  0.6768   0.6798
+   4x256 highway              old        2.21M |  0.08689   0.10769 |  1.22332   0.51378 |  0.6767   0.6797
+   3x256 highway 12-epoch     old        1.68M |  0.08324   0.10262 |  1.19960   0.49806 |  0.6761   0.6796
+   4x256 highway              new        2.21M |  0.08702   0.10244 |  1.21149   0.50599 |  0.6769   0.6801
+   3x320 highway (LB-best)    new        2.60M |  0.08664   0.10192 |  1.20827   0.50379 |  0.6766   0.6803
+   3x384 resscale             new        2.82M |  0.08879   0.10469 |  1.21516   0.50847 |  0.6758   0.6773
+   3x384 lrgate               new        3.04M |  0.08620   0.10131 |  1.20498   0.50158 |  0.6749   0.6787
+   3x320 highway TD97         new+TD     2.60M |  0.03546   0.04910 |  1.21471   0.50766 |  0.6774   0.6813
+   3x384 plain TD97           new+TD     2.82M |  0.03705   0.05138 |  1.22048   0.51162 |  0.6760   0.6794
+
+   Training curves (TRUE-target corr loss by epoch, lower = fits train truth better):
+   3x256 highway              0.5696 0.5380 0.5315 0.5270 0.5228 0.5189 0.5160   | H 0.6713 0.6739 0.6746 0.6755 0.6761 0.6765 0.6768
+   4x256 highway              0.5675 0.5377 0.5308 0.5260 0.5214 0.5170 0.5138   | H 0.6716 0.6738 0.6747 0.6759 0.6760 0.6764 0.6767
+   3x256 highway 12-epoch     0.5759 0.5390 0.5326 0.5285 0.5249 0.5207 0.5160 0.5116 0.5072 0.5030 0.4995 0.4981   | H 0.6702 0.6727 0.6736 0.6747 0.6754 0.6759 0.6760 0.6762 0.6760 0.6762 0.6762 0.6761
+   4x256 highway              0.5665 0.5342 0.5262 0.5204 0.5149 0.5098 0.5060   | H 0.6724 0.6744 0.6757 0.6767 0.6767 0.6768 0.6769
+   3x320 highway (LB-best)    0.5647 0.5337 0.5258 0.5198 0.5139 0.5081 0.5038   | H 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   3x384 resscale             0.5716 0.5366 0.5289 0.5234 0.5178 0.5125 0.5085   | H 0.6697 0.6732 0.6748 0.6755 0.6756 0.6758 0.6758
+   3x384 lrgate               0.5648 0.5340 0.5260 0.5197 0.5131 0.5065 0.5016   | H 0.6725 0.6748 0.6751 0.6754 0.6750 0.6752 0.6749
+   3x320 highway TD97         0.5639 0.5335 0.5264 0.5211 0.5160 0.5113 0.5077   | H 0.6739 0.6751 0.6765 0.6766 0.6770 0.6773 0.6774
+   3x384 plain TD97           0.5713 0.5370 0.5293 0.5242 0.5194 0.5150 0.5116   | H 0.6731 0.6740 0.6754 0.6757 0.6756 0.6758 0.6760
+
+2. WHERE THE GAP SITS vs the LB-best 3x320 (fine-tune e2, and pretrain e7)
+   3x384 resscale     ft e2: -0.0030 | unch -0.0032 chained -0.0027 | fine -0.0012 u.241 -0.0019 u.469 -0.0003 coarse -0.0079 | most-hurt seqs: top5 -0.0013 top20 -0.0028, helped 55%
+   3x384 resscale     pre e7: -0.0008 | unch -0.0007 chained -0.0013 | fine -0.0005 u.241 -0.0005 u.469 -0.0012 coarse -0.0025 | most-hurt seqs: top5 -0.0009 top20 -0.0018, helped 51%
+   3x384 lrgate       ft e2: -0.0016 | unch -0.0014 chained -0.0025 | fine -0.0009 u.241 -0.0015 u.469 +0.0027 coarse -0.0046 | most-hurt seqs: top5 -0.0014 top20 -0.0028, helped 61%
+   3x384 lrgate       pre e7: -0.0017 | unch -0.0019 chained -0.0013 | fine -0.0004 u.241 -0.0007 u.469 +0.0006 coarse -0.0055 | most-hurt seqs: top5 -0.0011 top20 -0.0022, helped 57%
+   3x320 TD97         ft e2: +0.0009 | unch +0.0005 chained +0.0017 | fine +0.0038 u.241 -0.0016 u.469 -0.0000 coarse -0.0000 | most-hurt seqs: top5 -0.0010 top20 -0.0020, helped 38%
+   3x320 TD97         pre e7: +0.0008 | unch +0.0009 chained +0.0002 | fine +0.0041 u.241 -0.0025 u.469 -0.0002 coarse -0.0002 | most-hurt seqs: top5 -0.0005 top20 -0.0014, helped 37%
+   4x256 new labels   ft e2: -0.0002 | unch -0.0012 chained +0.0026 | fine +0.0003 u.241 -0.0007 u.469 +0.0014 coarse -0.0011 | most-hurt seqs: top5 -0.0013 top20 -0.0026, helped 51%
+   4x256 new labels   pre e7: +0.0003 | unch +0.0008 chained -0.0014 | fine +0.0024 u.241 +0.0001 u.469 +0.0003 coarse -0.0018 | most-hurt seqs: top5 -0.0011 top20 -0.0021, helped 43%
+
+3. PLATEAU: pretrain H (final epoch) vs size, 7-epoch recipe
+     1.68M  3x256 highway              old     H 0.6768
+     1.68M  3x256 highway 12-epoch     old     H 0.6761
+     2.21M  4x256 highway              old     H 0.6767
+     2.21M  4x256 highway              new     H 0.6769
+     2.60M  3x320 highway (LB-best)    new     H 0.6766
+     2.60M  3x320 highway TD97         new+TD  H 0.6774
+     2.82M  3x384 plain TD97           new+TD  H 0.6760
+     2.82M  3x384 resscale             new     H 0.6758
+     3.04M  3x384 lrgate               new     H 0.6749

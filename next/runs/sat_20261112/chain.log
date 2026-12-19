@@ -1,0 +1,24 @@
+[2026-11-12 01:22:11] START ftSAT_b05_H (self-beta 0.5, warm 1, ramp 1)
+[2026-11-12 01:49:10] START ftPA_03_H (prev-aux 0.3, in parallel with step 1)
+[2026-11-12 02:00:30] FAILED ftPA_03_H
+[2026-11-12 02:00:30] PA_DONE
+[2026-11-12 02:03:49] FAILED ftSAT_b05_H
+[2026-11-12 02:03:49] START ftSAT_b08_H (self-beta 0.8, warm 1, ramp 1)
+[2026-11-12 02:03:49] STOPPED ftSAT_b05_H after epoch 5: WP 0.671467 <= epoch 4 WP 0.676622 (user rule); the chain continues with beta 0.8
+[2026-11-12 02:28:32] FAILED ftSAT_b08_H
+[2026-11-12 02:28:32] SAT_DONE
+[2026-11-12 02:28:32] STOPPED ftSAT_b08_H after epoch 4: WP 0.680104 < epoch 3 WP 0.680979 (user rule)
+[2026-11-12 02:28:35] START DPA_L3H320_s42 pretrain (LB-best recipe + prev-aux 0.3)
+[2026-11-12 04:43:36] DONE DPA_L3H320_s42 e1 0.672998 e2 0.674937 e3 0.676498 e4 0.675852 e5 0.676264 e6 0.676783 e7 0.677049 
+[2026-11-12 04:43:36] START all-valid eval DPA vs LB-best pretrain
+[2026-11-12 04:49:24] DONE all-valid: | DPA | 2.64M | 0.6898 | **0.6033** | 0.8022 | 0.7752 | 0.7347 | 0.4415 | 0.6770 | 0.5990 | 0.6040 | -0.0010 [-0.0019,-0.0001] P>0 0.01 | -0.0004 [-0.0012,+0.0004] P>0 0.13 | LB-best recipe + prev-aux
+[2026-11-12 04:49:24] START ftDPA_H (LB-best ft recipe + prev-aux 0.3)
+[2026-11-12 04:49:30] FAILED ftDPA_H
+[2026-11-12 04:49:30] DPA_DONE
+[2026-11-12 04:49:31] GUARD START ftDPA_H (rerun)
+[2026-11-12 04:49:36] GUARD FAILED ftDPA_H (second failure: left for the morning)
+[2026-11-12 04:49:36] GUARD_DONE
+[2026-11-12 04:50:36] START ftDPA_H (fixed optimizer load, try 1)
+[2026-11-12 05:17:14] DONE ftDPA_H e1 0.677864 e2 0.680502 e3 0.678860 e4 0.669898 e5 0.656297 e6 0.647614 
+[2026-11-12 05:17:14] FTFIX_DONE
+[2026-11-12 05:19:37] NIGHT_DONE (all runs finished; explorer page updated with the fine-tune group)

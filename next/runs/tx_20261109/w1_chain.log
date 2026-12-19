@@ -1,0 +1,6 @@
+[2026-11-10 00:10:11] START W1 pretrain
+[2026-11-10 00:29:37] END W1 pretrain exit=0 e1 0.666970 e2 0.670579 e3 0.671122 
+[2026-11-10 00:29:49] pretrain report written
+[2026-11-10 00:33:51] END ftW1 exit=0 epoch 1: 0.672574 epoch 2: 0.673790 epoch 3: 0.674324 
+[2026-11-10 00:33:56] ft report written
+[2026-11-10 00:33:56] W1_DONE

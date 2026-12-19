@@ -1,0 +1,48 @@
+{
+ "cnn_history": [
+  {
+   "epoch": 1,
+   "loss": 1.7385401772517783,
+   "gate_auc": 0.6655360535106454,
+   "cnn_wp": 0.6273400004077361
+  },
+  {
+   "epoch": 2,
+   "loss": 1.5678418255319782,
+   "gate_auc": 0.6877600090172449,
+   "cnn_wp": 0.6435594686870086
+  },
+  {
+   "epoch": 3,
+   "loss": 1.5279963612556458,
+   "gate_auc": 0.6948657265065349,
+   "cnn_wp": 0.6487094383052867
+  },
+  {
+   "epoch": 4,
+   "loss": 1.510218782752168,
+   "gate_auc": 0.6953847012247748,
+   "cnn_wp": 0.6506381782193562
+  }
+ ],
+ "results": {
+  "LB-best GRU": 0.6797897585072195,
+  "1D CNN alone (value head)": 0.6506381782193562,
+  "LightGBM alone (single regressor)": 0.6310684754272213,
+  "CNN-gated LightGBM experts, soft": 0.6348573883640303,
+  "CNN-gated LightGBM experts, hard (gate > 0.3)": 0.5854334050479685,
+  "CNN-gated LightGBM experts, hard (gate > 0.5)": 0.5528561157522534,
+  "CNN-gated LightGBM experts, hard (gate > 0.7)": 0.5837201450903883,
+  "GRU + 0.1 x (soft experts - GRU)": 0.6799558022945376,
+  "GRU + 0.1 x (CNN - GRU)": 0.6798011048228461,
+  "GRU + 0.25 x (soft experts - GRU)": 0.6792589943982894,
+  "GRU + 0.25 x (CNN - GRU)": 0.6787648872179574
+ },
+ "reach": {
+  "GRU": 0.5014682412147522,
+  "CNN": 0.4424140751361847,
+  "LightGBM": 0.4139614403247833,
+  "gated soft": 0.31122568249702454,
+  "gated hard 0.5": 0.2240586280822754
+ }
+}

@@ -1,0 +1,29 @@
+mask true on warm-up rows: 0
+pred dtype/shape float32 (256, 20000, 2) nonfinite 0
+1. official GlobalAccumulator: 0.68033787 (t0 0.661568, t1 0.699107), rows 482543
+   official weighted_pearson pooled: 0.68033787
+   local pooled formula: 0.68033787  -> max abs diff vs official 1.11e-16
+   per class (t0, t1): {0: [np.float64(0.7368), np.float64(0.8261)], 1: [np.float64(0.7767), np.float64(0.7727)], 2: [np.float64(0.7368), np.float64(0.735)], 3: [np.float64(0.4511), np.float64(0.4359)]}
+2. class 0: rows 120010, weight share 0.260; target rows beyond +-2: 0.0726, their weight share in class 0.201; |pred|>=2: 0.00028; pred abs pct50/99/max 0.96/1.80/2.18; ymin -15.554 ymax 12.167
+2. class 1: rows 74237, weight share 0.159; target rows beyond +-2: 0.0521, their weight share in class 0.146; |pred|>=2: 0.00017; pred abs pct50/99/max 0.85/1.70/2.10; ymin -12.308 ymax 11.342
+2. class 2: rows 36502, weight share 0.079; target rows beyond +-2: 0.0265, their weight share in class 0.073; |pred|>=2: 0.00012; pred abs pct50/99/max 0.91/1.72/2.03; ymin -3.748 ymax 6.091
+2. class 3: rows 251794, weight share 0.502; target rows beyond +-2: 0.0098, their weight share in class 0.029; |pred|>=2: 0.00000; pred abs pct50/99/max 0.73/1.62/1.93; ymin -3.284 ymax 6.569
+   (sensitivity) same predictions scored without target clip: 0.50896
+3. pred x0.5 then clip: -0.00000 | 3. pred x1.5 then clip: -0.00167 | 3. pred x2.0 then clip: -0.01023 | 3. pred x3.0 then clip: -0.02791 | 3. pred x5.0 then clip: -0.04386 | 
+   sign*|p|^0.7: -0.00350 |    sign*|p|^0.85: -0.00082 |    sign*|p|^1.15: -0.00061 |    sign*|p|^1.3: -0.00209 | 
+4. fine: floor ticks t0 -33 t1 -124 (= -4.139 units); rows: F>=ask 0.417, F<=bid 0.394, inside 0.190, both>=0 0.0000
+     consistent with t=a-b+ structure (S>=1 or at floor): F>=ask 0.3660, F<=bid 0.3803; at floor: 0.014/0.000; implied real spread S (non-floor rows) distribution: {-1: 0.492, 0: 0.019, 1: 0.151, 2: 0.099, 3: 0.097, 4: 0.071, 5: 0.037, 6: 0.033}
+4. u241: floor ticks t0 -33 t1 -51 (= -7.964 units); rows: F>=ask 0.414, F<=bid 0.499, inside 0.087, both>=0 0.0000
+     consistent with t=a-b+ structure (S>=1 or at floor): F>=ask 0.4787, F<=bid 0.4948; at floor: 0.000/0.000; implied real spread S (non-floor rows) distribution: {-1: 0.447, 0: 0.021, 1: 0.343, 2: 0.151, 3: 0.028, 4: 0.006, 5: 0.002, 6: 0.002}
+4. u469: floor ticks t0 -8 t1 -7 (= -3.748 units); rows: F>=ask 0.370, F<=bid 0.591, inside 0.039, both>=0 0.0000
+     consistent with t=a-b+ structure (S>=1 or at floor): F>=ask 0.6983, F<=bid 0.7777; at floor: 0.002/0.000; implied real spread S (non-floor rows) distribution: {-1: 0.231, 0: 0.012, 1: 0.65, 2: 0.097, 3: 0.009, 4: 0.001, 5: 0.0, 6: 0.0}
+4. coarse: floor ticks t0 -4 t1 -5 (= -2.627 units); rows: F>=ask 0.539, F<=bid 0.452, inside 0.010, both>=0 0.0000
+     consistent with t=a-b+ structure (S>=1 or at floor): F>=ask 0.8904, F<=bid 0.8821; at floor: 0.000/0.002; implied real spread S (non-floor rows) distribution: {-1: 0.112, 0: 0.0, 1: 0.873, 2: 0.014, 3: 0.0, 4: 0.0}
+   scored rows: at-touch 0.458, inside 0.069, up-move 0.240, down-move 0.233; weight share of move rows 0.771
+5. 'true s + predicted m' oracle: all rows +0.0323 (coarse +0.0651); only on calm rows +0.0009 (coarse +0.0089); only on move rows +0.0298 (coarse +0.0397)
+   coarse scored rows by lead's 'spread' -(t0+t1) in ticks vs my state: {0: {0: 0, 1: 0, 2: 3580, 3: 3684}, 1: {0: 176522, 1: 0, 2: 8307, 3: 8386}, 2: {0: 984, 1: 2371, 2: 25271, 3: 17906}, 3: {0: 47, 1: 66, 2: 186, 3: 180}}
+6. class fine: class WP 0.7815; +eps toward truth: class +0.00881 -> pooled +0.00263; exchange rate 0.298
+6. class u241: class WP 0.7747; +eps toward truth: class +0.00981 -> pooled +0.00153; exchange rate 0.156
+6. class u469: class WP 0.7359; +eps toward truth: class +0.01154 -> pooled +0.00082; exchange rate 0.071
+6. class coarse: class WP 0.4435; +eps toward truth: class +0.03471 -> pooled +0.00965; exchange rate 0.278
+   weight-averaged class WP 0.6071 vs pooled 0.6803

@@ -1,0 +1,8 @@
+[12:20:38] run dir D:\wnn_connectome_starterpack\next\runs\smoke_ftblk_lrgate_20261108_122038  device cuda
+[12:20:39] init runs\smoke_blk_lrgate_20261108_121953\checkpoints\epoch001.pt md5 902afaa16e68 format next weights ema epoch 1 stored best_val_wp 0.4168165495057532 arch {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'lrgate', 'use_out_norm': True}
+[12:20:39] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[12:20:39] base cache for comparison: None
+[12:20:41] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=3,090,918 loaded_state=True
+[12:20:53] epoch 1/1 batch 2/2 loss 1.41600 (level 1.32791 corr 0.5873) lr 3.17e-06 5.59s/batch gpu 2.61GB rss 3.53GB
+[12:21:20] epoch 1 eval (256 seqs, EMA): WP 0.543208 (t0 0.552171 t1 0.534246)
+[12:21:20] done

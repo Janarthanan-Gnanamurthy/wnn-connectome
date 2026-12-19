@@ -1,0 +1,53 @@
+[2026-11-09 11:44:41] python 3.12.10, torch 2.11.0+cu128, cuda available True, GPU NVIDIA GeForce RTX 5080, capability (12, 0)
+[2026-11-09 11:44:44] labels/trainBig2_causal_mean.npy: md5 7f3d0e55383a73bf6f2502106e32f496 OK
+[2026-11-09 11:44:45] labels/trainLA_LAe2e_la.npy: md5 9a2595811d19ce664d7941a966c7d702 OK
+[2026-11-09 11:44:45] train.parquet 29.24 GB (expected ~29.24), valid.parquet 5.62 GB (expected ~5.62)
+[2026-11-09 11:44:45] CHECK_OK
+[2026-11-09 11:44:59] python 3.12.10, torch 2.11.0+cu128, cuda available True, GPU NVIDIA GeForce RTX 5080, capability (12, 0)
+[2026-11-09 11:45:01] labels/trainBig2_causal_mean.npy: md5 7f3d0e55383a73bf6f2502106e32f496 OK
+[2026-11-09 11:45:02] labels/trainLA_LAe2e_la.npy: md5 9a2595811d19ce664d7941a966c7d702 OK
+[2026-11-09 11:45:02] train.parquet 29.24 GB (expected ~29.24), valid.parquet 5.62 GB (expected ~5.62)
+[2026-11-09 11:45:02] CHECK_OK
+[2026-11-09 11:45:02] lab352 chain start: lanes ['L3H352', 'L3H320'], parallel
+[2026-11-09 11:45:02] START smoke_pre_L3H352 (try 1)
+[2026-11-09 11:45:30] END smoke_pre_L3H352 exit=0
+[2026-11-09 11:45:30] START smoke_ft_L3H352 (try 1)
+[2026-11-09 11:45:58] END smoke_ft_L3H352 exit=0
+[2026-11-09 11:45:58] SMOKE_OK_L3H352
+[2026-11-09 11:45:58] START smoke_pre_L3H320 (try 1)
+[2026-11-09 11:46:24] END smoke_pre_L3H320 exit=0
+[2026-11-09 11:46:24] START smoke_ft_L3H320 (try 1)
+[2026-11-09 11:46:51] END smoke_ft_L3H320 exit=0
+[2026-11-09 11:46:51] SMOKE_OK_L3H320
+[2026-11-09 11:46:51] START pre_L3H352 (try 1)
+[2026-11-09 11:47:51] START pre_L3H320 (try 1)
+[2026-11-09 11:53:36] python 3.12.10, torch 2.11.0+cu128, cuda available True, GPU NVIDIA GeForce RTX 5080, capability (12, 0)
+[2026-11-09 11:53:38] labels/trainBig2_causal_mean.npy: md5 7f3d0e55383a73bf6f2502106e32f496 OK
+[2026-11-09 11:53:39] labels/trainLA_LAe2e_la.npy: md5 9a2595811d19ce664d7941a966c7d702 OK
+[2026-11-09 11:53:39] train.parquet 29.24 GB (expected ~29.24), valid.parquet 5.62 GB (expected ~5.62)
+[2026-11-09 11:53:39] CHECK_OK
+[2026-11-09 11:53:39] lab352 chain start: lanes ['L3H352'], parallel
+[2026-11-09 11:53:39] START smoke_pre_L3H352 (try 1)
+[2026-11-09 11:54:04] END smoke_pre_L3H352 exit=0
+[2026-11-09 11:54:04] START smoke_ft_L3H352 (try 1)
+[2026-11-09 11:54:30] END smoke_ft_L3H352 exit=0
+[2026-11-09 11:54:30] SMOKE_OK_L3H352
+[2026-11-09 11:54:30] START pre_L3H352 (try 1)
+[2026-11-09 12:16:54] python 3.12.10, torch 2.11.0+cu128, cuda available True, GPU NVIDIA GeForce RTX 5080, capability (12, 0)
+[2026-11-09 12:17:02] labels/trainBig2_causal_mean.npy: md5 7f3d0e55383a73bf6f2502106e32f496 OK
+[2026-11-09 12:17:03] labels/trainLA_LAe2e_la.npy: md5 9a2595811d19ce664d7941a966c7d702 OK
+[2026-11-09 12:17:03] train.parquet 29.24 GB (expected ~29.24), valid.parquet 5.62 GB (expected ~5.62)
+[2026-11-09 12:17:03] CHECK_OK
+[2026-11-09 12:17:03] lab352 chain start: lanes ['L3H352'], parallel
+[2026-11-09 12:17:03] START smoke_pre_L3H352 (try 1)
+[2026-11-09 12:17:28] END smoke_pre_L3H352 exit=0
+[2026-11-09 12:17:28] START smoke_ft_L3H352 (try 1)
+[2026-11-09 12:17:55] END smoke_ft_L3H352 exit=0
+[2026-11-09 12:17:55] SMOKE_OK_L3H352
+[2026-11-09 12:17:55] START pre_L3H352 (try 1)
+[2026-11-09 13:01:00] END pre_L3H352 exit=0
+[2026-11-09 13:01:00] START ft_L3H352 (try 1)
+[2026-11-09 13:09:32] END ft_L3H352 exit=0
+[2026-11-09 13:09:32] LANE_L3H352_DONE
+[2026-11-09 13:09:32] DBT_L3H352_s42: H WP by epoch e1 0.67289 e2 0.67490 e3 0.67571 e4 0.67634 e5 0.67652 e6 0.67718 e7 0.67742 | train fit (last epoch) 0.50506
+[2026-11-09 13:09:32] ftDBT_L3H352_H: H WP by epoch e1 0.67819 e2 0.68217 e3 0.68175

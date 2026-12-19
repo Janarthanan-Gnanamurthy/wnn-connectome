@@ -1,0 +1,36 @@
+0
+300
+600
+900
+1200
+1500
+1800
+ckbest H WP (moments) = 0.67402  r=[0.65841201 0.68963232]
+affine_p       H=0.67402 d=+0.00000 [-0.00000,+0.00000] coefs t0=[-0.011, 1.024] t1=[-0.026, 0.991]
+p+other        H=0.67359 d=-0.00043 [-0.00136,+0.00047] coefs t0=[-0.004, 1.036, 0.02] t1=[-0.037, 0.972, -0.035]
+p+ema0.01      H=0.67389 d=-0.00013 [-0.00051,+0.00025] coefs t0=[-0.007, 1.013, 0.025] t1=[-0.033, 1.014, -0.052]
+p+ema0.002     H=0.67382 d=-0.00021 [-0.00073,+0.00028] coefs t0=[-0.004, 1.016, 0.034] t1=[-0.036, 1.005, -0.053]
+p+ema0.0005    H=0.67374 d=-0.00028 [-0.00083,+0.00024] coefs t0=[-0.004, 1.019, 0.029] t1=[-0.039, 1.003, -0.059]
+p+cummean      H=0.67369 d=-0.00034 [-0.00101,+0.00032] coefs t0=[-0.0, 1.016, 0.048] t1=[-0.039, 1.003, -0.06]
+p+all_slow     H=0.67408 d=+0.00006 [-0.00060,+0.00074] coefs t0=[-0.002, 1.019, -0.024, 0.061, -0.087, 0.088] t1=[-0.039, 1.015, -0.063, 0.091, -0.069, -0.032]
+all            H=0.67397 d=-0.00005 [-0.00093,+0.00088] coefs t0=[-0.004, 1.033, 0.014, -0.024, 0.055, -0.087, 0.065] t1=[-0.037, 0.981, -0.036, -0.061, 0.1, -0.062, 0.016]
+t0 R: seq-mean slope(true~pred)=1.102 corr=0.876 sd_pred=0.455 sd_true=0.572
+     class0: slope=1.179 meanpred=+0.194 meantrue=+0.194 n=347
+     class1: slope=1.187 meanpred=-0.092 meantrue=-0.086 n=299
+     class2: slope=1.223 meanpred=-0.608 meantrue=-0.611 n=370
+     class3: slope=1.752 meanpred=-0.725 meantrue=-0.769 n=601
+t0 H: seq-mean slope(true~pred)=1.044 corr=0.791 sd_pred=0.437 sd_true=0.576
+     class0: slope=0.546 meanpred=+0.172 meantrue=+0.225 n=51
+     class1: slope=1.554 meanpred=-0.071 meantrue=-0.013 n=48
+     class2: slope=1.059 meanpred=-0.605 meantrue=-0.589 n=61
+     class3: slope=1.701 meanpred=-0.708 meantrue=-0.684 n=96
+t1 R: seq-mean slope(true~pred)=1.000 corr=0.890 sd_pred=0.528 sd_true=0.593
+     class0: slope=1.139 meanpred=+0.207 meantrue=+0.164 n=347
+     class1: slope=1.146 meanpred=+0.188 meantrue=+0.143 n=299
+     class2: slope=1.129 meanpred=-0.283 meantrue=-0.346 n=370
+     class3: slope=1.672 meanpred=-0.809 meantrue=-0.806 n=601
+t1 H: seq-mean slope(true~pred)=1.045 corr=0.881 sd_pred=0.521 sd_true=0.618
+     class0: slope=1.138 meanpred=+0.159 meantrue=+0.099 n=51
+     class1: slope=1.424 meanpred=+0.168 meantrue=+0.093 n=48
+     class2: slope=1.102 meanpred=-0.295 meantrue=-0.364 n=61
+     class3: slope=1.665 meanpred=-0.827 meantrue=-0.888 n=96

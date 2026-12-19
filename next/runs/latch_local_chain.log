@@ -1,0 +1,25 @@
+[2026-11-06 00:35:52] LATCH chain start: GPUS=0 python=3.11.9 2.6.0+cu124
+[2026-11-06 00:35:52] inputs ready
+[2026-11-06 00:35:52] START test_latch (gpu 0, try 1)
+[2026-11-06 00:35:55] END test_latch exit=0
+[2026-11-06 00:35:55] START smoke_pre (gpu 0, try 1)
+[2026-11-06 00:36:41] END smoke_pre exit=0
+[2026-11-06 00:36:41] START smoke_ft (gpu 0, try 1)
+[2026-11-06 00:37:29] END smoke_ft exit=0
+  [smoke] [00:36:09] epoch 1/1 batch 1/1 loss 2.58174 (level 0.74601 corr 0.9941) lr 2.84e-04 5.25s/batch gpu 0.22GB rss 2.74GB
+  [smoke] [00:36:40] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.000000 (t0 0.000000 t1 0.000000) | flat 100.0% (target 90.3%) jumps/1k 0.0 off-marker 0.0 | peak exact 0.000 small exact 0.000 (17s)
+  [smoke] [00:36:56] epoch 1/1 batch 2/2 loss 7.84935 (level 1.57301 corr 0.9075) lr 2.84e-05 5.01s/batch gpu 2.41GB rss 3.82GB
+  [smoke] [00:37:28] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.000000 (t0 0.000000 t1 0.000000) | flat 100.0% (target 90.3%) jumps/1k 0.0 off-marker 0.0 | peak exact 0.000 small exact 0.000 (17s)
+[2026-11-06 00:37:29] lane B skipped (LANE_B=0)
+[2026-11-06 00:37:29] START pre_LATCH (gpu 0, try 1)
+[2026-11-06 02:35:09] END pre_LATCH exit=0
+  [A-pre] [00:54:24] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.608597 (t0 0.589843 t1 0.627351) | flat 89.7% (target 90.3%) jumps/1k 102.9 off-marker 11.6 | peak exact 0.006 small exact 0.479 (16s)
+  [A-pre] [01:11:11] epoch 2 STAIRCASE eval (256 seqs, EMA): WP 0.618282 (t0 0.598553 t1 0.638012) | flat 89.4% (target 90.3%) jumps/1k 105.9 off-marker 10.8 | peak exact 0.009 small exact 0.464 (16s)
+  [A-pre] [01:27:59] epoch 3 STAIRCASE eval (256 seqs, EMA): WP 0.622388 (t0 0.603878 t1 0.640898) | flat 89.3% (target 90.3%) jumps/1k 106.8 off-marker 10.5 | peak exact 0.011 small exact 0.459 (16s)
+  [A-pre] [01:44:47] epoch 4 STAIRCASE eval (256 seqs, EMA): WP 0.628353 (t0 0.608537 t1 0.648170) | flat 89.4% (target 90.3%) jumps/1k 106.3 off-marker 10.3 | peak exact 0.013 small exact 0.454 (16s)
+  [A-pre] [02:01:35] epoch 5 STAIRCASE eval (256 seqs, EMA): WP 0.628834 (t0 0.610190 t1 0.647478) | flat 89.2% (target 90.3%) jumps/1k 107.8 off-marker 10.8 | peak exact 0.015 small exact 0.450 (16s)
+  [A-pre] [02:18:23] epoch 6 STAIRCASE eval (256 seqs, EMA): WP 0.625681 (t0 0.605861 t1 0.645501) | flat 89.3% (target 90.3%) jumps/1k 107.3 off-marker 10.3 | peak exact 0.016 small exact 0.442 (16s)
+  [A-pre] [02:35:07] epoch 7 STAIRCASE eval (256 seqs, EMA): WP 0.625658 (t0 0.608035 t1 0.643282) | flat 89.2% (target 90.3%) jumps/1k 107.7 off-marker 10.4 | peak exact 0.017 small exact 0.439 (16s)
+[2026-11-06 02:35:09] lane A fine-tune skipped (A_FT=0); init for it: runs/D_LATCH_s42_20261106_003731/checkpoints/epoch007.pt
+[2026-11-06 02:35:09] summary: 4 steps ok, 0 failed tries
+[2026-11-06 02:35:09] LVY_DONE

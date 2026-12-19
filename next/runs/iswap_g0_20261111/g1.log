@@ -1,0 +1,6 @@
+G1 on 400 train groups (median over sequences; p10..p90 in brackets)
+  label sd           real +0.5483 [+0.378..+0.672] | swapped +0.4944 [+0.353..+0.623] -> ok
+  jump rate          real +0.4150 [+0.248..+0.515] | swapped +0.3696 [+0.241..+0.480] -> ok
+  teacher agreement  real +0.6330 [+0.526..+0.738] | swapped +0.6254 [+0.462..+0.735] -> ok
+  mean(t0+t1)/sd     real -1.5417 [-3.205..+0.188] | swapped -1.4130 [-2.615..+0.406] -> ok
+G1 PASS

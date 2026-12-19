@@ -1,0 +1,4 @@
+[05:33:20] run dir D:\wnn_connectome_starterpack\next\runs\LBF1_ft_T0_20261027_053320 device cuda argv ['train_lbf.py', '--name', 'LBF1_ft_T0', '--split', 'H', '--init-head', 'runs/LBF1_frozen_T0_20261027_051536/checkpoints/epoch001.pt', '--mode', 'hold', '--epochs', '6', '--lr', '1e-4', '--head-lr', '5e-4', '--lambda-ce', '0.1', '--sigma', '0.75']
+[05:33:20] init backbone+head from runs/LBF1_frozen_T0_20261027_051536/checkpoints/epoch001.pt
+[05:33:24] items 1617 batches/epoch 51 total steps 6120 trainable 369,402
+[05:33:26] GPU free 316 MB < 1200 MB (global, nvidia-smi): yielding

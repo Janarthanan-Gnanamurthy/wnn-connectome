@@ -1,0 +1,18 @@
+2x256 ftCTRL s42/s43           e2 | pred corr all 0.99913 NF 0.99863 | error corr NF 0.9992 | NF: A 0.6026 B 0.6015 blend 0.6022 | blend-mean NF +0.00020 [+0.00018,+0.00024] (arith +0.00021) | all: blend-mean +0.00015
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00031
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00033
+2x256 ftCTRL s42/s43           e3 | pred corr all 0.99930 NF 0.99897 | error corr NF 0.9993 | NF: A 0.6033 B 0.6037 blend 0.6037 | blend-mean NF +0.00015 [+0.00014,+0.00017] (arith +0.00016) | all: blend-mean +0.00012
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00023
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00025
+RSEM T6 s42/s43                e3 | pred corr all 0.99910 NF 0.99865 | error corr NF 0.9992 | NF: A 0.6021 B 0.6022 blend 0.6023 | blend-mean NF +0.00020 [+0.00018,+0.00023] (arith +0.00020) | all: blend-mean +0.00015
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00030
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00033
+RSEM T6E s42/s43               e3 | pred corr all 0.99917 NF 0.99870 | error corr NF 0.9992 | NF: A 0.6001 B 0.5997 blend 0.6001 | blend-mean NF +0.00020 [+0.00017,+0.00023] (arith +0.00019) | all: blend-mean +0.00014
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00029
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00031
+3x320 pod/laptop (same seed)   e2 | pred corr all 0.99993 NF 0.99989 | error corr NF 0.9999 | NF: A 0.6057 B 0.6054 blend 0.6055 | blend-mean NF +0.00002 [+0.00002,+0.00002] (arith +0.00002) | all: blend-mean +0.00001
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00003
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00003
+ADP 42/43 (pretrain+ft seeds)  e3 | pred corr all 0.99736 NF 0.99668 | error corr NF 0.9980 | NF: A 0.5985 B 0.5993 blend 0.5994 | blend-mean NF +0.00050 [+0.00047,+0.00053] (arith +0.00050) | all: blend-mean +0.00045
+     -> K=4 equal seeds, same pairwise corr: arithmetic gain NF +0.00075
+     -> K=5 equal seeds, same pairwise corr: arithmetic gain NF +0.00080

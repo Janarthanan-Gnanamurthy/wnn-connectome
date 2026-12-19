@@ -1,0 +1,14 @@
+  read 50/320 (11s)
+  read 100/320 (12s)
+  read 150/320 (12s)
+  read 200/320 (12s)
+  read 250/320 (13s)
+  read 300/320 (13s)
+read 320 train sequences in 14s (12 processes)
+share of rows where a_k increases (1.0 = clock-like): a0 0.505, a1 0.495, a2 0.254, a3 0.194, a4 0.518, a5 0.860, a6 0.858, a7 0.445
+price-change rows: train 1,085,447 (marker share 0.594), test 326,727 (0.612)
+MARKER RULE (i0 cols t, t-1, delta): test accuracy 1.0000 | precision 1.0000 recall 1.0000 | gate >= 0.98 -> PASS
+   top features: cur5 0.59, d15 0.21, cur8 0.05, cur1 0.02, d1 0.02, cur4 0.02, cur18 0.01, cur2 0.01, cur46 0.01, d18 0.00, cur45 0.00, cur12 0.00
+A6 BETWEEN MARKERS (true markers): R^2 0.9454 (rows-since-marker only 0.5579); top: log1p_k 0.60, a3 0.14, d_a3 0.11, a2 0.04, a0 0.03, d_a5 0.03
+END-TO-END a6 rebuild from i0 columns (40 held-out seqs): R^2 0.9776 (min 0.8453) | marker agreement on all rows 1.0000
+ON INSTRUMENT 1: i0 price-change rate 0.1978 -> marker rate 0.1217 | i1 price-change rate 0.0863 -> predicted marker rate 0.0476 | share of i1 change rows with an unsure prediction (0.2-0.8) 0.001

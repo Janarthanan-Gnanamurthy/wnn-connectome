@@ -1,0 +1,15 @@
+  decoded 32/256 seqs x 6 settings (5s)
+  decoded 64/256 seqs x 6 settings (8s)
+  decoded 96/256 seqs x 6 settings (11s)
+  decoded 128/256 seqs x 6 settings (14s)
+  decoded 160/256 seqs x 6 settings (17s)
+  decoded 192/256 seqs x 6 settings (21s)
+  decoded 224/256 seqs x 6 settings (24s)
+  decoded 256/256 seqs x 6 settings (27s)
+| g2 | 2 | - | - | - | 0.6452 | 89.4% | 106 | 11.8 | 0.012 | 0.029 | 0.467 | 0.00% |
+| g2_t0.2_k0.1 | 2 | - | 0.2 | 0.1 | 0.6421 | 89.5% | 105 | 11.6 | 0.041 | 0.077 | 0.464 | 0.28% |
+| g2_t0.25_k0.15 | 2 | - | 0.25 | 0.15 | 0.6449 | 89.5% | 105 | 11.7 | 0.033 | 0.067 | 0.465 | 0.23% |
+| g2_t0.3_k0.2 | 2 | - | 0.3 | 0.2 | 0.6456 | 89.5% | 105 | 11.7 | 0.027 | 0.056 | 0.465 | 0.16% |
+| g2_t0.35_k0.25 | 2 | - | 0.35 | 0.25 | 0.6455 | 89.5% | 105 | 11.8 | 0.019 | 0.043 | 0.466 | 0.08% |
+| g2_t0.4_k0.3 | 2 | - | 0.4 | 0.3 | 0.6455 | 89.5% | 105 | 11.8 | 0.014 | 0.033 | 0.467 | 0.02% |
+done in 34s -> D:\wnn_connectome_starterpack\next\runs\latch_local_20261106\CONF.md

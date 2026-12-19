@@ -1,0 +1,7 @@
+{
+ "variant": "s3a15",
+ "n": 10607,
+ "base": "0.5*clip(trainBig2_causal_mean) + 0.5*clip(trainLA_LAe2e_la)",
+ "rule": "0.15*gauss_sigma3(clip(y)) + 0.85*L",
+ "built": "2026-11-09 23:12"
+}

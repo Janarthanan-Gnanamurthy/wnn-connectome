@@ -1,0 +1,38 @@
+[2026-11-04 20:35:08] LVY chain start: GPUS=0 python=3.12.3 2.12.0+cu130
+[2026-11-04 20:48:08] inputs ready
+[2026-11-04 20:48:08] START pre_LVy (gpu 0, try 1)
+[2026-11-04 20:48:28] START pre_LVs (gpu 0, try 1)
+[2026-11-04 21:02:43] END pre_LVy exit=0
+[2026-11-04 21:02:43] START ft_LVy (gpu 0, try 1)
+[2026-11-04 21:03:17] END pre_LVs exit=0
+[2026-11-04 21:03:17] START ft_LVs (gpu 0, try 1)
+[2026-11-04 21:05:04] END ft_LVy exit=0
+[2026-11-04 21:05:04] START post_LVy (gpu 0, try 1)
+[2026-11-04 21:05:05] END post_LVy exit=1
+[2026-11-04 21:05:28] END ft_LVs exit=0
+[2026-11-04 21:05:28] START post_LVs (gpu 0, try 1)
+[2026-11-04 21:05:29] END post_LVs exit=1
+[2026-11-04 21:05:35] START post_LVy (gpu 0, try 2)
+[2026-11-04 21:05:36] END post_LVy exit=1
+[2026-11-04 21:05:59] START post_LVs (gpu 0, try 2)
+[2026-11-04 21:05:59] END post_LVs exit=1
+[2026-11-04 21:06:06] ARM LVy: posteriors FAILED
+[2026-11-04 21:06:08] ARM LVy done
+[2026-11-04 21:06:29] ARM LVs: posteriors FAILED
+[2026-11-04 21:08:54] START post_LVy (fix: matplotlib installed)
+[2026-11-04 21:08:59] END post_LVy exit=0
+[2026-11-04 21:08:59] START post_LVs (fix: matplotlib installed)
+[2026-11-04 21:09:03] END post_LVs exit=0
+[2026-11-04 21:09:03] POST_FIX_DONE
+[2026-11-04 21:13:30] ARM LVs done
+[2026-11-04 21:13:30] summary: 6 steps ok, 4 failed tries
+[2026-11-04 21:13:30] LVY_DONE
+lvy_ft_LVs_try1.log: [21:05:28] epoch 6 eval (256 seqs, EMA): WP 0.677660 (t0 0.661232 t1 0.694089)
+lvy_ft_LVy_try1.log: [21:05:04] epoch 6 eval (256 seqs, EMA): WP 0.676817 (t0 0.660792 t1 0.692841)
+lvy_post_LVs_try1.log: 
+lvy_post_LVs_try2.log: 
+lvy_post_LVy_try1.log: 
+lvy_post_LVy_try2.log: 
+lvy_pre_LVs_try1.log: [21:03:17] epoch 5 eval (256 seqs, EMA): WP 0.673240 (t0 0.657413 t1 0.689068)
+lvy_pre_LVy_try1.log: [21:02:42] epoch 5 eval (256 seqs, EMA): WP 0.673225 (t0 0.657761 t1 0.688690)
+[20:47:46] DL_DONE

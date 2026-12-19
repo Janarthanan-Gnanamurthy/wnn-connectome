@@ -1,0 +1,13 @@
+[2026-11-08 07:50:34] lat chain start: python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-08 08:00:35] installing pyarrow psutil
+[2026-11-08 08:00:38] inputs ready
+[2026-11-08 08:00:38] START smoke_teacher (try 1)
+[2026-11-08 08:01:02] END smoke_teacher exit=0
+[2026-11-08 08:01:02] START smoke_labels (try 1)
+[2026-11-08 08:01:09] END smoke_labels exit=0
+[2026-11-08 08:01:09] SMOKE_OK (3x256 look-ahead teacher: train + label write)
+[2026-11-08 08:01:09] START teacher (try 1)
+[2026-11-08 08:38:25] END teacher exit=0
+[2026-11-08 08:38:25] TEACHER_DONE runs/LAT3_s44_20261108_080110 teacher H WP 0.757998 (LAe2e 2x128: 0.757982; gate > 0.760)
+[2026-11-08 08:38:25] GATE_FAILED: bigger look-ahead teacher not better -> no labels, no students
+[2026-11-08 08:38:25] LAT_DONE (gate failed)

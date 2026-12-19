@@ -1,0 +1,10 @@
+[15:07:29] run dir D:\wnn_connectome_starterpack\next\runs\m2_ms128_DRY_20261026_150725 device cuda params 362,790 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'multiscale', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': [0.1, 0.01, 0.002], 'block': 'highway', 'use_out_norm': True} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06}
+[15:07:35] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=362,790 loaded_state=False
+[15:07:38] weight check: {'max_abs_weight_err': 0.0, 'warmup_weight_sum': 0.0, 'frac_scored': 0.06529822621978795, 'u': None, 'w_floor': 0.1, 'scored_weight_share': 0.06972150138427738}
+[15:07:40] epoch 1/1 batch 1/1 loss 1.16326 (level 0.93073 corr 0.9827) lr 4.00e-04 4.89s/batch gpu 0.21GB rss 2.26GB
+[15:07:42] epoch 1 eval (2 seqs, EMA): WP 0.003445 (t0 -0.061589 t1 0.068480) | vs base d=-0.69138 CI [-0.691381103652081, -0.5010255242051961]
+[15:07:42] dry run: weights unchanged (digest 5bbdb4ab26aee106)
+[15:07:43] exported D:\wnn_connectome_starterpack\next\runs\m2_ms128_DRY_20261026_150725\export\model.onnx (109 nodes)
+[15:07:47] parity ONNX-step vs torch over 2000 rows: max|d| = 5.36e-07
+[15:07:52] engine2 package: engine=c parity vs ONNX max|d| = 3.02e-04
+[15:07:52] done

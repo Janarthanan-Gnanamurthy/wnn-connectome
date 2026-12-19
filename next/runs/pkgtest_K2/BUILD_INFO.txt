@@ -1,0 +1,7 @@
+engine_lbf package (engine2 + lattice hold head), K=2, fp32, equal weights, fallback = member 0 (direct head of its backbone)
+member 0: ftT0_H_lr1e4_20261026_201405/epoch006.pt: model stream/highway H=128 L=2 (torch-module vs float64-ref max|d| 1.33e-15) direct head (ema)
+member 1: LBF_SMOKE_20261027_051328/epoch001.pt: model stream/highway H=128 L=2 (torch-module vs float64-ref max|d| 4.07e-15) + lattice hold head
+md5 solution.py 8331e7fe15907a3ec39260423b934a79
+md5 gru_engine.c 61c91c5e3bc5d0e5a946d986c1d8e262
+md5 weights.npz cf385a094b0df5b8e48ee8b5a78d80a6
+md5 model_fallback.onnx 5d5b2ac638061de1f49b241a97bd205e

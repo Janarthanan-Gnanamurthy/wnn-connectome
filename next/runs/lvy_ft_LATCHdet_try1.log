@@ -1,0 +1,97 @@
+[10:24:17] run dir D:\wnn_connectome_starterpack\next\runs\ftLATCHdet_H_20261106_102417  device cuda
+[10:24:17] init runs\D_LATCHdet_s42_20261106_072028\checkpoints\epoch007.pt md5 faf118492483 format next+latch weights ema epoch 7 stored best_val_wp 0.6762733319598585 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[10:24:17] Lattice Latch: {'band': 4, 'gamma': 1.0, 'w_floor': 0.10000000149011612, 'tau': 0.5, 'latch_mid': 64, 'level_mid': 128} | loss stair 1.0 (floor 0.1, corr 0.15) jump-kernel 0.1 revision-rate target 0.02 (dual lr 1.0) ramp 0 | optimizer load
+[10:24:17] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[10:24:17] base cache for comparison: None
+[10:24:21] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=1,276,048 loaded_state=True
+[level] mean CE over the last 200 chunks: 1.5780
+[latch] last 200 chunks: stair mse 0.9974 corr 0.4287 | jump CE 0.4427 acc 0.860 | revisions/no-marker row 0.0224 (target 0.02) price 0.150 | flat 0.883 | ramp 1.00 step 200
+[level] mean CE over the last 200 chunks: 1.6291
+[latch] last 200 chunks: stair mse 0.9931 corr 0.4087 | jump CE 0.4914 acc 0.844 | revisions/no-marker row 0.0251 (target 0.02) price 1.458 | flat 0.885 | ramp 1.00 step 400
+[10:25:50] epoch 1/6 batch 20/51 loss 3.80491 (level 0.99949 corr 0.3816) lr 9.99e-05 4.47s/batch gpu 2.48GB rss 3.84GB
+[level] mean CE over the last 200 chunks: 1.5529
+[latch] last 200 chunks: stair mse 1.0281 corr 0.4419 | jump CE 0.4487 acc 0.861 | revisions/no-marker row 0.0197 (target 0.02) price 1.681 | flat 0.885 | ramp 1.00 step 600
+[level] mean CE over the last 200 chunks: 1.5770
+[latch] last 200 chunks: stair mse 1.0191 corr 0.4338 | jump CE 0.4734 acc 0.853 | revisions/no-marker row 0.0189 (target 0.02) price 1.533 | flat 0.889 | ramp 1.00 step 800
+[10:27:18] epoch 1/6 batch 40/51 loss 3.83500 (level 1.01708 corr 0.3903) lr 9.83e-05 4.44s/batch gpu 2.50GB rss 3.84GB
+[level] mean CE over the last 200 chunks: 1.6279
+[latch] last 200 chunks: stair mse 0.9871 corr 0.4114 | jump CE 0.5083 acc 0.842 | revisions/no-marker row 0.0203 (target 0.02) price 1.507 | flat 0.887 | ramp 1.00 step 1000
+[10:28:04] epoch 1/6 batch 51/51 loss 3.83268 (level 1.00989 corr 0.3877) lr 9.65e-05 4.38s/batch gpu 2.50GB rss 2.90GB
+[10:28:39] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.650889 (t0 0.635621 t1 0.666157) | flat 89.6% (target 90.3%) jumps/1k 104.2 off-marker 11.9 | peak exact 0.017 small exact 0.469 (19s)
+[10:28:39] epoch 1 eval (256 seqs, EMA): WP 0.677227 (t0 0.659831 t1 0.694622)
+[level] mean CE over the last 200 chunks: 1.5604
+[latch] last 200 chunks: stair mse 0.9708 corr 0.4165 | jump CE 0.4693 acc 0.856 | revisions/no-marker row 0.0193 (target 0.02) price 1.372 | flat 0.885 | ramp 1.00 step 1200
+[level] mean CE over the last 200 chunks: 1.5803
+[latch] last 200 chunks: stair mse 1.0051 corr 0.4245 | jump CE 0.4834 acc 0.851 | revisions/no-marker row 0.0216 (target 0.02) price 1.571 | flat 0.884 | ramp 1.00 step 1400
+[10:30:06] epoch 2/6 batch 20/51 loss 3.80145 (level 0.99770 corr 0.3849) lr 9.16e-05 4.36s/batch gpu 2.50GB rss 3.90GB
+[level] mean CE over the last 200 chunks: 1.5605
+[latch] last 200 chunks: stair mse 1.0161 corr 0.4268 | jump CE 0.4872 acc 0.850 | revisions/no-marker row 0.0192 (target 0.02) price 1.616 | flat 0.891 | ramp 1.00 step 1600
+[level] mean CE over the last 200 chunks: 1.5617
+[latch] last 200 chunks: stair mse 0.9901 corr 0.4139 | jump CE 0.4780 acc 0.853 | revisions/no-marker row 0.0204 (target 0.02) price 1.605 | flat 0.885 | ramp 1.00 step 1800
+[10:31:32] epoch 2/6 batch 40/51 loss 3.80618 (level 1.00423 corr 0.3848) lr 8.48e-05 4.32s/batch gpu 2.52GB rss 3.90GB
+[level] mean CE over the last 200 chunks: 1.6108
+[latch] last 200 chunks: stair mse 1.0000 corr 0.4185 | jump CE 0.5173 acc 0.841 | revisions/no-marker row 0.0194 (target 0.02) price 1.502 | flat 0.889 | ramp 1.00 step 2000
+[10:32:19] epoch 2/6 batch 51/51 loss 3.82045 (level 1.00464 corr 0.3846) lr 8.03e-05 4.31s/batch gpu 2.52GB rss 2.96GB
+[10:32:54] epoch 2 STAIRCASE eval (256 seqs, EMA): WP 0.652527 (t0 0.636572 t1 0.668481) | flat 89.5% (target 90.3%) jumps/1k 104.6 off-marker 11.9 | peak exact 0.018 small exact 0.467 (19s)
+[10:32:54] epoch 2 eval (256 seqs, EMA): WP 0.678940 (t0 0.662475 t1 0.695406)
+[level] mean CE over the last 200 chunks: 1.5783
+[latch] last 200 chunks: stair mse 1.0158 corr 0.4287 | jump CE 0.4855 acc 0.850 | revisions/no-marker row 0.0201 (target 0.02) price 1.456 | flat 0.885 | ramp 1.00 step 2200
+[level] mean CE over the last 200 chunks: 1.5412
+[latch] last 200 chunks: stair mse 0.9963 corr 0.4102 | jump CE 0.4710 acc 0.855 | revisions/no-marker row 0.0196 (target 0.02) price 1.417 | flat 0.883 | ramp 1.00 step 2400
+[10:34:21] epoch 3/6 batch 20/51 loss 3.78151 (level 1.00406 corr 0.3777) lr 7.13e-05 4.36s/batch gpu 2.52GB rss 3.72GB
+[level] mean CE over the last 200 chunks: 1.6498
+[latch] last 200 chunks: stair mse 0.9470 corr 0.4017 | jump CE 0.5462 acc 0.832 | revisions/no-marker row 0.0206 (target 0.02) price 1.483 | flat 0.885 | ramp 1.00 step 2600
+[level] mean CE over the last 200 chunks: 1.5787
+[latch] last 200 chunks: stair mse 1.0139 corr 0.4212 | jump CE 0.5020 acc 0.844 | revisions/no-marker row 0.0208 (target 0.02) price 1.631 | flat 0.890 | ramp 1.00 step 2800
+[10:35:47] epoch 3/6 batch 40/51 loss 3.80495 (level 0.99781 corr 0.3776) lr 6.14e-05 4.34s/batch gpu 2.52GB rss 3.72GB
+[level] mean CE over the last 200 chunks: 1.5000
+[latch] last 200 chunks: stair mse 0.9661 corr 0.4225 | jump CE 0.4523 acc 0.861 | revisions/no-marker row 0.0193 (target 0.02) price 1.605 | flat 0.888 | ramp 1.00 step 3000
+[10:36:34] epoch 3/6 batch 51/51 loss 3.78450 (level 0.99094 corr 0.3793) lr 5.57e-05 4.32s/batch gpu 2.52GB rss 2.78GB
+[10:37:08] epoch 3 STAIRCASE eval (256 seqs, EMA): WP 0.651267 (t0 0.635208 t1 0.667326) | flat 89.5% (target 90.3%) jumps/1k 104.7 off-marker 12.0 | peak exact 0.019 small exact 0.465 (19s)
+[10:37:08] epoch 3 eval (256 seqs, EMA): WP 0.679393 (t0 0.663761 t1 0.695024)
+[level] mean CE over the last 200 chunks: 1.6677
+[latch] last 200 chunks: stair mse 0.9950 corr 0.4186 | jump CE 0.5597 acc 0.826 | revisions/no-marker row 0.0200 (target 0.02) price 1.528 | flat 0.892 | ramp 1.00 step 3200
+[level] mean CE over the last 200 chunks: 1.5957
+[latch] last 200 chunks: stair mse 0.9324 corr 0.3975 | jump CE 0.5101 acc 0.843 | revisions/no-marker row 0.0196 (target 0.02) price 1.495 | flat 0.886 | ramp 1.00 step 3400
+[10:38:35] epoch 4/6 batch 20/51 loss 3.78463 (level 0.97437 corr 0.3733) lr 4.52e-05 4.35s/batch gpu 2.52GB rss 3.49GB
+[level] mean CE over the last 200 chunks: 1.5648
+[latch] last 200 chunks: stair mse 1.0020 corr 0.4096 | jump CE 0.4945 acc 0.848 | revisions/no-marker row 0.0200 (target 0.02) price 1.439 | flat 0.887 | ramp 1.00 step 3600
+[level] mean CE over the last 200 chunks: 1.4907
+[latch] last 200 chunks: stair mse 0.9618 corr 0.4073 | jump CE 0.4481 acc 0.862 | revisions/no-marker row 0.0198 (target 0.02) price 1.417 | flat 0.887 | ramp 1.00 step 3800
+[10:40:02] epoch 4/6 batch 40/51 loss 3.76394 (level 0.98170 corr 0.3748) lr 3.51e-05 4.34s/batch gpu 2.52GB rss 3.24GB
+[level] mean CE over the last 200 chunks: 1.5726
+[latch] last 200 chunks: stair mse 0.9920 corr 0.4087 | jump CE 0.4962 acc 0.847 | revisions/no-marker row 0.0206 (target 0.02) price 1.507 | flat 0.885 | ramp 1.00 step 4000
+[10:40:49] epoch 4/6 batch 51/51 loss 3.75321 (level 0.98216 corr 0.3756) lr 2.98e-05 4.33s/batch gpu 2.52GB rss 2.17GB
+[10:41:24] epoch 4 STAIRCASE eval (256 seqs, EMA): WP 0.651010 (t0 0.636103 t1 0.665918) | flat 89.5% (target 90.3%) jumps/1k 105.0 off-marker 12.2 | peak exact 0.020 small exact 0.462 (19s)
+[10:41:24] epoch 4 eval (256 seqs, EMA): WP 0.679098 (t0 0.663936 t1 0.694260)
+[level] mean CE over the last 200 chunks: 1.5146
+[latch] last 200 chunks: stair mse 0.9140 corr 0.4011 | jump CE 0.4669 acc 0.856 | revisions/no-marker row 0.0198 (target 0.02) price 1.493 | flat 0.886 | ramp 1.00 step 4200
+[level] mean CE over the last 200 chunks: 1.5654
+[latch] last 200 chunks: stair mse 0.9951 corr 0.4073 | jump CE 0.4967 acc 0.846 | revisions/no-marker row 0.0202 (target 0.02) price 1.576 | flat 0.887 | ramp 1.00 step 4400
+[10:42:50] epoch 5/6 batch 20/51 loss 3.74146 (level 0.98173 corr 0.3729) lr 2.10e-05 4.33s/batch gpu 2.52GB rss 2.31GB
+[level] mean CE over the last 200 chunks: 1.5298
+[latch] last 200 chunks: stair mse 0.9698 corr 0.4109 | jump CE 0.4586 acc 0.860 | revisions/no-marker row 0.0197 (target 0.02) price 1.482 | flat 0.885 | ramp 1.00 step 4600
+[level] mean CE over the last 200 chunks: 1.5771
+[latch] last 200 chunks: stair mse 0.9886 corr 0.4111 | jump CE 0.5109 acc 0.841 | revisions/no-marker row 0.0206 (target 0.02) price 1.540 | flat 0.885 | ramp 1.00 step 4800
+[10:44:17] epoch 5/6 batch 40/51 loss 3.74616 (level 0.98222 corr 0.3746) lr 1.36e-05 4.34s/batch gpu 2.52GB rss 2.31GB
+[level] mean CE over the last 200 chunks: 1.5684
+[latch] last 200 chunks: stair mse 0.9522 corr 0.4015 | jump CE 0.5046 acc 0.845 | revisions/no-marker row 0.0198 (target 0.02) price 1.634 | flat 0.886 | ramp 1.00 step 5000
+[10:45:04] epoch 5/6 batch 51/51 loss 3.73471 (level 0.97339 corr 0.3717) lr 1.03e-05 4.32s/batch gpu 2.52GB rss 1.37GB
+[10:45:39] epoch 5 STAIRCASE eval (256 seqs, EMA): WP 0.651086 (t0 0.635634 t1 0.666539) | flat 89.5% (target 90.3%) jumps/1k 104.9 off-marker 12.0 | peak exact 0.020 small exact 0.463 (18s)
+[10:45:39] epoch 5 eval (256 seqs, EMA): WP 0.679587 (t0 0.664781 t1 0.694393)
+[level] mean CE over the last 200 chunks: 1.5672
+[latch] last 200 chunks: stair mse 0.9673 corr 0.4056 | jump CE 0.5047 acc 0.845 | revisions/no-marker row 0.0195 (target 0.02) price 1.495 | flat 0.889 | ramp 1.00 step 5200
+[level] mean CE over the last 200 chunks: 1.5672
+[latch] last 200 chunks: stair mse 0.9706 corr 0.4024 | jump CE 0.5117 acc 0.841 | revisions/no-marker row 0.0196 (target 0.02) price 1.428 | flat 0.888 | ramp 1.00 step 5400
+[10:47:06] epoch 6/6 batch 20/51 loss 3.69570 (level 0.95608 corr 0.3632) lr 5.77e-06 4.34s/batch gpu 2.52GB rss 2.32GB
+[level] mean CE over the last 200 chunks: 1.5676
+[latch] last 200 chunks: stair mse 0.9314 corr 0.3801 | jump CE 0.4999 acc 0.847 | revisions/no-marker row 0.0198 (target 0.02) price 1.346 | flat 0.882 | ramp 1.00 step 5600
+[level] mean CE over the last 200 chunks: 1.5905
+[latch] last 200 chunks: stair mse 0.9442 corr 0.3936 | jump CE 0.5089 acc 0.843 | revisions/no-marker row 0.0205 (target 0.02) price 1.399 | flat 0.886 | ramp 1.00 step 5800
+[10:48:32] epoch 6/6 batch 40/51 loss 3.71852 (level 0.96238 corr 0.3641) lr 3.37e-06 4.32s/batch gpu 2.52GB rss 2.31GB
+[level] mean CE over the last 200 chunks: 1.5568
+[latch] last 200 chunks: stair mse 0.9615 corr 0.4071 | jump CE 0.4819 acc 0.852 | revisions/no-marker row 0.0199 (target 0.02) price 1.433 | flat 0.887 | ramp 1.00 step 6000
+[10:49:19] epoch 6/6 batch 51/51 loss 3.72052 (level 0.97121 corr 0.3696) lr 3.00e-06 4.31s/batch gpu 2.52GB rss 1.37GB
+[10:49:54] epoch 6 STAIRCASE eval (256 seqs, EMA): WP 0.650575 (t0 0.635658 t1 0.665493) | flat 89.5% (target 90.3%) jumps/1k 105.1 off-marker 12.0 | peak exact 0.021 small exact 0.459 (19s)
+[10:49:54] epoch 6 eval (256 seqs, EMA): WP 0.679577 (t0 0.665146 t1 0.694008)
+[10:49:54] done

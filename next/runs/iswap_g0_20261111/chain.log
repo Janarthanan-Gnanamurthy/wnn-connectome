@@ -1,0 +1,6 @@
+[2026-11-11 18:40:19] START build_a6 (4 workers)
+[2026-11-11 18:48:02] build done: DONE. i0 marker rate 0.1271 | i1 price-change rate 0.1036 | i1 predicted marker rate 0.0550 | marker/change i0 0.704 (approx) vs i1 0.531
+[2026-11-11 18:48:03] START write_labels_swap --groups all (GPU)
+[2026-11-11 19:15:24] write_labels_swap exit 0
+[2026-11-11 19:15:26] G1: G1 PASS
+[2026-11-11 19:15:26] CHAIN_DONE

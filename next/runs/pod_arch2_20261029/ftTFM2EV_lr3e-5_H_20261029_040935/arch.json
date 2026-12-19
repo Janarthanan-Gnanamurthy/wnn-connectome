@@ -1,0 +1,40 @@
+{
+  "wrapper": "ft_valid_arch.py",
+  "argv": [
+    "/root/wnn_connectome_starterpack/next/ft_valid_arch.py",
+    "--init",
+    "runs/TFM2EV_20261029_013758/checkpoints/epoch010.pt",
+    "--name",
+    "ftTFM2EV_lr3e-5_H",
+    "--lr",
+    "3e-5",
+    "--fold",
+    "H",
+    "--epochs",
+    "4",
+    "--batch",
+    "32",
+    "--no-export",
+    "--base-cache",
+    "none"
+  ],
+  "forwarded_argv": [
+    "/root/wnn_connectome_starterpack/next/ft_valid.py",
+    "--init",
+    "runs/TFM2EV_20261029_013758/checkpoints/epoch010.pt",
+    "--name",
+    "ftTFM2EV_lr3e-5_H",
+    "--lr",
+    "3e-5",
+    "--fold",
+    "H",
+    "--epochs",
+    "4",
+    "--batch",
+    "32",
+    "--no-export",
+    "--base-cache",
+    "none"
+  ],
+  "resume_arch_checked": false
+}

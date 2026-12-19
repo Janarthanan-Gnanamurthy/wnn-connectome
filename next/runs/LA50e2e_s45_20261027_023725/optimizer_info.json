@@ -1,0 +1,10 @@
+{
+  "n_trainable": 333670,
+  "n_teacher": 180162,
+  "loaded_optimizer_state": false,
+  "teacher_lr": 0.001,
+  "total_steps": 33200,
+  "batches_per_epoch": 332,
+  "chunks_per_seq": 20,
+  "alpha_ramp_steps": 6640
+}

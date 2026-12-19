@@ -1,0 +1,7 @@
+{
+ "variant": "cls",
+ "n": 10607,
+ "base": "0.5*clip(trainBig2_causal_mean) + 0.5*clip(trainLA_LAe2e_la)",
+ "rule": "a_c*clip(y)+(1-a_c)*L, a=[0,0.3,0.3,0] (fine,u241,u469,coarse)",
+ "built": "2026-11-09 22:28"
+}

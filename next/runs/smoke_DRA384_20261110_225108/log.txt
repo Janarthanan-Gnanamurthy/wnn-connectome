@@ -1,0 +1,8 @@
+[22:51:09] run dir D:\wnn_connectome_starterpack\next\runs\smoke_DRA384_20261110_225108 device cuda params 3,754,470 arch {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[22:51:09] label check: WARNING 2 (sequence, producer) pairs with unknown provenance (train labels)
+[22:51:09] label check OK: 2 sequences, 2 label rows scanned finite, eval-leak free (0.0s)
+[22:51:15] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=3,754,470 loaded_state=False
+[22:51:15] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[22:51:20] epoch 1/1 batch 1/1 loss 0.76636 (level 0.62559 corr 0.6596) lr 3.38e-05 5.13s/batch gpu 0.29GB rss 2.40GB
+[22:51:47] epoch 1 eval (256 seqs, EMA): WP 0.369900 (t0 0.360655 t1 0.379145)
+[22:51:48] done

@@ -1,0 +1,15 @@
+[11:39:12] dataset ready; dry-run gate
+[11:39:18] dry-run exit=0
+[11:39:18] START LA100
+[11:48:07] END LA100 exit=0
+[11:48:07] START labels_trainLA100
+[11:49:27] END labels_trainLA100 exit=0
+[11:49:27] START D5
+[11:49:27] START W256LA100
+[12:05:37] END D5 exit=0
+[12:05:37] START ftD5_H
+[12:08:15] END ftD5_H exit=0
+[12:10:29] END W256LA100 exit=0
+[12:10:29] START ftW256LA100_H
+[12:13:44] END ftW256LA100_H exit=0
+[12:13:44] POD2_DONE

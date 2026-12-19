@@ -1,0 +1,10 @@
+{
+ "zip": "runs\\solc_W256_rsemT6_blend_fp16.zip",
+ "engine": "c",
+ "fp16": true,
+ "group": 1,
+ "rows": 6000,
+ "max_abs_pkg_vs_torch": 0.0004010051488876343,
+ "zip_md5": "fb5cc59c272554bfe416fde4c0f0e62c",
+ "zip_bytes": 8783200
+}

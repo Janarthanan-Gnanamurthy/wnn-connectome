@@ -1,0 +1,7 @@
+{
+ "entry": "ft",
+ "decay": 0.95,
+ "anchor": 0.1,
+ "lam": 1.0,
+ "keep_mse": 0.0
+}

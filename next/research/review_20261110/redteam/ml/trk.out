@@ -1,0 +1,37 @@
+80 coarse seqs, 361706 holds; distinct codes 17, persistent states 5
+
+0. (S_prev true, code) -> S_next: holds | scored rows   (top keys by scored rows)
+   S2 K0  -> holds {1: 88456, 2: 958, 0: 189} | scored {1: 63648, 2: 7961, 0: 1420}
+   S2 K3  -> holds {1: 87928, 2: 950, 0: 169} | scored {1: 61423, 2: 5102, 0: 1197}
+   S1 K5  -> holds {1: 408, 2: 120, 0: 21} | scored {1: 5879, 2: 2715, 0: 700}
+   S1 K4  -> holds {1: 439, 2: 126, 0: 26} | scored {1: 5467, 2: 2324, 0: 536}
+   S3 K3  -> holds {2: 423} | scored {2: 7989}
+   S3 K0  -> holds {2: 681} | scored {2: 5438}
+   S2 K5  -> holds {1: 165} | scored {1: 3485}
+   S2 K4  -> holds {1: 146} | scored {1: 3416}
+   S0 K3  -> holds {0: 65} | scored {0: 1396}
+   S1 K0  -> holds {0: 94} | scored {0: 1294}
+   S0 K0  -> holds {0: 43} | scored {0: 1189}
+   S1 K3  -> holds {0: 63} | scored {0: 1092}
+   S0 K5  -> holds {1: 26, 0: 18} | scored {1: 744, 0: 301}
+   S1 K1  -> holds {2: 88098, 3: 312} | scored {2: 901, 3: 125}
+   S1 K2  -> holds {2: 87667, 3: 359} | scored {2: 578, 3: 102}
+   S0 K4  -> holds {1: 12, 0: 11} | scored {1: 350, 0: 327}
+   S2 K1  -> holds {2: 1257, 3: 324} | scored {2: 437, 3: 5}
+   S2 K2  -> holds {2: 1260, 3: 110} | scored {2: 325, 3: 0}
+   S0 K2  -> holds {2: 166, 1: 78, 0: 53} | scored {2: 58, 1: 34, 0: 27}
+   S0 K1  -> holds {2: 197, 1: 83, 0: 56} | scored {2: 54, 1: 31, 0: 27}
+   S5 K12 -> holds {0: 1} | scored {0: 39}
+   S3 K14 -> holds {2: 1} | scored {2: 20}
+   scored-row distribution of S: {0: 0.0506, 1: 0.767, 2: 0.1809, 3: 0.0014, 4: 0.0001, 5: 0.0}
+
+A. filter on the marker-row code: scored-row accuracy 0.7792 (base rate 292932.5242) | AUC S=2 vs S=1 0.5640 | AUC S>=2 0.5671 || unscored rows: acc 0.8719 AUC 0.8165
+   scored-row confusion (rows true S=1,2,3+; cols predicted 1,2,3+), shares: [[0.8169, 0.0008, 0.0], [0.1682, 0.0126, 0.0], [0.0, 0.0012, 0.0002]]
+
+B. filter on (marker code, persistent state): scored-row accuracy 0.7796 (base rate 314106.0569) | AUC S=2 vs S=1 0.5811 | AUC S>=2 0.5800 || unscored rows: acc 0.8721 AUC 0.8487
+   scored-row confusion (rows true S=1,2,3+; cols predicted 1,2,3+), shares: [[0.817, 0.0007, 0.0], [0.1677, 0.0131, 0.0001], [0.0, 0.0012, 0.0002]]
+
+C. filter on (code, persistent state, a5/a7 flags): scored-row accuracy 0.6872 (base rate 327333.9999) | AUC S=2 vs S=1 0.5907 | AUC S>=2 0.5885 || unscored rows: acc 0.8236 AUC 0.8762
+   scored-row confusion (rows true S=1,2,3+; cols predicted 1,2,3+), shares: [[0.7198, 0.0979, 0.0], [0.1487, 0.0321, 0.0001], [0.0, 0.0012, 0.0002]]
+
+Oracle reference (true previous spread + code, in-sample majority): scored-row accuracy 0.8781

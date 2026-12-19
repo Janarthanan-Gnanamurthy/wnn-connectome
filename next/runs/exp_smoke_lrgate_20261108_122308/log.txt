@@ -1,0 +1,7 @@
+[12:23:08] ckpt runs\smoke_ftblk_lrgate_20261108_122038\checkpoints\epoch001.pt md5 2519e64ce9f3 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+[12:23:09] ONNX: 132 nodes, ops {'Add': 24, 'Clip': 1, 'Concat': 3, 'Constant': 24, 'Div': 7, 'Erf': 2, 'GRU': 3, 'MatMul': 11, 'Mul': 16, 'Pow': 5, 'ReduceMean': 10, 'Sigmoid': 4, 'Sqrt': 5, 'Squeeze': 3, 'Sub': 8, 'Transpose': 6}
+[12:23:13] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_smoke_lrgate_20261108_122308\candidate_c2.zip (12464674 bytes)
+[12:23:48] group 1: {'group': 1, 'onnx_seconds': 8.5, 'onnx_vs_torch': 1.1920928955078125e-06, 'c2_pkg_seconds': 5.1, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.00027786195278167725, 'c2_pkg_vs_torch': 0.0002780705690383911, 'ort_pkg_vs_onnx': 0.0}
+[12:24:11] group 6: {'group': 6, 'onnx_seconds': 8.6, 'onnx_vs_torch': 8.344650268554688e-07, 'c2_pkg_seconds': 5.1, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.0004300922155380249, 'c2_pkg_vs_torch': 0.0004299730062484741, 'ort_pkg_vs_onnx': 0.0}
+[12:24:11] WP on parity groups: {'torch': 0.5641350488740251, 'onnx': 0.5641350595138728, 'c2_pkg': 0.5641320290217577, 'ort_pkg': 0.5641350595138728}
+[12:24:11] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_smoke_lrgate_20261108_122308

@@ -1,0 +1,7 @@
+[13:43:10] ckpt runs\ftDBLK_RS384_H_20261108_133004\checkpoints\epoch002.pt md5 33fbf17676c3 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+[13:43:10] ONNX: 108 nodes, ops {'Add': 21, 'Clip': 1, 'Constant': 21, 'Div': 7, 'Erf': 2, 'GRU': 3, 'MatMul': 5, 'Mul': 13, 'Pow': 5, 'ReduceMean': 10, 'Sigmoid': 1, 'Sqrt': 5, 'Squeeze': 3, 'Sub': 5, 'Transpose': 6}
+[13:43:14] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_BLK_RS384_ft2_fp16_20261108_134310\candidate_c2.zip (11932700 bytes)
+[13:43:49] group 1: {'group': 1, 'onnx_seconds': 7.7, 'onnx_vs_torch': 1.7881393432617188e-06, 'c2_pkg_seconds': 5.4, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.00026917457580566406, 'c2_pkg_vs_torch': 0.0002690553665161133, 'ort_pkg_vs_onnx': 0.0}
+[13:44:09] group 6: {'group': 6, 'onnx_seconds': 7.7, 'onnx_vs_torch': 1.9669532775878906e-06, 'c2_pkg_seconds': 5.0, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.0003705024719238281, 'c2_pkg_vs_torch': 0.0003712177276611328, 'ort_pkg_vs_onnx': 0.0}
+[13:44:09] WP on parity groups: {'torch': 0.7074896308086329, 'onnx': 0.7074896178314554, 'c2_pkg': 0.7074912475643689, 'ort_pkg': 0.7074896178314554}
+[13:44:09] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_BLK_RS384_ft2_fp16_20261108_134310

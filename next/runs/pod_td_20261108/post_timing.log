@@ -1,0 +1,10 @@
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+solc_TD_TD97_L3H320_ft2_e3i8.zip: engine c
+solc_TD_TDMIX_L3H320_ft2_e3i8.zip: engine c
+solc_TD_W384T_L3H320_ft2_e3i8.zip: engine c
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                         94.4 us/row (reps 94, 94, 94, 227, 240) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.2 min (x1.25 margin)
+  solc_TD_TD97_L3H320_ft2_e3i8.zip                    94.1 us/row (reps 94, 94, 94, 233, 243) | x1.00 vs reference | projected 42.4 min (x1.0) .. 53.0 min (x1.25 margin)
+  solc_TD_TDMIX_L3H320_ft2_e3i8.zip                   99.7 us/row (reps 93, 94, 100, 228, 249) | x1.06 vs reference | projected 44.9 min (x1.0) .. 56.2 min (x1.25 margin)
+  solc_TD_W384T_L3H320_ft2_e3i8.zip                  213.1 us/row (reps 95, 95, 213, 243, 242) | x2.26 vs reference | projected 96.0 min (x1.0) .. 120.0 min (x1.25 margin)

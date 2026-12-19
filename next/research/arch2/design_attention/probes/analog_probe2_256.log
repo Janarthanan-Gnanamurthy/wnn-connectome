@@ -1,0 +1,19 @@
+ema {'hidden_dim': 128, 'n_layers': 2, 'input_variant': 'stream', 'head_dim': 64, 'use_in_norm': True, 'dropout': 0.1}
+D 961
+rows (482543, 961) 32s
+orig head WP 0.6740255125317042 refit base 0.6607730278564035
+zd_b30_K25         dWP +0.00014 CI [-0.00048,+0.00085] no1652 +0.00010 coarse +0.00049 (base coarse 0.3850)
+zd_top32_K25       dWP -0.00007 CI [-0.00043,+0.00030] no1652 -0.00001 coarse +0.00006 (base coarse 0.3850)
+zd_b30_K100        dWP +0.00008 CI [-0.00056,+0.00096] no1652 +0.00017 coarse +0.00081 (base coarse 0.3850)
+zd_top32_K100      dWP -0.00019 CI [-0.00070,+0.00035] no1652 +0.00000 coarse +0.00024 (base coarse 0.3850)
+p_b30_K25          dWP +0.00028 CI [-0.00082,+0.00163] no1652 +0.00058 coarse +0.00211 (base coarse 0.3850)
+p_top32_K25        dWP -0.00047 CI [-0.00179,+0.00056] no1652 +0.00014 coarse +0.00047 (base coarse 0.3850)
+p_b30_K100         dWP +0.00047 CI [-0.00069,+0.00193] no1652 +0.00062 coarse +0.00249 (base coarse 0.3850)
+p_top32_K100       dWP -0.00022 CI [-0.00139,+0.00088] no1652 +0.00024 coarse +0.00108 (base coarse 0.3850)
+loc64_h_by_h_b10   dWP -0.00260 CI [-0.00515,-0.00008] no1652 -0.00325 coarse -0.00380 (base coarse 0.3850)
+loc64_h_uniform    dWP -0.00843 CI [-0.01427,-0.00304] no1652 -0.00944 coarse -0.01386 (base coarse 0.3850)
+ev16_h_by_h_b10    dWP -0.02136 CI [-0.03501,-0.00925] no1652 -0.01632 coarse -0.03262 (base coarse 0.3850)
+ev16_h_uniform     dWP -0.01469 CI [-0.02333,-0.00617] no1652 -0.01203 coarse -0.00570 (base coarse 0.3850)
+loc64_x_by_x_b10   dWP -0.00160 CI [-0.00696,+0.00615] no1652 -0.00517 coarse -0.00777 (base coarse 0.3850)
+ev16_x_by_h_b10    dWP -0.00176 CI [-0.00756,+0.00560] no1652 -0.00506 coarse -0.00371 (base coarse 0.3850)
+done 114s

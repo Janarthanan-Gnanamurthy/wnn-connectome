@@ -1,0 +1,4 @@
+[04:49:26] run dir D:\wnn_connectome_starterpack\next\runs\ftDPA_H_20261112_044926  device cuda
+[04:49:26] init runs\DPA_L3H320_s42_20261112_022837\checkpoints\epoch007.pt md5 83e97630dca9 format next weights ema epoch 7 stored best_val_wp 0.6770489129609574 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[04:49:26] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[04:49:26] base cache for comparison: None

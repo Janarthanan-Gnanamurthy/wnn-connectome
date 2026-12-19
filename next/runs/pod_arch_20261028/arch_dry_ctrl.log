@@ -1,0 +1,11 @@
+[22:20:21] run dir /root/dryruns/DRY_CTRL_20261028_222016 device cuda params 1,190,374 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06}
+[22:20:21] label check: WARNING 2 (sequence, producer) pairs with unknown provenance (train labels)
+[22:20:21] label check OK: 1 sequences, 1 label rows scanned finite, eval-leak free (0.0s)
+[22:20:26] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=1,190,374 loaded_state=False
+[22:20:26] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[22:20:26] weight check: {'max_abs_weight_err': 0.0, 'warmup_weight_sum': 0.0, 'frac_scored': 0.0, 'u': None, 'w_floor': 0.1, 'scored_weight_share': 0.0}
+[22:20:26] label check (dry run, first batch): {'items': [['train', 0]], 'max_abs_label_err_vs_memmap': 0.0, 'labels': 'train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy', 'label_absmean': 0.5669487118721008}
+[22:20:27] epoch 1/1 batch 1/1 loss 0.82274 (level 0.61046 corr 1.0370) lr 6.00e-04 1.24s/batch gpu 0.10GB rss 2.55GB
+[22:20:28] epoch 1 eval (2 seqs, EMA): WP 0.028671 (t0 0.019877 t1 0.037465)
+[22:20:28] dry run: weights unchanged (digest 2d442c6551405ff4)
+[22:20:28] done

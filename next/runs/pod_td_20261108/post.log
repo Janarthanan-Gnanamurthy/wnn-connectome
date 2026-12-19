@@ -1,0 +1,13 @@
+[2026-11-08 11:27:43] post start; waiting for FINISH_DONE
+[2026-11-08 11:27:43] finisher done: [2026-11-08 11:27:43] POD_REMOVED 
+[2026-11-08 11:29:54] fp16 exported TD97
+[2026-11-08 11:38:17] int8 checked TD97: i8: WP 0.681223 vs torch 0.681252 (diff -0.000028) on 256 H seqs | |engine - tor | valzip VALZIP FAIL
+[2026-11-08 11:40:26] fp16 exported TDMIX
+[2026-11-08 11:48:44] int8 checked TDMIX: i8: WP 0.680550 vs torch 0.680500 (diff +0.000050) on 256 H seqs | |engine - tor | valzip VALZIP PASS
+[2026-11-08 11:50:58] fp16 exported W384T
+[2026-11-08 12:00:47] int8 checked W384T: i8: WP 0.679452 vs torch 0.679429 (diff +0.000023) on 256 H seqs | |engine - tor | valzip VALZIP PASS
+[2026-11-08 12:01:12] timing: 5 zips timed (see post_timing.log)
+865891e7fa383bdcb8017307abfaf8cd *ready_zips/solc_TD_TD97_L3H320_ft2_e3i8.zip
+0f4946cb1d607ba4929cc76ad474dd85 *ready_zips/solc_TD_TDMIX_L3H320_ft2_e3i8.zip
+2bf7da44411b9ad6b211cc757cdf056a *ready_zips/solc_TD_W384T_L3H320_ft2_e3i8.zip
+[2026-11-08 12:01:13] POST_DONE

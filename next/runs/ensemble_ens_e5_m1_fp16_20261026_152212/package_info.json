@@ -1,0 +1,38 @@
+{
+  "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\ensemble_ens_e5_m1_fp16_20261026_152212\\candidate_c.zip",
+  "zip_bytes": 2622495,
+  "out_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\ensemble_ens_e5_m1_fp16_20261026_152212\\candidate_c",
+  "members": 2,
+  "fp16": true,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "bank": [
+    [
+      0.1,
+      0
+    ]
+  ],
+  "fallback_members": 1,
+  "md5": {
+    "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+    "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+    "weights.npz": "d8b8d9f0ecde41f43635423af7d06042",
+    "model_fallback.onnx": "4016c38e9fc008ae3cf1fcabdb0867b4"
+  },
+  "packager": "engine2 (next/engine2/e2_package.py)",
+  "calibration": "none",
+  "check": [
+    {
+      "group": 1,
+      "engine": "c",
+      "max_abs_vs_torch_weighted_mean": 0.00021716952323913574
+    },
+    {
+      "group": 6,
+      "engine": "c",
+      "max_abs_vs_torch_weighted_mean": 0.00024324655532836914
+    }
+  ]
+}

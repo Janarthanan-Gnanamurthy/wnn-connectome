@@ -1,0 +1,14 @@
+model (LB-best ft e2)                          all 0.6803 (+0.0000) NF 0.6057 fine 0.7815 u241 0.7747 u469 0.7359 coarse 0.4435
+true spread s + predicted move m               all 0.7127 (+0.0323) NF 0.6474 fine 0.8238 u241 0.8257 u469 0.7702 coarse 0.5086
+predicted s + true move m                      all 0.9729 (+0.2925) NF 0.9771 fine 0.9634 u241 0.9672 u469 0.9793 coarse 0.9849
+pred s + sign(true m)*|pred m|                 all 0.8159 (+0.1356) NF 0.7881 fine 0.8735 u241 0.8980 u469 0.8922 coarse 0.7553
+pred s + sign(pred m)*|true m|                 all 0.7045 (+0.0242) NF 0.6320 fine 0.8299 u241 0.7962 u469 0.7389 coarse 0.5160
+per-seq bias oracle (non-causal)               all 0.7248 (+0.0445) NF 0.6632 fine 0.8105 u241 0.7843 u469 0.7534 coarse 0.5500
+per-seq scale oracle (non-causal)              all 0.7091 (+0.0288) NF 0.6376 fine 0.8113 u241 0.7818 u469 0.7440 coarse 0.5040
+per-seq affine oracle (non-causal)             all 0.7407 (+0.0604) NF 0.6826 fine 0.8222 u241 0.7908 u469 0.7631 coarse 0.5812
+
+share of metric weight (|y| clipped) by class: {'fine': 0.26, 'u241': 0.159, 'u469': 0.079, 'coarse': 0.502}
+fine spread in units (top 5): 3:0.14, 2:0.13, 4:0.12, 1:0.08, 5:0.08 | corr(pred sum, true sum) 0.495
+u241 spread in units (top 5): 2:0.28, 1:0.26, 3:0.11, 0:0.07, -1:0.06 | corr(pred sum, true sum) 0.281
+u469 spread in units (top 5): 1:0.54, 2:0.31, 0:0.06, 3:0.04, -1:0.03 | corr(pred sum, true sum) 0.251
+coarse spread in units (top 5): 1:0.77, 2:0.18, 0:0.03, -1:0.01, -2:0.00 | corr(pred sum, true sum) 0.056

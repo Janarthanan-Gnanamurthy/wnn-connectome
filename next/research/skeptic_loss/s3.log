@@ -1,0 +1,51 @@
+16 23.0
+32 42.9
+48 62.8
+64 82.5
+80 101.9
+96 121.5
+112 140.9
+128 160.2
+144 179.7
+160 199.2
+176 218.9
+192 238.5
+208 251.5
+224 261.4
+240 271.1
+256 280.8
+272 290.6
+288 300.3
+304 310.0
+320 319.7
+336 329.6
+352 339.3
+368 349.0
+384 358.7
+392 365.0
+E6fit(R scored,|y|)                    causal      H scored |y| (metric): 0.6638  H unscored |y|: 0.4609  H all |y|+0.1: 0.4793  TRAIN all |y|+0.1: 0.4565
+E6fit(R scored,|y|)                    +K10        H scored |y| (metric): 0.6940  H unscored |y|: 0.5265  H all |y|+0.1: 0.5383  TRAIN all |y|+0.1: 0.5294
+E6fit(R scored,|y|)                    +K10,25     H scored |y| (metric): 0.7215  H unscored |y|: 0.5888  H all |y|+0.1: 0.5958  TRAIN all |y|+0.1: 0.5987
+E6fit(R scored,|y|)                    +K10,25,50  H scored |y| (metric): 0.7490  H unscored |y|: 0.6474  H all |y|+0.1: 0.6508  TRAIN all |y|+0.1: 0.6602
+studentfit(R all,|y|+0.1)              causal      H scored |y| (metric): 0.6727  H unscored |y|: 0.4766  H all |y|+0.1: 0.4938  TRAIN all |y|+0.1: 0.4652
+studentfit(R all,|y|+0.1)              +K10        H scored |y| (metric): 0.7001  H unscored |y|: 0.5505  H all |y|+0.1: 0.5603  TRAIN all |y|+0.1: 0.5431
+studentfit(R all,|y|+0.1)              +K10,25     H scored |y| (metric): 0.7260  H unscored |y|: 0.6142  H all |y|+0.1: 0.6192  TRAIN all |y|+0.1: 0.6133
+studentfit(R all,|y|+0.1)              +K10,25,50  H scored |y| (metric): 0.7514  H unscored |y|: 0.6711  H all |y|+0.1: 0.6725  TRAIN all |y|+0.1: 0.6726
+trainfit(T all,|y|+0.1;in-sample on T) causal      H scored |y| (metric): 0.6673  H unscored |y|: 0.4613  H all |y|+0.1: 0.4808  TRAIN all |y|+0.1: 0.4946
+trainfit(T all,|y|+0.1;in-sample on T) +K10        H scored |y| (metric): 0.6961  H unscored |y|: 0.5356  H all |y|+0.1: 0.5475  TRAIN all |y|+0.1: 0.5738
+trainfit(T all,|y|+0.1;in-sample on T) +K10,25     H scored |y| (metric): 0.7226  H unscored |y|: 0.5998  H all |y|+0.1: 0.6067  TRAIN all |y|+0.1: 0.6438
+trainfit(T all,|y|+0.1;in-sample on T) +K10,25,50  H scored |y| (metric): 0.7489  H unscored |y|: 0.6563  H all |y|+0.1: 0.6595  TRAIN all |y|+0.1: 0.7037
+
+residual-noise reduction fraction (WP_T^2 - WP_C^2)/(1 - WP_C^2), K10,25,50 vs causal:
+  E6fit(R scored,|y|)          H scored |y| (metric)  causal 0.6638 teacher 0.7490 gain +0.0852 noise-red 0.215
+  E6fit(R scored,|y|)          H unscored |y|         causal 0.4609 teacher 0.6474 gain +0.1864 noise-red 0.262
+  E6fit(R scored,|y|)          H all |y|+0.1          causal 0.4793 teacher 0.6508 gain +0.1715 noise-red 0.252
+  E6fit(R scored,|y|)          TRAIN all |y|+0.1      causal 0.4565 teacher 0.6602 gain +0.2037 noise-red 0.287
+  studentfit(R all,|y|+0.1)    H scored |y| (metric)  causal 0.6727 teacher 0.7514 gain +0.0788 noise-red 0.205
+  studentfit(R all,|y|+0.1)    H unscored |y|         causal 0.4766 teacher 0.6711 gain +0.1945 noise-red 0.289
+  studentfit(R all,|y|+0.1)    H all |y|+0.1          causal 0.4938 teacher 0.6725 gain +0.1787 noise-red 0.276
+  studentfit(R all,|y|+0.1)    TRAIN all |y|+0.1      causal 0.4652 teacher 0.6726 gain +0.2074 noise-red 0.301
+  trainfit(T all,|y|+0.1;in-sample on T) H scored |y| (metric)  causal 0.6673 teacher 0.7489 gain +0.0816 noise-red 0.208
+  trainfit(T all,|y|+0.1;in-sample on T) H unscored |y|         causal 0.4613 teacher 0.6563 gain +0.1950 noise-red 0.277
+  trainfit(T all,|y|+0.1;in-sample on T) H all |y|+0.1          causal 0.4808 teacher 0.6595 gain +0.1787 noise-red 0.265
+  trainfit(T all,|y|+0.1;in-sample on T) TRAIN all |y|+0.1      causal 0.4946 teacher 0.7037 gain +0.2091 noise-red 0.332

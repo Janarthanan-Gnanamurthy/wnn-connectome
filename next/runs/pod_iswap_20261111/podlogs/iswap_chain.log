@@ -1,0 +1,18 @@
+[2026-11-11 20:05:14] START
+[2026-11-11 20:16:34] dataset ok
+[2026-11-11 20:22:58] a6 ok: DONE. i0 marker rate 0.1270 | i1 price-change rate 0.1038 | i1 predicted marker rate 0.0551 | marker/change i0 0.703 (approx) vs i1 0.531
+[2026-11-11 20:30:29] swap labels ok
+[2026-11-11 20:30:31] real labels ok: 345195fd798bdd11caa56de1432fd6e2 3b1c2836b63abd185b865ba5d0d6c932 
+[2026-11-11 20:30:31] PRE_S320_START --hidden 320 --layers 3 --swap-frac 0.5
+[2026-11-11 20:31:01] PRE_S320F_START --hidden 320 --layers 3 --swap-frac 1.0
+[2026-11-11 20:31:31] PRE_S416_START --hidden 416 --layers 3 --swap-frac 0.5 --dropout 0.2
+[2026-11-11 20:32:01] PRE_S416F_START --hidden 416 --layers 3 --swap-frac 1.0 --dropout 0.2
+[2026-11-11 20:44:36] PRE_S320F_FAILED
+[2026-11-11 20:44:36] PRE_S416F_FAILED
+[2026-11-11 21:38:50] PRE_S320_DONE H 0.675950
+[2026-11-11 21:43:09] LANE_S320_DONE ft H: e1 0.676902 e2 0.679925 e3 0.677730 
+[2026-11-11 21:46:27] PRE_S416_DONE H 0.677156
+[2026-11-11 21:49:11] LANE_S416_DONE ft H: e1 0.677633 e2 0.680502 e3 0.678160 
+[2026-11-11 21:49:11] LANES_DONE
+[2026-11-11 21:51:11] ALLVALID_DONE
+[2026-11-11 21:51:11] ISWAP_DONE

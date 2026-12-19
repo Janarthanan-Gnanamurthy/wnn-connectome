@@ -1,0 +1,15 @@
+[2026-11-08 14:01:05] blk2 chain start (lanes: LGD2:lrgate:0.2:0.1 RSI1:resscale:0.1:1.0): python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-08 14:13:35] installing pyarrow psutil
+[2026-11-08 14:13:37] inputs ready
+[2026-11-08 14:13:37] START smoke_pre_LGD2 (try 1)
+[2026-11-08 14:13:53] END smoke_pre_LGD2 exit=0
+[2026-11-08 14:13:53] START smoke_ft_LGD2 (try 1)
+[2026-11-08 14:14:07] END smoke_ft_LGD2 exit=0
+[2026-11-08 14:14:07] SMOKE_OK_LGD2
+[2026-11-08 14:14:07] START smoke_pre_RSI1 (try 1)
+[2026-11-08 14:14:22] END smoke_pre_RSI1 exit=0
+[2026-11-08 14:14:22] START smoke_ft_RSI1 (try 1)
+[2026-11-08 14:14:35] END smoke_ft_RSI1 exit=0
+[2026-11-08 14:14:35] SMOKE_OK_RSI1
+[2026-11-08 14:14:35] START pre_LGD2 (try 1)
+[2026-11-08 14:15:35] START pre_RSI1 (try 1)

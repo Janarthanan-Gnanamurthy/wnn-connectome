@@ -1,0 +1,26 @@
+valid class counts [398 347 431 697] [0.212 0.185 0.23  0.372] | train [1305 1257 3488 4557] [0.123 0.119 0.329 0.43 ] unknown 0
+1. L3H320_big2 pretrain (LB 0.66195): valid mix 0.6903; per class [0.8018, 0.7761, 0.7354, 0.4432]
+   jy447 LB-matched 15/14/30/41: pooled 0.6620; metric-weight share by class [0.209, 0.125, 0.113, 0.552]
+   train mix 12.3/11.9/32.9/43.0: pooled 0.6460; metric-weight share by class [0.175, 0.108, 0.127, 0.59]
+   coarse-heavy 10/10/30/50: pooled 0.6188; metric-weight share by class [0.137, 0.088, 0.112, 0.663]
+   valid mix weight share by class [0.282, 0.158, 0.083, 0.477]
+2. fine: state shares [at-touch, inside, up-move, down-move], mean|clip y| (t0,t1), target changes per seq
+     train         [0.107, 0.298, 0.307, 0.287]  |y| [0.611, 0.585]  changes 4066
+     valid         [0.098, 0.341, 0.279, 0.282]  |y| [0.584, 0.58]  changes 4928
+     valid_scored  [0.089, 0.2, 0.372, 0.339]  |y| [0.696, 0.693]  changes nan
+     P(scored|state) valid [0.118, 0.076, 0.173, 0.156];  train rows reweighted by it -> state shares [0.095, 0.171, 0.399, 0.336]
+2. u241: state shares [at-touch, inside, up-move, down-move], mean|clip y| (t0,t1), target changes per seq
+     train         [0.234, 0.219, 0.282, 0.265]  |y| [0.64, 0.627]  changes 3719
+     valid         [0.241, 0.184, 0.301, 0.275]  |y| [0.638, 0.616]  changes 2995
+     valid_scored  [0.191, 0.093, 0.333, 0.383]  |y| [0.76, 0.715]  changes nan
+     P(scored|state) valid [0.064, 0.041, 0.089, 0.112];  train rows reweighted by it -> state shares [0.19, 0.113, 0.319, 0.377]
+2. u469: state shares [at-touch, inside, up-move, down-move], mean|clip y| (t0,t1), target changes per seq
+     train         [0.408, 0.15, 0.213, 0.229]  |y| [0.752, 0.736]  changes 1521
+     valid         [0.48, 0.105, 0.215, 0.2]  |y| [0.664, 0.67]  changes 1291
+     valid_scored  [0.468, 0.042, 0.206, 0.284]  |y| [0.785, 0.661]  changes nan
+     P(scored|state) valid [0.03, 0.012, 0.029, 0.043];  train rows reweighted by it -> state shares [0.403, 0.06, 0.207, 0.33]
+2. coarse: state shares [at-touch, inside, up-move, down-move], mean|clip y| (t0,t1), target changes per seq
+     train         [0.603, 0.092, 0.158, 0.146]  |y| [0.726, 0.736]  changes 2138
+     valid         [0.684, 0.125, 0.099, 0.092]  |y| [0.586, 0.6]  changes 4074
+     valid_scored  [0.707, 0.007, 0.167, 0.119]  |y| [0.634, 0.694]  changes nan
+     P(scored|state) valid [0.112, 0.006, 0.183, 0.141];  train rows reweighted by it -> state shares [0.574, 0.005, 0.246, 0.175]

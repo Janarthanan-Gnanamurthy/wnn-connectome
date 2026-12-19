@@ -1,0 +1,16 @@
+[2026-11-04 17:01:09] LV3 waiting for LV2_DONE
+[2026-11-04 18:01:21] START ftLVseq_H
+[2026-11-04 18:25:39] relaunch with the parallel filter scan (old run stopped at 20 s/batch)
+[2026-11-04 18:25:40] LV3 waiting for LV2_DONE
+[2026-11-04 18:25:40] START ftLVseq_H
+[2026-11-04 18:25:48] END ftLVseq_H exit=1
+[2026-11-04 18:25:48] START eval_LVseq
+[2026-11-04 18:25:52] END eval_LVseq exit=1
+[2026-11-04 18:25:52] LV3_DONE
+[2026-11-04 18:27:32] relaunch: filter kept in fp32 under autocast (fp16 products underflowed)
+[2026-11-04 18:27:32] LV3 waiting for LV2_DONE
+[2026-11-04 18:27:32] START ftLVseq_H
+[2026-11-04 18:40:50] END ftLVseq_H exit=0
+[2026-11-04 18:40:50] START eval_LVseq
+[2026-11-04 18:42:17] END eval_LVseq exit=0
+[2026-11-04 18:42:17] LV3_DONE

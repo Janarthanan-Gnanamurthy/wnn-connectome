@@ -1,0 +1,14 @@
+{
+ "res": {
+  "GRU output (LB-best)": 0.6797897581952993,
+  "single LightGBM regressor": 0.6678705983188934,
+  "soft mixture g*B + (1-g)*A": 0.6642049169215587,
+  "hard switch (B if gate > 0.3)": 0.6067241507333907,
+  "hard switch (B if gate > 0.5)": 0.5842637444289756,
+  "hard switch (B if gate > 0.7)": 0.6020208586065321,
+  "GRU + 0.25 x (soft mixture - GRU)": 0.6798852453663939,
+  "GRU + 0.5 x (soft mixture - GRU)": 0.6781157275780029
+ },
+ "gate_auc": 0.6975529386160617,
+ "gate_prec": 0.5589074707819461
+}

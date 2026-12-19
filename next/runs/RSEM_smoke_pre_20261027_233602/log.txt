@@ -1,0 +1,7 @@
+[23:36:02] run dir D:\wnn_connectome_starterpack\next\runs\RSEM_smoke_pre_20261027_233602 device cuda argv ['train_rsem.py', '--name', 'RSEM_smoke_pre', '--split', 'train', '--hidden', '64', '--batch', '2', '--max-train-seqs', '4', '--max-batches', '2', '--epochs', '1', '--eval-seqs', '2', '--eval-batch', '2', '--log-every', '1', '--labels-causal', 'labels/trainC_causal_mean.npy', '--labels-la', 'labels/trainLA_LAe2e_la.npy']
+[23:36:02] from scratch, arch {'hidden': 64, 'n_layers': 2, 'regimes': 6, 'head_mid': 192, 'block': 50, 'dropout': 0.1}
+[23:36:05] items 4 batches/epoch 2 total steps 40 trainable 153,846 lambdas {'ce': 0.1, 'chg': 0.05, 'haz': 0.05, 'jmp': 0.05, 'ent': 0.01, 'sw': 0.01}
+[23:36:09] epoch 1/1 batch 1/2 total 1.0731 read 0.4794 corr 0.8849 ce 4.1396 chg 0.6975 haz 0.6796 jmp 2.1287 ent 0.3092 sw 0.1322 kappa [0.5, 0.5] lr 3.33e-04 3.31s/batch gpu 0.13GB rss 2.53GB
+[23:36:11] epoch 1/1 batch 2/2 total 1.2864 read 0.6820 corr 0.8186 ce 4.2606 chg 0.6989 haz 0.6528 jmp 2.1500 ent 0.2299 sw 0.0940 kappa [0.5009999871253967, 0.5] lr 1.80e-05 2.71s/batch gpu 0.16GB rss 2.52GB
+[23:36:11] epoch 1 eval (2 H seqs, EMA): WP 0.221482 (t0 0.349421 t1 0.093543) kappa [0.501, 0.5] regime entropy 0.10902034789323807 switch 0.03606700729578734
+[23:36:11] done

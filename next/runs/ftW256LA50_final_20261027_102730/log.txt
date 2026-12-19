@@ -1,0 +1,5 @@
+[10:27:30] run dir D:\wnn_connectome_starterpack\next\runs\ftW256LA50_final_20261027_102730  device cuda
+[10:27:30] init runs\W256LA50_s42_20261027_053206\checkpoints\epoch007.pt md5 f15e3e3f7929 format next weights ema epoch 7 stored best_val_wp 0.6755942353826132 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[10:27:30] split final: train 1873 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[10:27:30] base cache for comparison: None
+[10:27:41] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=1,190,374 loaded_state=True

@@ -1,0 +1,11 @@
+[2026-11-08 09:59:07] finisher start (pod zesty-orbit-db 82.67.147.193:50099, lanes TD97 TDMIX)
+[2026-11-08 10:16:46] finisher start (pod zesty-orbit-db 82.67.147.193:50099, lanes TD97 TDMIX W384T)
+[2026-11-08 11:20:34] PULLED_TD97 (27 files, md5 verified)
+[2026-11-08 11:23:58] PULLED_TDMIX (27 files, md5 verified)
+[2026-11-08 11:27:34] PULLED_W384T (29 files, md5 verified)
+[2026-11-08 11:27:39] REPORT_DONE
+Workspace: Janarthanan Gnanamurthy's workspace (owner) · personal
+Removed 1 pod(s): zesty-orbit-db
+removed Dark Bear Spirit — 1.6h at $0.59/h ≈ $0.92
+[2026-11-08 11:27:43] POD_REMOVED
+[2026-11-08 11:27:43] FINISH_DONE

@@ -1,0 +1,22 @@
+== [11:22:54] FORCEEMU test_blocks
+   exit=0 | ALL PASS 
+== [11:25:28] FORCEEMU test_tile32_engine
+   exit=0 | ALL PASS 
+== [11:26:10] FORCEEMU test_twospeed_engine
+   exit=0 | ALL PASS 
+== [11:26:31] DEFAULT test_blocks
+   exit=0 | ALL PASS 
+== [11:31:04] DEFAULT test_tile32_engine
+   exit=0 | ALL PASS 
+== [11:31:44] DEFAULT test_twospeed_engine
+   exit=0 | ALL PASS 
+== ARCH compile checks (no VNNI targets -> I8_EMU layout 1; compile only)
+   haswell         compile ok
+   broadwell       compile ok
+   skylake         compile ok
+   skylake-avx512  compile ok
+   znver2          compile ok
+   znver3          compile ok
+   cascadelake     compile ok
+== TESTS_DONE
+== restored engine3/gru_engine.c (md5 cbd0fd42)

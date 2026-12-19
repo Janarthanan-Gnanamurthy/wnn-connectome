@@ -1,0 +1,22 @@
+{
+  "n_trainable": 1107846,
+  "loaded_optimizer_state": false,
+  "no_decay": [
+    "layers.0.mixer.dt_bias",
+    "layers.0.mixer.A_log",
+    "layers.0.mixer.D",
+    "layers.1.mixer.dt_bias",
+    "layers.1.mixer.A_log",
+    "layers.1.mixer.D",
+    "layers.2.mixer.dt_bias",
+    "layers.2.mixer.A_log",
+    "layers.2.mixer.D",
+    "layers.3.mixer.dt_bias",
+    "layers.3.mixer.A_log",
+    "layers.3.mixer.D"
+  ],
+  "n_no_decay": 72,
+  "total_steps": 46480,
+  "batches_per_epoch": 332,
+  "chunks_per_seq": 20
+}

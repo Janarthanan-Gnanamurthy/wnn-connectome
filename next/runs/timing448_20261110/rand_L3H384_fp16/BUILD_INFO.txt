@@ -1,0 +1,9 @@
+engine2 package
+members:
+  m0 w=1 stream/highway H=384 L=3 in_norm=True out_norm=True alphas=[0.1]: random H=384 seed=0 layers=3
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py a5f2a8a92d8b761d3b8e91aa600d0ee9
+md5 gru_engine.c 2b674f761d4cd4d036f398996ffa1ca7
+md5 weights.npz a75c0998107eb5d5016042269a0b69a6
+md5 model_fallback.onnx 3c7b7bcb331808b4db6927a90442494a

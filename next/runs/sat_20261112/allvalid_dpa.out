@@ -1,0 +1,71 @@
+[04:43:39] loaded L3H320_big2: ema weights, 2,637,414 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[04:43:40] loaded DPA: ema weights, 2,637,414 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[04:43:41] 2 models, 1873 valid sequences, batch 32, device cuda
+[04:43:48]   32/1873 seqs, 7s elapsed, ETA 407s
+[04:43:54]   64/1873 seqs, 13s elapsed, ETA 370s
+[04:44:00]   96/1873 seqs, 19s elapsed, ETA 352s
+[04:44:06]   128/1873 seqs, 25s elapsed, ETA 338s
+[04:44:12]   160/1873 seqs, 31s elapsed, ETA 328s
+[04:44:17]   192/1873 seqs, 36s elapsed, ETA 319s
+[04:44:23]   224/1873 seqs, 42s elapsed, ETA 308s
+[04:44:29]   256/1873 seqs, 48s elapsed, ETA 301s
+[04:44:34]   288/1873 seqs, 53s elapsed, ETA 294s
+[04:44:40]   320/1873 seqs, 59s elapsed, ETA 286s
+[04:44:46]   352/1873 seqs, 65s elapsed, ETA 279s
+[04:44:51]   384/1873 seqs, 70s elapsed, ETA 273s
+[04:44:57]   416/1873 seqs, 76s elapsed, ETA 266s
+[04:45:03]   448/1873 seqs, 82s elapsed, ETA 260s
+[04:45:08]   480/1873 seqs, 87s elapsed, ETA 253s
+[04:45:14]   512/1873 seqs, 93s elapsed, ETA 247s
+[04:45:20]   544/1873 seqs, 99s elapsed, ETA 241s
+[04:45:25]   576/1873 seqs, 104s elapsed, ETA 235s
+[04:45:31]   608/1873 seqs, 110s elapsed, ETA 229s
+[04:45:37]   640/1873 seqs, 116s elapsed, ETA 223s
+[04:45:43]   672/1873 seqs, 122s elapsed, ETA 217s
+[04:45:48]   704/1873 seqs, 127s elapsed, ETA 211s
+[04:45:54]   736/1873 seqs, 133s elapsed, ETA 205s
+[04:46:00]   768/1873 seqs, 139s elapsed, ETA 200s
+[04:46:05]   800/1873 seqs, 144s elapsed, ETA 194s
+[04:46:11]   832/1873 seqs, 150s elapsed, ETA 188s
+[04:46:17]   864/1873 seqs, 156s elapsed, ETA 182s
+[04:46:23]   896/1873 seqs, 162s elapsed, ETA 177s
+[04:46:29]   928/1873 seqs, 168s elapsed, ETA 171s
+[04:46:35]   960/1873 seqs, 174s elapsed, ETA 165s
+[04:46:41]   992/1873 seqs, 180s elapsed, ETA 159s
+[04:46:46]   1024/1873 seqs, 185s elapsed, ETA 154s
+[04:46:52]   1056/1873 seqs, 191s elapsed, ETA 148s
+[04:46:58]   1088/1873 seqs, 197s elapsed, ETA 142s
+[04:47:04]   1120/1873 seqs, 203s elapsed, ETA 137s
+[04:47:10]   1152/1873 seqs, 209s elapsed, ETA 131s
+[04:47:16]   1184/1873 seqs, 215s elapsed, ETA 125s
+[04:47:22]   1216/1873 seqs, 221s elapsed, ETA 119s
+[04:47:28]   1248/1873 seqs, 227s elapsed, ETA 114s
+[04:47:34]   1280/1873 seqs, 233s elapsed, ETA 108s
+[04:47:39]   1312/1873 seqs, 238s elapsed, ETA 102s
+[04:47:45]   1344/1873 seqs, 244s elapsed, ETA 96s
+[04:47:51]   1376/1873 seqs, 250s elapsed, ETA 90s
+[04:47:56]   1408/1873 seqs, 255s elapsed, ETA 84s
+[04:48:02]   1440/1873 seqs, 261s elapsed, ETA 79s
+[04:48:08]   1472/1873 seqs, 267s elapsed, ETA 73s
+[04:48:14]   1504/1873 seqs, 273s elapsed, ETA 67s
+[04:48:19]   1536/1873 seqs, 278s elapsed, ETA 61s
+[04:48:25]   1568/1873 seqs, 284s elapsed, ETA 55s
+[04:48:31]   1600/1873 seqs, 290s elapsed, ETA 50s
+[04:48:37]   1632/1873 seqs, 296s elapsed, ETA 44s
+[04:48:42]   1664/1873 seqs, 301s elapsed, ETA 38s
+[04:48:48]   1696/1873 seqs, 307s elapsed, ETA 32s
+[04:48:54]   1728/1873 seqs, 313s elapsed, ETA 26s
+[04:49:00]   1760/1873 seqs, 319s elapsed, ETA 20s
+[04:49:06]   1792/1873 seqs, 325s elapsed, ETA 15s
+[04:49:12]   1824/1873 seqs, 331s elapsed, ETA 9s
+[04:49:17]   1856/1873 seqs, 336s elapsed, ETA 3s
+[04:49:22]   1873/1873 seqs, 342s elapsed, ETA 0s
+[04:49:23] # All-valid pretrain evaluation (1873 sequences, EMA weights, chunk 1000)
+
+Reference: L3H320_big2. Paired bootstrap d = tag - ref (1000 resamples over sequences).
+
+| tag | params | all | NON-FINE | fine | u241 | u469 | coarse | H all | H non-fine | R non-fine | d non-fine vs ref [CI] | d all vs ref | note |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|
+| L3H320_big2 | 2.64M | 0.6903 | **0.6043** | 0.8018 | 0.7761 | 0.7354 | 0.4432 | 0.6766 | 0.6011 | 0.6048 | ref | ref | LB-best pretrain (ft -> 0.66505; pre-only 0.66195) |
+| DPA | 2.64M | 0.6898 | **0.6033** | 0.8022 | 0.7752 | 0.7347 | 0.4415 | 0.6770 | 0.5990 | 0.6040 | -0.0010 [-0.0019,-0.0001] P>0 0.01 | -0.0004 [-0.0012,+0.0004] P>0 0.13 | LB-best recipe + prev-aux 0.3 |
+[04:49:23] ALLVALID_DONE

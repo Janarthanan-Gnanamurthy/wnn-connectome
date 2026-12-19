@@ -1,0 +1,16 @@
+[2026-11-04 23:49:35] AUX chain start
+[2026-11-04 23:49:35] START ftAUX_hlgauss_H
+[2026-11-04 23:49:38] END ftAUX_hlgauss_H exit=1
+[2026-11-04 23:49:38] START ftAUX_coral_H
+[2026-11-04 23:49:40] END ftAUX_coral_H exit=1
+[2026-11-04 23:49:40] START ftAUX_tea_H
+[2026-11-04 23:49:43] END ftAUX_tea_H exit=1
+[2026-11-04 23:49:43] START post_AUX_hlgauss
+[2026-11-04 23:49:49] END post_AUX_hlgauss exit=1
+[2026-11-04 23:49:49] START post_AUX_coral
+[2026-11-04 23:49:52] END post_AUX_coral exit=1
+[2026-11-04 23:49:52] START decode_AUX_hlgauss
+[2026-11-04 23:50:00] END decode_AUX_hlgauss exit=1
+[2026-11-04 23:50:00] START decode_AUX_coral
+[2026-11-04 23:50:07] END decode_AUX_coral exit=1
+[2026-11-04 23:50:08] AUX_DONE

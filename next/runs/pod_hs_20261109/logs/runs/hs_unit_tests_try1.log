@@ -1,0 +1,11 @@
+PASS  1 chunked == full  max|dy| 3.0e-07, max|dh| 8.3e-07
+PASS  2 row-by-row == full  max|dy| 4.2e-07
+PASS  3 no markers -> slow lane never moves  
+PASS  4a non-marker row after the last marker: slow state unchanged (fast state moves)  row 233, fast |d| 4.83e-02
+PASS  4b marker row: slow state changes  max|d| 1.93e+00
+PASS  5 causal (no change before t)  before 0.0e+00, from t 1.1e-01
+PASS  6 gradients reach the slow lane  |g| slow_in 1.23e+02, slow GRU 7.83e+00
+PASS  7 checkpoint round trip + arch inference  class TwoSpeedGRU, inferred {'hidden_dim': 32, 'n_layers': 2, 'input_variant': 'stream', 'head_dim': 16, 'use_in_norm': True, 'slow_hidden': 48, 'slow_layers': 2}
+      HS1 fast 2x256 + slow 3x512: params 7.80M, MACs/row 2.29M = x0.89 of the 3x320 highway (2.59M); slow lane 6.59M per marker row
+      HS2 fast 3x256 + slow 3x384: params 5.49M, MACs/row 2.33M = x0.90 of the 3x320 highway (2.59M); slow lane 3.77M per marker row
+ALL PASS

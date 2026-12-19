@@ -1,0 +1,9 @@
+[22:52:11] START TGT0
+[23:03:17] END TGT0 exit=0
+[23:03:17] START TGT1
+[23:18:19] END TGT1 exit=0
+[22:57:29] epoch 1 eval (256 seqs, EMA): WP 0.430933 (t0 0.649926 t1 0.211939)
+[23:03:15] epoch 2 eval (256 seqs, EMA): WP 0.432580 (t0 0.652089 t1 0.213072)
+[23:13:09] epoch 1 eval (256 seqs, EMA): WP 0.573444 (t0 0.461963 t1 0.684925)
+[23:18:16] epoch 2 eval (256 seqs, EMA): WP 0.567375 (t0 0.447817 t1 0.686934)
+[23:18:19] TGT_DONE

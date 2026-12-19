@@ -1,0 +1,21 @@
+single models (H all / non-fine):
+  base_L3H320_ft_e2    0.68034 / 0.60570
+  CROP8k_e3            0.67953 / 0.60425
+  U1_e3                0.67922 / 0.60472
+  pretrain_e7          0.67662 / 0.60112
+  256_chunk2000_e5     0.68056 / 0.60358
+  L4H256_ft_e2         0.68011 / 0.60519
+
+the four new candidates (their saved H predictions), delta vs base, IN-SAMPLE as selected:
+  SOUP_L3H320 (0.40 base+0.30 CROP8k e3+0.15 U1 e3+0.15 pretrain)    all +0.0002 [-0.0013,+0.0017] | NF +0.0004 [-0.0021,+0.0028]
+  SOUP_4x256                                                         all +0.0002 [-0.0020,+0.0025] | NF -0.0001 [-0.0035,+0.0034]
+  ENS2 0.65 soup320 + 0.35 256chunk2000                              all +0.0013 [-0.0010,+0.0037] | NF +0.0009 [-0.0022,+0.0042]
+  ENS2 0.55 soup320 + 0.45 soup4x256                                 all +0.0009 [-0.0006,+0.0023] | NF +0.0010 [-0.0011,+0.0030]
+
+cross-fit of H-tuned prediction blends over the same pool (3003 weight vectors, step 0.1), 300 random halves:
+  tuned on ALL-class H: full-H best weights {'base_L3H320_ft_e2': np.float64(0.0), 'CROP8k_e3': np.float64(0.1), 'U1_e3': np.float64(0.2), 'pretrain_e7': np.float64(0.0), '256_chunk2000_e5': np.float64(0.4), 'L4H256_ft_e2': np.float64(0.3)} -> in-sample gain +0.0017
+     half-A in-sample gain mean +0.0026 | OUT-OF-SAMPLE on half B: all -0.0006 (sd 0.0016, P>0 0.39) | non-fine -0.0015 (sd 0.0024, P>0 0.30)
+     mean picked weights: base_L3H320_ft_e2 0.06, CROP8k_e3 0.16, U1_e3 0.18, pretrain_e7 0.06, 256_chunk2000_e5 0.36, L4H256_ft_e2 0.19
+  tuned on NON-FINE H: full-H best weights {'base_L3H320_ft_e2': np.float64(0.0), 'CROP8k_e3': np.float64(0.1), 'U1_e3': np.float64(0.3), 'pretrain_e7': np.float64(0.1), '256_chunk2000_e5': np.float64(0.2), 'L4H256_ft_e2': np.float64(0.3)} -> in-sample gain +0.0015
+     half-A in-sample gain mean +0.0031 | OUT-OF-SAMPLE on half B: all -0.0007 (sd 0.0015, P>0 0.39) | non-fine -0.0018 (sd 0.0022, P>0 0.24)
+     mean picked weights: base_L3H320_ft_e2 0.08, CROP8k_e3 0.18, U1_e3 0.23, pretrain_e7 0.10, 256_chunk2000_e5 0.19, L4H256_ft_e2 0.21

@@ -1,0 +1,4 @@
+[2026-11-11 23:43:15] START lanes: A5:320:0.1:0.5
+[2026-11-11 23:43:17] dataset + labels + control checkpoints ok
+[2026-11-11 23:43:17] PRE_A5_START 3x320 dropout 0.1 alpha 0 -> 0.5
+[23:21:53] DL_DONE

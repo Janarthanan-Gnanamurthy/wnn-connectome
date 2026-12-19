@@ -1,0 +1,31 @@
+LB-best (pod ft e2): total H 0.68034, non-fine H 0.60570  (per-class columns: fine u.241 u.469 coarse)
+
+== CTRL: class weights 1,1,1,1 (laptop control)
+   e1 H 0.67730 non-fine 0.60192
+      vs LB-best  : total -0.0030 | NON-FINE -0.0038 (drop best 3 -0.0059, helped 63%) | -0.0021 -0.0009 +0.0007 -0.0070
+   e2 H 0.68011 non-fine 0.60535
+      vs LB-best  : total -0.0002 | NON-FINE -0.0003 (drop best 3 -0.0005, helped 63%) | -0.0001 -0.0001 -0.0001 -0.0007
+   e3 H 0.67956 non-fine 0.60397
+      vs LB-best  : total -0.0008 | NON-FINE -0.0017 (drop best 3 -0.0048, helped 54%) | +0.0005 -0.0001 -0.0023 -0.0027
+
+== CWA: row weights x [0.5, 1.0, 1.0, 1.0] for tick classes [fine, u.241, u.469, coarse]
+   e1 H 0.67714 non-fine 0.60176
+      vs LB-best  : total -0.0032 | NON-FINE -0.0039 (drop best 3 -0.0061, helped 64%) | -0.0025 -0.0010 +0.0008 -0.0072
+      vs control: total -0.0002 | NON-FINE -0.0002 (drop best 3 -0.0003, helped 54%) | -0.0004 -0.0001 +0.0001 -0.0002
+   e2 H 0.67981 non-fine 0.60497
+      vs LB-best  : total -0.0005 | NON-FINE -0.0007 (drop best 3 -0.0009, helped 73%) | -0.0004 +0.0001 -0.0000 -0.0016
+      vs control: total -0.0003 | NON-FINE -0.0004 (drop best 3 -0.0005, helped 65%) | -0.0004 +0.0002 +0.0001 -0.0009
+   e3 H 0.67909 non-fine 0.60340
+      vs LB-best  : total -0.0013 | NON-FINE -0.0023 (drop best 3 -0.0056, helped 57%) | -0.0002 +0.0002 -0.0022 -0.0040
+      vs control: total -0.0005 | NON-FINE -0.0006 (drop best 3 -0.0010, helped 65%) | -0.0007 +0.0003 +0.0002 -0.0014
+
+== CWB: row weights x [0.5, 1.0, 1.0, 2.0] for tick classes [fine, u.241, u.469, coarse]
+   e1 H 0.67655 non-fine 0.60068
+      vs LB-best  : total -0.0038 | NON-FINE -0.0050 (drop best 3 -0.0071, helped 67%) | -0.0024 -0.0016 +0.0001 -0.0088
+      vs control: total -0.0008 | NON-FINE -0.0012 (drop best 3 -0.0019, helped 62%) | -0.0003 -0.0007 -0.0006 -0.0018
+   e2 H 0.67890 non-fine 0.60346
+      vs LB-best  : total -0.0014 | NON-FINE -0.0022 (drop best 3 -0.0028, helped 72%) | -0.0005 -0.0008 -0.0004 -0.0042
+      vs control: total -0.0012 | NON-FINE -0.0019 (drop best 3 -0.0024, helped 72%) | -0.0005 -0.0007 -0.0002 -0.0036
+   e3 H 0.67816 non-fine 0.60184
+      vs LB-best  : total -0.0022 | NON-FINE -0.0039 (drop best 3 -0.0077, helped 68%) | -0.0002 -0.0004 -0.0022 -0.0069
+      vs control: total -0.0014 | NON-FINE -0.0021 (drop best 3 -0.0032, helped 70%) | -0.0007 -0.0002 +0.0001 -0.0042

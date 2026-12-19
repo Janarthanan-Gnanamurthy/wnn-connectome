@@ -1,0 +1,32 @@
+member                       f16 C vs ref   ORT vs C  i8 C vs deq  i8 vs f16 i4 C vs deq  variants
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_highway_3x384.zip (15542149 bytes) from e2_highway_3x384.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_highway_3x384.zip (15542232 bytes) from e2_highway_3x384.zip
+highway_3x384                    2.97e-06   2.62e-06     1.54e-02   5.08e-02   1.43e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_plain_3x384.zip (11814193 bytes) from e2_plain_3x384.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_plain_3x384.zip (11814278 bytes) from e2_plain_3x384.zip
+plain_3x384                      2.72e-06   3.04e-06     1.35e-02   4.37e-02   1.16e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_resscale_3x384.zip (11844751 bytes) from e2_resscale_3x384.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_resscale_3x384.zip (11844834 bytes) from e2_resscale_3x384.zip
+resscale_3x384                   1.31e-06   1.30e-06     4.90e-03   3.92e-02   2.09e-03  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_lrgate_3x384.zip (12776283 bytes) from e2_lrgate_3x384.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_lrgate_3x384.zip (12776367 bytes) from e2_lrgate_3x384.zip
+lrgate_3x384                     4.64e-06   3.81e-06     2.54e-02   4.80e-02   1.58e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_highway_4x256.zip (9288659 bytes) from e2_highway_4x256.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_highway_4x256.zip (9288742 bytes) from e2_highway_4x256.zip
+highway_4x256                    2.00e-06   1.85e-06     2.17e-02   4.16e-02   1.56e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_highway_3x352.zip (13120071 bytes) from e2_highway_3x352.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_highway_3x352.zip (13120157 bytes) from e2_highway_3x352.zip
+highway_3x352                    3.74e-06   3.46e-06     1.57e-02   4.71e-02   1.72e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_plain_3x352.zip (9985135 bytes) from e2_plain_3x352.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_plain_3x352.zip (9985220 bytes) from e2_plain_3x352.zip
+plain_3x352                      2.04e-06   2.03e-06     8.88e-03   3.63e-02   9.14e-03  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_resscale_3x352.zip (10013116 bytes) from e2_resscale_3x352.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_resscale_3x352.zip (10013199 bytes) from e2_resscale_3x352.zip
+resscale_3x352                   1.22e-06   1.55e-06     3.17e-03   2.71e-02   3.37e-03  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_lrgate_3x352.zip (10867392 bytes) from e2_lrgate_3x352.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_lrgate_3x352.zip (10867476 bytes) from e2_lrgate_3x352.zip
+lrgate_3x352                     2.85e-06   2.86e-06     1.92e-02   4.45e-02   1.04e-02  native-f16 / native-i8  PASS
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3_highway_2x96.zip (818551 bytes) from e2_highway_2x96.zip
+wrote C:\Users\janag\AppData\Local\Temp\blocktest_ajhw1hka\e3q4_highway_2x96.zip (818636 bytes) from e2_highway_2x96.zip
+highway_2x96                     1.81e-06   1.71e-06     7.55e-03   4.13e-02   1.55e-02  native-f16 / native-i8  PASS
+ALL PASS

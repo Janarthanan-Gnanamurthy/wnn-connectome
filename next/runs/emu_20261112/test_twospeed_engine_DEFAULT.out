@@ -1,0 +1,17 @@
+H group 1: 6000 rows, 4.8% marker rows
+PASS  slow lane affects the output  max|d| without slow_in 0.374
+member: twospeed_test model stream/highway H=64 L=2 two-speed slow 2x128 (torch-module vs float64-ref max|d| 4.16e-16)
+wrote C:\Users\janag\AppData\Local\Temp\twospeed_engine_6ttnjj3h\e3.zip (1760109 bytes) from e2f16.zip
+wrote C:\Users\janag\AppData\Local\Temp\twospeed_engine_6ttnjj3h\e3_from_f32.zip (3093472 bytes) from e2f32.zip
+PASS  e2 fp32 C vs torch  max|d| 5.36e-07, corr 1.000000
+PASS  e3 f32 C (fp32 weights) vs torch  max|d| 5.36e-07, corr 1.000000
+PASS  e3 f16 C vs torch  max|d| 3.43e-04, corr 1.000000
+PASS  e3 i8 C vs torch  max|d| 1.26e-02, corr 0.99967
+PASS  ORT fallback vs e3 f32 C  engine ort, max|d| 4.92e-07 over 2500 rows
+15 matrices int8-stored; weights.npz 0.5 MB, model_fallback.onnx 0.5 MB
+wrote C:\Users\janag\AppData\Local\Temp\twospeed_engine_6ttnjj3h\e3q8.zip (913003 bytes) from e2f16.zip
+zip sizes: e3 1.76 MB, e3 --q8 0.91 MB
+PASS  q8 store: i8 C == plain e3 i8 C  max|d| 0.00e+00
+PASS  q8 store: f32 C (int8-rounded weights) vs torch  corr 0.99995, max|d| 4.20e-03
+PASS  q8 store: ORT fallback (int8 graph) vs q8 f32 C  max|d| 5.96e-07
+ALL PASS

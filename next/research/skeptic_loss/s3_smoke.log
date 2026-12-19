@@ -1,0 +1,21 @@
+16 23.0
+32 42.7
+48 56.9
+E6fit(R scored,|y|)          causal      H scored |y| (metric): 0.6353  H unscored |y|: 0.4033  H all |y|+0.1: 0.4282  TRAIN all |y|+0.1: 0.3080
+E6fit(R scored,|y|)          +K10        H scored |y| (metric): 0.6581  H unscored |y|: 0.4659  H all |y|+0.1: 0.4840  TRAIN all |y|+0.1: 0.3911
+E6fit(R scored,|y|)          +K10,25     H scored |y| (metric): 0.6790  H unscored |y|: 0.5253  H all |y|+0.1: 0.5374  TRAIN all |y|+0.1: 0.4714
+E6fit(R scored,|y|)          +K10,25,50  H scored |y| (metric): 0.6986  H unscored |y|: 0.5808  H all |y|+0.1: 0.5875  TRAIN all |y|+0.1: 0.5584
+studentfit(R all,|y|+0.1)    causal      H scored |y| (metric): 0.6751  H unscored |y|: 0.4843  H all |y|+0.1: 0.5023  TRAIN all |y|+0.1: 0.4178
+studentfit(R all,|y|+0.1)    +K10        H scored |y| (metric): 0.7011  H unscored |y|: 0.5575  H all |y|+0.1: 0.5677  TRAIN all |y|+0.1: 0.5037
+studentfit(R all,|y|+0.1)    +K10,25     H scored |y| (metric): 0.7236  H unscored |y|: 0.6221  H all |y|+0.1: 0.6263  TRAIN all |y|+0.1: 0.5888
+studentfit(R all,|y|+0.1)    +K10,25,50  H scored |y| (metric): 0.7374  H unscored |y|: 0.6776  H all |y|+0.1: 0.6762  TRAIN all |y|+0.1: 0.6639
+
+residual-noise reduction fraction (WP_T^2 - WP_C^2)/(1 - WP_C^2), K10,25,50 vs causal:
+  E6fit(R scored,|y|)          H scored |y| (metric)  causal 0.6353 teacher 0.6986 gain +0.0632 noise-red 0.141
+  E6fit(R scored,|y|)          H unscored |y|         causal 0.4033 teacher 0.5808 gain +0.1775 noise-red 0.209
+  E6fit(R scored,|y|)          H all |y|+0.1          causal 0.4282 teacher 0.5875 gain +0.1593 noise-red 0.198
+  E6fit(R scored,|y|)          TRAIN all |y|+0.1      causal 0.3080 teacher 0.5584 gain +0.2504 noise-red 0.240
+  studentfit(R all,|y|+0.1)    H scored |y| (metric)  causal 0.6751 teacher 0.7374 gain +0.0623 noise-red 0.162
+  studentfit(R all,|y|+0.1)    H unscored |y|         causal 0.4843 teacher 0.6776 gain +0.1932 noise-red 0.293
+  studentfit(R all,|y|+0.1)    H all |y|+0.1          causal 0.5023 teacher 0.6762 gain +0.1738 noise-red 0.274
+  studentfit(R all,|y|+0.1)    TRAIN all |y|+0.1      causal 0.4178 teacher 0.6639 gain +0.2460 noise-red 0.322

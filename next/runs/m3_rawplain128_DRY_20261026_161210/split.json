@@ -1,0 +1,19 @@
+{
+  "n_train_items": 2,
+  "n_train": 1,
+  "n_valid_in_train": 1,
+  "eval_groups": [
+    1,
+    6
+  ],
+  "items": [
+    [
+      "train",
+      0
+    ],
+    [
+      "valid",
+      0
+    ]
+  ]
+}

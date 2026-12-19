@@ -1,0 +1,3 @@
+[2026-11-13 17:57:11] START pretrain DILV6 (LB-best recipe + --interleave 6)
+[2026-11-13 18:14:56] FAILED pretrain K=6 (runs/ilv_20261113/pre_k6.log)
+[2026-11-13 18:14:56] ILV_DONE

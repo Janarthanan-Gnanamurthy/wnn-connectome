@@ -1,0 +1,1 @@
+engine c variant native-i8 wfmt 2 self-test err 8.41e-03 (build 3s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_mekf4r8d: OK err=8.41e-03 isa=47 i8_layout=1 q4=14 child=True

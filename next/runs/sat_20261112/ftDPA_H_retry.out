@@ -1,0 +1,24 @@
+[04:49:33] run dir D:\wnn_connectome_starterpack\next\runs\ftDPA_H_20261112_044933  device cuda
+[04:49:33] init runs\DPA_L3H320_s42_20261112_022837\checkpoints\epoch007.pt md5 83e97630dca9 format next weights ema epoch 7 stored best_val_wp 0.6770489129609574 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[04:49:33] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[04:49:33] base cache for comparison: None
+Traceback (most recent call last):
+  File "D:\wnn_connectome_starterpack\next\ft_valid.py", line 442, in <module>
+    main()
+  File "D:\wnn_connectome_starterpack\next\ft_valid.py", line 434, in main
+    history, exp, dig = TL.fit(run, model, device, reader, items, eval_groups, lcfg, cfg, ck,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\next\trainloop.py", line 252, in fit
+    opt, params, oinfo = build_optimizer(model, cfg, device, init_ck, load_opt, log)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\next\trainloop.py", line 126, in build_optimizer
+    opt.load_state_dict(sd)
+  File "D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\_compile.py", line 32, in inner
+    return disable_fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\_dynamo\eval_frame.py", line 745, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\optim\optimizer.py", line 874, in load_state_dict
+    raise ValueError(
+ValueError: loaded state dict has a different number of parameter groups

@@ -1,0 +1,20 @@
+
+== L4H256 (new labels) vs same-size old-label twin
+   pretrain H by epoch  new 0.6724 0.6744 0.6757 0.6767 0.6767 0.6768 0.6769
+                        old 0.6716 0.6738 0.6747 0.6759 0.6760 0.6764 0.6767
+   fine-tune H by epoch new 0.6773 0.6801 0.6797 0.6753 0.6691 0.6629
+                        old 0.6771 0.6797 0.6800 0.6774 0.6742 0.6694
+   pretrain e7        : 0.67695 vs 0.67665 | gain +0.0003, unchained +0.0003, drop best 3 -0.0001, helped 62% | fine -0.0017 u.241 +0.0027 u.469 +0.0020 coarse +0.0014
+   fine-tune e2 (packaged): 0.68011 vs 0.67968 | gain +0.0004, unchained -0.0000, drop best 3 -0.0003, helped 56% | fine -0.0032 u.241 +0.0019 u.469 +0.0014 coarse +0.0036
+   fine-tune e3           : 0.67975 vs 0.68002 | gain -0.0003, unchained -0.0013, drop best 3 -0.0014, helped 57% | fine -0.0048 u.241 +0.0018 u.469 +0.0019 coarse +0.0030
+
+== L3H320 (new labels) vs LB-best 4x256 (old labels)
+   pretrain H by epoch  new 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+                        old 0.6716 0.6738 0.6747 0.6759 0.6760 0.6764 0.6767
+   fine-tune H by epoch new 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+                        old 0.6771 0.6797 0.6800 0.6774 0.6742 0.6694
+   pretrain e7        : 0.67662 vs 0.67665 | gain -0.0000, unchained -0.0005, drop best 3 -0.0005, helped 60% | fine -0.0041 u.241 +0.0026 u.469 +0.0016 coarse +0.0032
+   fine-tune e2 (packaged): 0.68034 vs 0.67968 | gain +0.0007, unchained +0.0012, drop best 3 -0.0001, helped 56% | fine -0.0035 u.241 +0.0027 u.469 -0.0000 coarse +0.0047
+   fine-tune e3           : 0.67969 vs 0.68002 | gain -0.0003, unchained +0.0001, drop best 3 -0.0017, helped 60% | fine -0.0058 u.241 +0.0026 u.469 -0.0007 coarse +0.0043
+
+Reminder: sub-0.003 H differences are noise (3x256 was +0.0000 on H, +0.0013 on LB); the LB decides.

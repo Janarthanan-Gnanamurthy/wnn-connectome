@@ -1,0 +1,39 @@
+[01:47:11] run dir D:\wnn_connectome_starterpack\next\runs\ftD1_H_la_LAe2e_20261027_014711  device cuda
+[01:47:11] init runs\D1_s42_LAe2e_20261027_011125\checkpoints\epoch005.pt md5 44bf7d50a307 format next weights ema epoch 5 stored best_val_wp 0.6723229724374331 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:47:11] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[01:47:12] label check OK: 1617 sequences, 1617 label rows scanned finite, eval-leak free (0.2s)
+[01:47:12] base cache for comparison: None
+[01:47:12] weights provenance (--init chains): 0 valid seqs; recorded trained_on_valid 1617
+[01:47:15] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=333,670 loaded_state=True
+[01:47:15] soft targets: yt = 0.2*clip(y) + 0.8*clip(L), L = valid: 1*validLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[01:47:31] epoch 1/6 batch 20/51 loss 0.34201 (level 0.31345 corr 0.1904) lr 9.99e-05 0.82s/batch gpu 1.98GB rss 3.51GB
+[01:47:47] epoch 1/6 batch 40/51 loss 0.33974 (level 0.31079 corr 0.1930) lr 9.83e-05 0.79s/batch gpu 1.98GB rss 3.52GB
+[01:47:55] epoch 1/6 batch 51/51 loss 0.33916 (level 0.31039 corr 0.1918) lr 9.64e-05 0.78s/batch gpu 1.98GB rss 2.56GB
+[01:48:00] epoch 1 eval (256 seqs, EMA): WP 0.673686 (t0 0.656020 t1 0.691352)
+[01:48:15] epoch 2/6 batch 20/51 loss 0.33870 (level 0.31011 corr 0.1905) lr 9.15e-05 0.77s/batch gpu 1.98GB rss 3.57GB
+[01:48:30] epoch 2/6 batch 40/51 loss 0.33681 (level 0.30819 corr 0.1908) lr 8.47e-05 0.76s/batch gpu 1.98GB rss 3.57GB
+[01:48:38] epoch 2/6 batch 51/51 loss 0.33518 (level 0.30668 corr 0.1900) lr 8.02e-05 0.76s/batch gpu 1.98GB rss 2.61GB
+[01:48:43] epoch 2 eval (256 seqs, EMA): WP 0.674461 (t0 0.657167 t1 0.691754)
+[01:48:59] epoch 3/6 batch 20/51 loss 0.33181 (level 0.30378 corr 0.1869) lr 7.12e-05 0.77s/batch gpu 1.98GB rss 3.58GB
+[01:49:14] epoch 3/6 batch 40/51 loss 0.33227 (level 0.30427 corr 0.1866) lr 6.12e-05 0.76s/batch gpu 1.98GB rss 3.58GB
+[01:49:22] epoch 3/6 batch 51/51 loss 0.33257 (level 0.30430 corr 0.1884) lr 5.55e-05 0.75s/batch gpu 1.98GB rss 2.62GB
+[01:49:27] epoch 3 eval (256 seqs, EMA): WP 0.674859 (t0 0.658135 t1 0.691583)
+[01:49:42] epoch 4/6 batch 20/51 loss 0.33098 (level 0.30303 corr 0.1863) lr 4.50e-05 0.78s/batch gpu 1.98GB rss 3.58GB
+[01:49:58] epoch 4/6 batch 40/51 loss 0.33109 (level 0.30308 corr 0.1867) lr 3.49e-05 0.77s/batch gpu 1.98GB rss 3.58GB
+[01:50:06] epoch 4/6 batch 51/51 loss 0.33020 (level 0.30215 corr 0.1870) lr 2.96e-05 0.76s/batch gpu 1.98GB rss 2.62GB
+[01:50:11] epoch 4 eval (256 seqs, EMA): WP 0.674709 (t0 0.658041 t1 0.691377)
+[01:50:26] epoch 5/6 batch 20/51 loss 0.32531 (level 0.29755 corr 0.1851) lr 2.08e-05 0.78s/batch gpu 1.98GB rss 3.58GB
+[01:50:41] epoch 5/6 batch 40/51 loss 0.32932 (level 0.30133 corr 0.1866) lr 1.35e-05 0.77s/batch gpu 1.98GB rss 3.58GB
+[01:50:49] epoch 5/6 batch 51/51 loss 0.32900 (level 0.30106 corr 0.1862) lr 1.02e-05 0.76s/batch gpu 1.98GB rss 2.62GB
+[01:50:54] epoch 5 eval (256 seqs, EMA): WP 0.675042 (t0 0.658483 t1 0.691600)
+[01:51:10] epoch 6/6 batch 20/51 loss 0.32398 (level 0.29638 corr 0.1840) lr 5.70e-06 0.77s/batch gpu 1.98GB rss 3.58GB
+[01:51:25] epoch 6/6 batch 40/51 loss 0.32719 (level 0.29970 corr 0.1833) lr 3.35e-06 0.77s/batch gpu 1.98GB rss 3.58GB
+[01:51:33] epoch 6/6 batch 51/51 loss 0.32769 (level 0.29989 corr 0.1854) lr 3.00e-06 0.76s/batch gpu 1.98GB rss 2.46GB
+[01:51:38] epoch 6 eval (256 seqs, EMA): WP 0.675071 (t0 0.658626 t1 0.691516)
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn(
+[01:51:39] exported D:\wnn_connectome_starterpack\next\runs\ftD1_H_la_LAe2e_20261027_014711\export\model.onnx (104 nodes)
+[01:51:39] parity ONNX-step vs torch over 2000 rows: max|d| = 1.19e-06
+[01:51:42] engine2 package: engine=c parity vs ONNX max|d| = 2.14e-04
+[01:51:43] C package: engine=c parity vs ONNX max|d| = 2.14e-04
+[01:51:43] done

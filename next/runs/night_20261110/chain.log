@@ -1,0 +1,18 @@
+[2026-11-10 01:53:01] night chain start (pid 17754)
+[2026-11-10 02:08:34] all-valid eval done: 22 table rows
+[2026-11-10 02:08:54] timing start
+[2026-11-10 02:09:08] timing rc=0 ::  solc_BT_L3H320_ft2_e3i8.zip 94.4 us/row (reps 94, 94, 95, 95, 94) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.1 min (x1.25 margin)  solc_BT_L3H320_ft2_e3u8.zip 88.1 us/row (reps 88, 88, 88, 88, 87) | x0.93 vs reference | projected 39.6 min (x1.0) .. 49.6 min (x1.25 margin) 
+[2026-11-10 02:09:08] int4 probe start
+[2026-11-10 02:11:19] int4 probe rc=1 :: fp32 (torch all non-fine;int8 col 0.68035 0.60571;int6 col 0.68027 0.60561;int5 col 0.68065 0.60627;int4 col 0.67933 0.60383;
+[2026-11-10 02:11:19] crop smoke start
+[2026-11-10 02:12:01] crop smoke rc=0 :: [02:11:25] random-crop augmentation: start offset ~ U{0..8000} per batch (expected chunks/batch 16.0 of 20) [02:12:00] epoch 1 eval (256 seqs, EMA): WP 0.673544 (t0 0.655349 t1 0.691739) 
+[2026-11-10 02:12:01] U1 start
+[2026-11-10 02:25:29] U1 rc=0 :: e1 0.677019 e2 0.678948 e3 0.679223 
+[2026-11-10 02:25:29] CROP8k start
+[2026-11-10 02:46:44] CROP8k rc=0 :: e1 0.676771 e2 0.678897 e3 0.679526 e4 0.677400 e5 0.670495 e6 0.666491 
+[2026-11-10 02:46:44] CTRL6 start
+[2026-11-10 03:12:45] CTRL6 rc=0 :: e1 0.677303 e2 0.680108 e3 0.679565 e4 0.673976 e5 0.667245 e6 0.659485 
+[2026-11-10 03:12:52] report rc=0
+[2026-11-10 03:12:52] NIGHT_DONE
+[2026-11-10 03:20:29] INT4_RERUN rc=0 :: fp32 (torch reference)  all 0.68034 non-fine 0.60570;int8 col  ;int4 col  ;int4 g128  ;int4 g64  ;int4 g32  ;int4 g16  ;int5 g64  ;int3 g32  ;int4 g64, IP int8  ;int4 g64, IP+HD int8   all 0.68033;int4 g64, IP+G int8  ;int4 g64 on IH+HH only, rest int8 all 0.68035 non-fine 0.60571 coarse 0.44351;int4 g32 on IH+HH only, rest int8 all 0.68035 non-fine 0.60571 coarse 0.44351;int4 g64 on HH only, rest int8 all 0.68035 non-fine 0.60571 coarse 0.44351;
+[2026-11-10 03:20:29] AFTER_DONE

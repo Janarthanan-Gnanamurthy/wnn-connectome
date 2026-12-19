@@ -1,0 +1,27 @@
+[04:09:35] run dir /root/wnn_connectome_starterpack/next/runs/ftTFM2EV_lr3e-5_H_20261029_040935  device cuda
+[04:09:36] init runs/TFM2EV_20261029_013758/checkpoints/epoch010.pt md5 94de654f501b format tfm weights ema epoch 10 stored best_val_wp 0.6767393887166901 arch {'model': 'StreamTransformer', 'version': 1, 'input_variant': 'stream', 'use_in_norm': True, 'raw_input_dim': 112, 'dim': 256, 'n_layers': 4, 'attn_heads': 4, 'attn_head_dim': 64, 'attn_window': 128, 'ff_dim': 512, 'event_slots': 32, 'head': 'direct', 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1}
+[04:09:36] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[04:09:36] base cache for comparison: None
+[04:09:36] optimizer: AdamW lr=3e-05 wd=0.0001 betas=(0.9, 0.98) trainable=2,511,862 loaded_state=True
+/root/wnn_connectome_starterpack/next/archfam.py:86: UserWarning: _bincount_cuda does not have a deterministic implementation, but you set 'torch.use_deterministic_algorithms(True, warn_only=True)'. You can file an issue at https://github.com/pytorch/pytorch/issues to help us prioritize adding deterministic support for this operation. (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:160.)
+  gr = torch.stack([torch.bincount(idx, weights=g[:, h].to(wide), minlength=E) for h in range(H)], 0)
+/root/wnn_connectome_starterpack/next/trainloop.py:291: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[04:11:05] epoch 1/4 batch 20/51 loss 1.05029 (level 0.99348 corr 0.3788) lr 2.98e-05 4.43s/batch gpu 4.83GB rss 4.92GB
+[04:12:37] epoch 1/4 batch 40/51 loss 1.06833 (level 1.01026 corr 0.3871) lr 2.83e-05 4.52s/batch gpu 4.83GB rss 4.92GB
+[04:13:26] epoch 1/4 batch 51/51 loss 1.05980 (level 1.00216 corr 0.3843) lr 2.69e-05 4.51s/batch gpu 4.83GB rss 4.01GB
+[04:13:37] epoch 1 eval (256 seqs, EMA): WP 0.677590 (t0 0.659688 t1 0.695492)
+[04:15:09] epoch 2/4 batch 20/51 loss 1.03970 (level 0.98299 corr 0.3781) lr 2.35e-05 4.60s/batch gpu 4.83GB rss 5.03GB
+[04:16:41] epoch 2/4 batch 40/51 loss 1.04551 (level 0.98882 corr 0.3779) lr 1.92e-05 4.59s/batch gpu 4.83GB rss 5.03GB
+[04:17:29] epoch 2/4 batch 51/51 loss 1.04707 (level 0.99035 corr 0.3781) lr 1.67e-05 4.53s/batch gpu 4.83GB rss 4.08GB
+[04:17:39] epoch 2 eval (256 seqs, EMA): WP 0.679152 (t0 0.662725 t1 0.695578)
+[04:19:12] epoch 3/4 batch 20/51 loss 1.04109 (level 0.98567 corr 0.3694) lr 1.20e-05 4.60s/batch gpu 4.83GB rss 5.03GB
+[04:20:43] epoch 3/4 batch 40/51 loss 1.03414 (level 0.97881 corr 0.3688) lr 7.67e-06 4.59s/batch gpu 4.83GB rss 5.03GB
+[04:21:32] epoch 3/4 batch 51/51 loss 1.02771 (level 0.97213 corr 0.3705) lr 5.61e-06 4.56s/batch gpu 4.83GB rss 4.08GB
+[04:21:43] epoch 3 eval (256 seqs, EMA): WP 0.678410 (t0 0.662026 t1 0.694794)
+[04:23:15] epoch 4/4 batch 20/51 loss 1.00756 (level 0.95295 corr 0.3641) lr 2.71e-06 4.60s/batch gpu 4.83GB rss 5.03GB
+[04:24:47] epoch 4/4 batch 40/51 loss 1.01513 (level 0.96033 corr 0.3654) lr 1.13e-06 4.60s/batch gpu 4.83GB rss 5.02GB
+[04:25:35] epoch 4/4 batch 51/51 loss 1.01670 (level 0.96174 corr 0.3664) lr 9.00e-07 4.56s/batch gpu 4.83GB rss 4.08GB
+[04:25:46] epoch 4 eval (256 seqs, EMA): WP 0.677470 (t0 0.661402 t1 0.693539)
+[04:25:46] done

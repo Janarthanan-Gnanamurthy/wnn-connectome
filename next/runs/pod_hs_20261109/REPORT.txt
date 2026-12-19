@@ -1,0 +1,20 @@
+TRAIN FIT vs H (final pretrain epoch; train fit = training loss vs TRUE targets, lower = better fit)
+   model                              train fit (corr)   H pre  H ft e2   verdict by the rule
+   3x320 highway (LB-best)                     0.50379  0.6766   0.6803   reference
+      train fit by epoch: 0.5647 0.5337 0.5258 0.5198 0.5139 0.5081 0.5038 | H 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   HS1 fast 2x256 + slow 3x512                 0.50013  0.6789   0.6814   fits better, H holds -> LB candidate
+      train fit by epoch: 0.5669 0.5357 0.5277 0.5218 0.5153 0.5072 0.5001 | H 0.6718 0.6744 0.6769 0.6783 0.6787 0.6788 0.6789
+   HS2 fast 3x256 + slow 3x384                 0.50203  0.6776   0.6817   fits better, H holds -> LB candidate
+      train fit by epoch: 0.5655 0.5346 0.5267 0.5206 0.5142 0.5076 0.5020 | H 0.6724 0.6744 0.6756 0.6767 0.6769 0.6774 0.6776
+
+== HS1 vs the LB-best 3x320 highway
+   pretrain e7        : 0.67886 vs 0.67662 | gain +0.0022, unchained +0.0032, drop best 3 -0.0009, helped 33% | fine +0.0085 u.241 +0.0009 u.469 +0.0002 coarse -0.0023
+   fine-tune e2 (packaged): 0.68143 vs 0.68034 | gain +0.0011, unchained +0.0025, drop best 3 -0.0018, helped 44% | fine +0.0089 u.241 -0.0005 u.469 +0.0011 coarse -0.0062
+   fine-tune e3           : 0.67485 vs 0.67969 | gain -0.0048, unchained -0.0009, drop best 3 -0.0093, helped 62% | fine +0.0095 u.241 -0.0010 u.469 -0.0018 coarse -0.0247
+
+== HS2 vs the LB-best 3x320 highway
+   pretrain e7        : 0.67765 vs 0.67662 | gain +0.0010, unchained +0.0017, drop best 3 -0.0011, helped 44% | fine +0.0051 u.241 +0.0003 u.469 -0.0000 coarse -0.0024
+   fine-tune e2 (packaged): 0.68168 vs 0.68034 | gain +0.0013, unchained +0.0016, drop best 3 -0.0010, helped 42% | fine +0.0054 u.241 -0.0011 u.469 +0.0009 coarse -0.0011
+   fine-tune e3           : 0.67995 vs 0.67969 | gain +0.0003, unchained +0.0025, drop best 3 -0.0028, helped 45% | fine +0.0059 u.241 -0.0012 u.469 -0.0031 coarse -0.0043
+
+Reminder: H alone has been flat (~0.677) across every size; the LB tracked train fit with H holding.

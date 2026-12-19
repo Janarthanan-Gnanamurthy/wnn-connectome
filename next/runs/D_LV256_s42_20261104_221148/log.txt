@@ -1,0 +1,76 @@
+[22:11:49] level head added (mid 128, lambda 0.1)
+[22:11:49] run dir /root/wnn_connectome_starterpack/next/runs/D_LV256_s42_20261104_221148 device cuda params 1,241,846 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.1, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1}
+[22:11:50] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.2s)
+[22:11:50] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=1,241,846 loaded_state=False
+[22:11:50] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[22:12:05] epoch 1/7 batch 20/166 loss 0.67427 (level 0.26922 corr 0.3953) lr 2.07e-04 0.76s/batch gpu 3.87GB rss 6.02GB
+[22:12:20] epoch 1/7 batch 40/166 loss 0.51979 (level 0.20989 corr 0.2941) lr 4.14e-04 0.74s/batch gpu 3.87GB rss 5.99GB
+[22:12:34] epoch 1/7 batch 60/166 loss 0.45488 (level 0.18127 corr 0.2476) lr 6.00e-04 0.73s/batch gpu 3.87GB rss 5.98GB
+[22:12:48] epoch 1/7 batch 80/166 loss 0.41951 (level 0.16481 corr 0.2212) lr 5.99e-04 0.73s/batch gpu 3.87GB rss 5.98GB
+[22:13:02] epoch 1/7 batch 100/166 loss 0.39455 (level 0.15271 corr 0.2038) lr 5.98e-04 0.72s/batch gpu 3.87GB rss 5.98GB
+[22:13:17] epoch 1/7 batch 120/166 loss 0.37766 (level 0.14445 corr 0.1912) lr 5.95e-04 0.72s/batch gpu 3.87GB rss 5.98GB
+[22:13:31] epoch 1/7 batch 140/166 loss 0.36546 (level 0.13871 corr 0.1825) lr 5.92e-04 0.72s/batch gpu 3.87GB rss 5.99GB
+[22:13:45] epoch 1/7 batch 160/166 loss 0.35613 (level 0.13450 corr 0.1762) lr 5.88e-04 0.72s/batch gpu 3.87GB rss 5.99GB
+[22:13:49] epoch 1/7 batch 166/166 loss 0.35382 (level 0.13330 corr 0.1743) lr 5.86e-04 0.72s/batch gpu 3.87GB rss 4.10GB
+[22:13:53] epoch 1 eval (256 seqs, EMA): WP 0.670377 (t0 0.654571 t1 0.686183)
+[22:14:07] epoch 2/7 batch 20/166 loss 0.28913 (level 0.10140 corr 0.1227) lr 5.81e-04 0.73s/batch gpu 3.87GB rss 6.07GB
+[22:14:22] epoch 2/7 batch 40/166 loss 0.28643 (level 0.10025 corr 0.1230) lr 5.75e-04 0.72s/batch gpu 3.87GB rss 6.07GB
+[22:14:36] epoch 2/7 batch 60/166 loss 0.28674 (level 0.10043 corr 0.1236) lr 5.67e-04 0.72s/batch gpu 3.87GB rss 6.07GB
+[22:14:50] epoch 2/7 batch 80/166 loss 0.28619 (level 0.09977 corr 0.1237) lr 5.59e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:15:04] epoch 2/7 batch 100/166 loss 0.28553 (level 0.09964 corr 0.1241) lr 5.51e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:15:19] epoch 2/7 batch 120/166 loss 0.28485 (level 0.09912 corr 0.1235) lr 5.41e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:15:33] epoch 2/7 batch 140/166 loss 0.28425 (level 0.09875 corr 0.1229) lr 5.31e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:15:47] epoch 2/7 batch 160/166 loss 0.28392 (level 0.09857 corr 0.1227) lr 5.19e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:15:51] epoch 2/7 batch 166/166 loss 0.28382 (level 0.09852 corr 0.1228) lr 5.16e-04 0.71s/batch gpu 3.87GB rss 4.28GB
+[22:15:55] epoch 2 eval (256 seqs, EMA): WP 0.672894 (t0 0.656675 t1 0.689112)
+[22:16:10] epoch 3/7 batch 20/166 loss 0.27896 (level 0.09553 corr 0.1178) lr 5.04e-04 0.73s/batch gpu 3.87GB rss 6.08GB
+[22:16:24] epoch 3/7 batch 40/166 loss 0.27858 (level 0.09510 corr 0.1186) lr 4.91e-04 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:16:38] epoch 3/7 batch 60/166 loss 0.27799 (level 0.09509 corr 0.1186) lr 4.78e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:16:52] epoch 3/7 batch 80/166 loss 0.27816 (level 0.09521 corr 0.1188) lr 4.65e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:17:07] epoch 3/7 batch 100/166 loss 0.27858 (level 0.09540 corr 0.1186) lr 4.50e-04 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:17:21] epoch 3/7 batch 120/166 loss 0.27821 (level 0.09516 corr 0.1183) lr 4.36e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:17:35] epoch 3/7 batch 140/166 loss 0.27787 (level 0.09509 corr 0.1182) lr 4.20e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:17:49] epoch 3/7 batch 160/166 loss 0.27789 (level 0.09517 corr 0.1184) lr 4.05e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:17:54] epoch 3/7 batch 166/166 loss 0.27775 (level 0.09503 corr 0.1182) lr 4.00e-04 0.71s/batch gpu 3.87GB rss 4.28GB
+[22:17:57] epoch 3 eval (256 seqs, EMA): WP 0.673595 (t0 0.657075 t1 0.690114)
+[22:18:12] epoch 4/7 batch 20/166 loss 0.27204 (level 0.09224 corr 0.1169) lr 3.84e-04 0.73s/batch gpu 3.87GB rss 6.08GB
+[22:18:26] epoch 4/7 batch 40/166 loss 0.27332 (level 0.09239 corr 0.1157) lr 3.68e-04 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:18:40] epoch 4/7 batch 60/166 loss 0.27470 (level 0.09283 corr 0.1156) lr 3.52e-04 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:18:54] epoch 4/7 batch 80/166 loss 0.27457 (level 0.09300 corr 0.1160) lr 3.36e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:19:09] epoch 4/7 batch 100/166 loss 0.27391 (level 0.09273 corr 0.1158) lr 3.19e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:19:23] epoch 4/7 batch 120/166 loss 0.27386 (level 0.09256 corr 0.1152) lr 3.02e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:19:37] epoch 4/7 batch 140/166 loss 0.27410 (level 0.09281 corr 0.1156) lr 2.86e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:19:51] epoch 4/7 batch 160/166 loss 0.27383 (level 0.09261 corr 0.1155) lr 2.70e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:19:56] epoch 4/7 batch 166/166 loss 0.27412 (level 0.09280 corr 0.1156) lr 2.65e-04 0.71s/batch gpu 3.87GB rss 4.30GB
+[22:19:59] epoch 4 eval (256 seqs, EMA): WP 0.674717 (t0 0.658581 t1 0.690852)
+[22:20:14] epoch 5/7 batch 20/166 loss 0.27096 (level 0.09152 corr 0.1148) lr 2.48e-04 0.73s/batch gpu 3.87GB rss 6.09GB
+[22:20:28] epoch 5/7 batch 40/166 loss 0.27098 (level 0.09076 corr 0.1132) lr 2.32e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:20:42] epoch 5/7 batch 60/166 loss 0.27164 (level 0.09133 corr 0.1134) lr 2.16e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:20:57] epoch 5/7 batch 80/166 loss 0.27100 (level 0.09093 corr 0.1127) lr 2.01e-04 0.71s/batch gpu 3.87GB rss 6.07GB
+[22:21:11] epoch 5/7 batch 100/166 loss 0.27090 (level 0.09081 corr 0.1123) lr 1.86e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:21:25] epoch 5/7 batch 120/166 loss 0.27050 (level 0.09043 corr 0.1118) lr 1.71e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:21:39] epoch 5/7 batch 140/166 loss 0.27097 (level 0.09087 corr 0.1130) lr 1.57e-04 0.71s/batch gpu 3.87GB rss 6.09GB
+[22:21:54] epoch 5/7 batch 160/166 loss 0.27125 (level 0.09109 corr 0.1132) lr 1.43e-04 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:21:58] epoch 5/7 batch 166/166 loss 0.27126 (level 0.09111 corr 0.1134) lr 1.39e-04 0.71s/batch gpu 3.87GB rss 4.33GB
+[22:22:01] epoch 5 eval (256 seqs, EMA): WP 0.674627 (t0 0.658318 t1 0.690935)
+[22:22:16] epoch 6/7 batch 20/166 loss 0.26845 (level 0.08997 corr 0.1116) lr 1.25e-04 0.73s/batch gpu 3.87GB rss 6.09GB
+[22:22:30] epoch 6/7 batch 40/166 loss 0.26939 (level 0.09056 corr 0.1130) lr 1.13e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:22:44] epoch 6/7 batch 60/166 loss 0.26884 (level 0.08956 corr 0.1107) lr 1.01e-04 0.72s/batch gpu 3.87GB rss 6.09GB
+[22:22:59] epoch 6/7 batch 80/166 loss 0.26932 (level 0.08970 corr 0.1105) lr 8.98e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:23:13] epoch 6/7 batch 100/166 loss 0.26923 (level 0.08981 corr 0.1111) lr 7.93e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:23:27] epoch 6/7 batch 120/166 loss 0.26867 (level 0.08973 corr 0.1121) lr 6.95e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:23:41] epoch 6/7 batch 140/166 loss 0.26861 (level 0.08969 corr 0.1119) lr 6.05e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:23:56] epoch 6/7 batch 160/166 loss 0.26906 (level 0.08972 corr 0.1115) lr 5.23e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:24:00] epoch 6/7 batch 166/166 loss 0.26903 (level 0.08977 corr 0.1118) lr 5.00e-05 0.71s/batch gpu 3.87GB rss 4.30GB
+[22:24:04] epoch 6 eval (256 seqs, EMA): WP 0.674989 (t0 0.659129 t1 0.690850)
+[22:24:18] epoch 7/7 batch 20/166 loss 0.26670 (level 0.08839 corr 0.1104) lr 4.28e-05 0.73s/batch gpu 3.87GB rss 6.08GB
+[22:24:32] epoch 7/7 batch 40/166 loss 0.26515 (level 0.08732 corr 0.1098) lr 3.66e-05 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:24:47] epoch 7/7 batch 60/166 loss 0.26570 (level 0.08766 corr 0.1107) lr 3.12e-05 0.72s/batch gpu 3.87GB rss 6.08GB
+[22:25:01] epoch 7/7 batch 80/166 loss 0.26601 (level 0.08822 corr 0.1110) lr 2.67e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:25:15] epoch 7/7 batch 100/166 loss 0.26647 (level 0.08840 corr 0.1107) lr 2.32e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:25:29] epoch 7/7 batch 120/166 loss 0.26720 (level 0.08857 corr 0.1106) lr 2.05e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:25:44] epoch 7/7 batch 140/166 loss 0.26736 (level 0.08876 corr 0.1106) lr 1.88e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:25:58] epoch 7/7 batch 160/166 loss 0.26774 (level 0.08905 corr 0.1106) lr 1.80e-05 0.71s/batch gpu 3.87GB rss 6.08GB
+[22:26:02] epoch 7/7 batch 166/166 loss 0.26768 (level 0.08901 corr 0.1106) lr 1.80e-05 0.71s/batch gpu 3.87GB rss 4.31GB
+[22:26:06] epoch 7 eval (256 seqs, EMA): WP 0.674998 (t0 0.659170 t1 0.690826)
+[22:26:06] done

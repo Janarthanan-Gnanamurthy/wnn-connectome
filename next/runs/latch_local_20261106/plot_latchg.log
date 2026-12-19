@@ -1,0 +1,24 @@
+raw output · LB 0.66235                              H WP 0.67979  (t0 0.6637, t1 0.6958)
+latch, gamma 1                                       H WP 0.65127  (t0 0.6352, t1 0.6673)
+latch, gamma 2                                       H WP 0.65781  (t0 0.6442, t1 0.6715)
+latch, gamma 3                                       H WP 0.65585  (t0 0.6423, t1 0.6694)
+
+WP gain vs raw output · LB 0.66235 (paired bootstrap over sequences, 95% CI):
+       g1 all H              -0.0285  CI [-0.0341, -0.0221]  P>0 0.00
+       g1 u 0.125 (fine)     -0.0238  CI [-0.0352, -0.0082]  P>0 0.00
+       g1 u 0.241 (class 1)  -0.0368  CI [-0.0438, -0.0296]  P>0 0.00
+       g1 u 0.469 (class 2)  -0.0320  CI [-0.0400, -0.0244]  P>0 0.00
+       g1 u 0.657 (coarse)   -0.0448  CI [-0.0554, -0.0335]  P>0 0.00
+       g2 all H              -0.0220  CI [-0.0280, -0.0146]  P>0 0.00
+       g2 u 0.125 (fine)     -0.0173  CI [-0.0289, -0.0001]  P>0 0.02
+       g2 u 0.241 (class 1)  -0.0260  CI [-0.0317, -0.0200]  P>0 0.00
+       g2 u 0.469 (class 2)  -0.0246  CI [-0.0315, -0.0182]  P>0 0.00
+       g2 u 0.657 (coarse)   -0.0353  CI [-0.0472, -0.0234]  P>0 0.00
+       g3 all H              -0.0239  CI [-0.0309, -0.0160]  P>0 0.00
+       g3 u 0.125 (fine)     -0.0162  CI [-0.0267, -0.0006]  P>0 0.02
+       g3 u 0.241 (class 1)  -0.0217  CI [-0.0268, -0.0166]  P>0 0.00
+       g3 u 0.469 (class 2)  -0.0164  CI [-0.0228, -0.0105]  P>0 0.00
+       g3 u 0.657 (coarse)   -0.0394  CI [-0.0539, -0.0247]  P>0 0.00
+
+picked H seqs (class -> valid group): {0: 1554, 1: 88, 2: 1493, 3: 1206}
+D:\wnn_connectome_starterpack\prediction_plots\latchg

@@ -1,0 +1,54 @@
+[01:19:57] dataset + labels ready; lanes: tfm tfmev tfmevsp
+[01:20:04] dry-run tfm ok
+[01:20:09] dry-run tfmev ok
+[01:20:14] dry-run tfmevsp ok
+[01:20:14] START TFM2 gpu0
+[01:20:34] START TFM2EV gpu0
+[01:20:54] START TFM2EVSP gpu0
+[01:21:00] END TFM2EVSP exit=1
+[01:21:05] copied TFM2EVSP to volume
+[01:27:16] END TFM2EV exit=143
+[01:27:21] copied TFM2EV to volume
+[01:32:53] ROUND 4b start (blocked event attention)
+[01:33:00] dry-run tfmev ok
+[01:33:06] dry-run tfmevsp ok
+[01:33:06] START TFM2EV gpu0
+[01:33:26] START TFM2EVSP gpu0
+[01:33:33] END TFM2EVSP exit=1
+[01:33:37] copied TFM2EVSP to volume
+[01:37:44] ROUND 4b start (blocked event attention)
+[01:37:51] dry-run tfmev ok
+[01:37:58] dry-run tfmevsp ok
+[01:37:58] START TFM2EV gpu0
+[01:38:18] START TFM2EVSP gpu0
+[01:44:05] END TFM2 exit=1
+[01:44:34] copied TFM2 to volume
+[01:44:34] ARCH2_DONE
+[01:48:46] ROUND 4c: will resume TFM2 from runs/TFM2_20261029_012015/checkpoints/epoch004.pt once both event pretrains are done
+[01:48:46] START TFM2 (resume epochs 5-10) gpu0
+[01:48:53] END TFM2 exit=1 (resumed)
+[01:48:58] copied TFM2 (resumed) to volume
+[01:52:20] ROUND 4c: will resume TFM2 from runs/TFM2_20261029_012015/checkpoints/epoch004.pt once GPU memory frees (event pretrains done; now 24114 MiB used)
+[04:08:31] END TFM2EV exit=0
+[04:08:43] END TFM2EVSP exit=0
+[04:09:23] GPU used 7 MiB -> resuming TFM2
+[04:09:23] START TFM2 (resume epochs 5-10) gpu0
+[04:09:34] copied TFM2EV to volume
+[04:09:34] START ftTFM2EV_lr3e-5_H gpu0 (init runs/TFM2EV_20261029_013758/checkpoints/epoch010.pt)
+[04:09:43] copied TFM2EVSP to volume
+[04:09:43] START ftTFM2EVSP_lr3e-5_H gpu0 (init runs/TFM2EVSP_20261029_013818/checkpoints/epoch010.pt)
+[04:25:46] END ftTFM2EV_lr3e-5_H exit=0
+[04:25:57] END ftTFM2EVSP_lr3e-5_H exit=0
+[04:26:14] copied ftTFM2EV_lr3e-5_H to volume
+[04:26:14] START ftTFM2EV_lr5e-5_H gpu0 (init runs/TFM2EV_20261029_013758/checkpoints/epoch010.pt)
+[04:26:22] copied ftTFM2EVSP_lr3e-5_H to volume
+[04:26:22] START ftTFM2EVSP_lr5e-5_H gpu0 (init runs/TFM2EVSP_20261029_013818/checkpoints/epoch010.pt)
+[04:42:27] END ftTFM2EV_lr5e-5_H exit=0
+[04:42:36] END ftTFM2EVSP_lr5e-5_H exit=0
+[04:42:59] copied ftTFM2EV_lr5e-5_H to volume
+[04:43:00] copied ftTFM2EVSP_lr5e-5_H to volume
+[04:49:40] END TFM2 exit=0 (resumed)
+[04:50:07] copied TFM2 (resumed) to volume
+[04:50:07] START ftTFM2_lr3e-5_H gpu0 (init runs/TFM2_20261029_040924/checkpoints/epoch010.pt)
+[04:50:17] STOPPED BY USER (control resume cut at 6 evals)
+ARCH2_ALL_DONE

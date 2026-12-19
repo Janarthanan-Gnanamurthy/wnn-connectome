@@ -1,0 +1,130 @@
+[14:10:24] ADAPTER HEADS: shared head + per-class corrections (mid 32, zero-init, L2 0.2), routed by a tick-class head (lambda 0.1)
+[14:10:24] coarse joint state head: 81 (t0, t1) tick-pair states, mid 128, lambda_joint 0.3; output = score-optimal readout
+[14:10:24] run dir D:\wnn_connectome_starterpack\next\runs\ADP42_20261107_141023 device cuda params 358,962 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[14:10:26] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.9s)
+[14:10:28] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=358,962 loaded_state=False
+[14:10:28] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[14:10:51] epoch 1/5 batch 20/332 loss 0.55096 (level 0.32961 corr 0.5358) lr 9.66e-05 1.16s/batch gpu 1.95GB rss 3.60GB
+[14:11:13] epoch 1/5 batch 40/332 loss 0.41052 (level 0.26456 corr 0.3977) lr 1.93e-04 1.14s/batch gpu 1.95GB rss 3.60GB
+[14:11:24]   adapters (last 1000 chunks): tick-class accuracy 80.4% | rms correction by class: fine 0.025 u.241 0.026 u.469 0.021 coarse 0.039
+[14:11:35] epoch 1/5 batch 60/332 loss 0.34377 (level 0.23097 corr 0.3365) lr 2.89e-04 1.12s/batch gpu 1.95GB rss 3.60GB
+[14:11:57] epoch 1/5 batch 80/332 loss 0.30206 (level 0.20806 corr 0.2990) lr 3.86e-04 1.11s/batch gpu 1.95GB rss 3.60GB
+[14:12:19]   adapters (last 1000 chunks): tick-class accuracy 99.4% | rms correction by class: fine 0.048 u.241 0.063 u.469 0.056 coarse 0.062
+[14:12:19] epoch 1/5 batch 100/332 loss 0.27408 (level 0.19214 corr 0.2708) lr 4.00e-04 1.11s/batch gpu 1.95GB rss 3.60GB
+[14:12:41] epoch 1/5 batch 120/332 loss 0.25423 (level 0.18044 corr 0.2525) lr 3.99e-04 1.11s/batch gpu 1.95GB rss 3.60GB
+[14:13:03] epoch 1/5 batch 140/332 loss 0.23997 (level 0.17219 corr 0.2385) lr 3.99e-04 1.11s/batch gpu 1.95GB rss 3.60GB
+[14:13:13]   adapters (last 1000 chunks): tick-class accuracy 99.6% | rms correction by class: fine 0.047 u.241 0.055 u.469 0.050 coarse 0.055
+[14:13:24] epoch 1/5 batch 160/332 loss 0.22721 (level 0.16440 corr 0.2257) lr 3.98e-04 1.10s/batch gpu 1.95GB rss 3.60GB
+[14:13:46] epoch 1/5 batch 180/332 loss 0.21658 (level 0.15762 corr 0.2159) lr 3.96e-04 1.10s/batch gpu 1.95GB rss 3.60GB
+[14:14:07]   adapters (last 1000 chunks): tick-class accuracy 99.8% | rms correction by class: fine 0.045 u.241 0.049 u.469 0.044 coarse 0.049
+[14:14:07] epoch 1/5 batch 200/332 loss 0.20852 (level 0.15261 corr 0.2083) lr 3.95e-04 1.10s/batch gpu 1.95GB rss 3.60GB
+[14:14:28] epoch 1/5 batch 220/332 loss 0.20126 (level 0.14803 corr 0.2014) lr 3.93e-04 1.09s/batch gpu 1.95GB rss 3.60GB
+[14:14:50] epoch 1/5 batch 240/332 loss 0.19565 (level 0.14459 corr 0.1956) lr 3.91e-04 1.09s/batch gpu 1.95GB rss 3.60GB
+[14:15:00]   adapters (last 1000 chunks): tick-class accuracy 99.8% | rms correction by class: fine 0.043 u.241 0.047 u.469 0.041 coarse 0.046
+[14:15:11] epoch 1/5 batch 260/332 loss 0.19103 (level 0.14177 corr 0.1912) lr 3.88e-04 1.09s/batch gpu 1.95GB rss 3.60GB
+[14:15:32] epoch 1/5 batch 280/332 loss 0.18666 (level 0.13903 corr 0.1870) lr 3.85e-04 1.09s/batch gpu 1.95GB rss 3.60GB
+[14:15:53]   adapters (last 1000 chunks): tick-class accuracy 99.8% | rms correction by class: fine 0.041 u.241 0.043 u.469 0.038 coarse 0.042
+[14:15:53] epoch 1/5 batch 300/332 loss 0.18320 (level 0.13683 corr 0.1838) lr 3.82e-04 1.09s/batch gpu 1.95GB rss 3.60GB
+[14:16:16] epoch 1/5 batch 320/332 loss 0.18018 (level 0.13502 corr 0.1808) lr 3.79e-04 1.09s/batch gpu 1.95GB rss 3.45GB
+[14:16:28] epoch 1/5 batch 332/332 loss 0.17840 (level 0.13388 corr 0.1789) lr 3.77e-04 1.09s/batch gpu 1.95GB rss 2.48GB
+[14:16:34] epoch 1 eval (256 seqs, EMA): WP 0.668158 (t0 0.652092 t1 0.684224) | vs base d=-0.00587 CI [-0.009689513488932395, -0.002488261000941289]
+[14:16:54]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.040 u.241 0.042 u.469 0.038 coarse 0.041
+[14:16:56] epoch 2/5 batch 20/332 loss 0.12739 (level 0.10137 corr 0.1284) lr 3.73e-04 1.11s/batch gpu 1.95GB rss 3.51GB
+[14:17:18] epoch 2/5 batch 40/332 loss 0.12832 (level 0.10250 corr 0.1272) lr 3.69e-04 1.10s/batch gpu 1.95GB rss 3.51GB
+[14:17:39] epoch 2/5 batch 60/332 loss 0.12715 (level 0.10156 corr 0.1267) lr 3.64e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:17:48]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.041 u.241 0.040 u.469 0.036 coarse 0.037
+[14:18:01] epoch 2/5 batch 80/332 loss 0.12681 (level 0.10124 corr 0.1271) lr 3.60e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:18:23] epoch 2/5 batch 100/332 loss 0.12722 (level 0.10156 corr 0.1276) lr 3.55e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:18:43]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.040 u.241 0.041 u.469 0.035 coarse 0.036
+[14:18:45] epoch 2/5 batch 120/332 loss 0.12713 (level 0.10137 corr 0.1277) lr 3.50e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:19:07] epoch 2/5 batch 140/332 loss 0.12695 (level 0.10105 corr 0.1276) lr 3.45e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:19:28] epoch 2/5 batch 160/332 loss 0.12649 (level 0.10064 corr 0.1277) lr 3.39e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:19:37]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.040 u.241 0.041 u.469 0.034 coarse 0.037
+[14:19:50] epoch 2/5 batch 180/332 loss 0.12640 (level 0.10063 corr 0.1273) lr 3.33e-04 1.09s/batch gpu 1.95GB rss 3.51GB
+[14:20:11] epoch 2/5 batch 200/332 loss 0.12635 (level 0.10047 corr 0.1281) lr 3.27e-04 1.08s/batch gpu 1.95GB rss 3.47GB
+[14:20:30]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.039 u.241 0.041 u.469 0.033 coarse 0.035
+[14:20:32] epoch 2/5 batch 220/332 loss 0.12598 (level 0.10023 corr 0.1274) lr 3.21e-04 1.08s/batch gpu 1.95GB rss 3.46GB
+[14:20:54] epoch 2/5 batch 240/332 loss 0.12567 (level 0.09995 corr 0.1274) lr 3.15e-04 1.08s/batch gpu 1.95GB rss 3.45GB
+[14:21:15] epoch 2/5 batch 260/332 loss 0.12543 (level 0.09978 corr 0.1272) lr 3.09e-04 1.08s/batch gpu 1.95GB rss 3.42GB
+[14:21:23]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.039 u.241 0.040 u.469 0.032 coarse 0.033
+[14:21:36] epoch 2/5 batch 280/332 loss 0.12518 (level 0.09958 corr 0.1268) lr 3.02e-04 1.08s/batch gpu 1.95GB rss 3.38GB
+[14:21:58] epoch 2/5 batch 300/332 loss 0.12499 (level 0.09944 corr 0.1265) lr 2.95e-04 1.08s/batch gpu 1.95GB rss 3.38GB
+[14:22:18]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.039 u.241 0.039 u.469 0.032 coarse 0.033
+[14:22:20] epoch 2/5 batch 320/332 loss 0.12490 (level 0.09936 corr 0.1266) lr 2.88e-04 1.08s/batch gpu 1.95GB rss 3.38GB
+[14:22:33] epoch 2/5 batch 332/332 loss 0.12483 (level 0.09929 corr 0.1267) lr 2.84e-04 1.08s/batch gpu 1.95GB rss 2.40GB
+[14:22:38] epoch 2 eval (256 seqs, EMA): WP 0.672386 (t0 0.656579 t1 0.688192) | vs base d=-0.00164 CI [-0.004190939772322428, 0.0007622922822053754]
+[14:23:01] epoch 3/5 batch 20/332 loss 0.12209 (level 0.09743 corr 0.1225) lr 2.77e-04 1.13s/batch gpu 1.95GB rss 3.37GB
+[14:23:19]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.041 u.241 0.038 u.469 0.031 coarse 0.032
+[14:23:23] epoch 3/5 batch 40/332 loss 0.12143 (level 0.09672 corr 0.1218) lr 2.70e-04 1.12s/batch gpu 1.95GB rss 3.36GB
+[14:23:44] epoch 3/5 batch 60/332 loss 0.12163 (level 0.09690 corr 0.1223) lr 2.62e-04 1.10s/batch gpu 1.95GB rss 3.35GB
+[14:24:06] epoch 3/5 batch 80/332 loss 0.12122 (level 0.09620 corr 0.1225) lr 2.55e-04 1.10s/batch gpu 1.95GB rss 3.34GB
+[14:24:13]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.040 u.241 0.040 u.469 0.031 coarse 0.032
+[14:24:28] epoch 3/5 batch 100/332 loss 0.12173 (level 0.09667 corr 0.1232) lr 2.47e-04 1.10s/batch gpu 1.95GB rss 3.34GB
+[14:25:22] epoch 3/5 batch 120/332 loss 0.12102 (level 0.09615 corr 0.1225) lr 2.40e-04 1.36s/batch gpu 1.95GB rss 3.34GB
+[14:25:39]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.038 u.469 0.031 coarse 0.031
+[14:25:43] epoch 3/5 batch 140/332 loss 0.12121 (level 0.09632 corr 0.1222) lr 2.32e-04 1.32s/batch gpu 1.95GB rss 3.34GB
+[14:26:04] epoch 3/5 batch 160/332 loss 0.12112 (level 0.09624 corr 0.1226) lr 2.24e-04 1.29s/batch gpu 1.95GB rss 3.33GB
+[14:26:26] epoch 3/5 batch 180/332 loss 0.12131 (level 0.09647 corr 0.1224) lr 2.17e-04 1.26s/batch gpu 1.95GB rss 3.33GB
+[14:26:32]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.038 u.469 0.031 coarse 0.030
+[14:26:47] epoch 3/5 batch 200/332 loss 0.12121 (level 0.09638 corr 0.1224) lr 2.09e-04 1.24s/batch gpu 1.95GB rss 3.29GB
+[14:27:09] epoch 3/5 batch 220/332 loss 0.12103 (level 0.09626 corr 0.1222) lr 2.01e-04 1.23s/batch gpu 1.95GB rss 3.27GB
+[14:27:25]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.038 u.241 0.037 u.469 0.031 coarse 0.031
+[14:27:30] epoch 3/5 batch 240/332 loss 0.12099 (level 0.09613 corr 0.1222) lr 1.94e-04 1.21s/batch gpu 1.95GB rss 3.21GB
+[14:27:51] epoch 3/5 batch 260/332 loss 0.12071 (level 0.09589 corr 0.1221) lr 1.86e-04 1.20s/batch gpu 1.95GB rss 3.14GB
+[14:28:13] epoch 3/5 batch 280/332 loss 0.12084 (level 0.09604 corr 0.1221) lr 1.78e-04 1.20s/batch gpu 1.95GB rss 3.12GB
+[14:28:20]   adapters (last 1000 chunks): tick-class accuracy 99.9% | rms correction by class: fine 0.038 u.241 0.038 u.469 0.032 coarse 0.031
+[14:28:35] epoch 3/5 batch 300/332 loss 0.12080 (level 0.09601 corr 0.1222) lr 1.71e-04 1.19s/batch gpu 1.95GB rss 3.06GB
+[14:28:56] epoch 3/5 batch 320/332 loss 0.12089 (level 0.09610 corr 0.1224) lr 1.63e-04 1.18s/batch gpu 1.95GB rss 3.05GB
+[14:29:10] epoch 3/5 batch 332/332 loss 0.12069 (level 0.09594 corr 0.1222) lr 1.58e-04 1.18s/batch gpu 1.95GB rss 2.07GB
+[14:29:15] epoch 3 eval (256 seqs, EMA): WP 0.674160 (t0 0.659115 t1 0.689206) | vs base d=+0.00013 CI [-0.0018464296903960092, 0.002305839203039158]
+[14:29:20]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.037 u.469 0.030 coarse 0.030
+[14:29:37] epoch 4/5 batch 20/332 loss 0.11743 (level 0.09337 corr 0.1201) lr 1.51e-04 1.10s/batch gpu 1.95GB rss 3.00GB
+[14:29:59] epoch 4/5 batch 40/332 loss 0.11785 (level 0.09358 corr 0.1217) lr 1.44e-04 1.09s/batch gpu 1.95GB rss 2.93GB
+[14:30:47]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.038 u.469 0.029 coarse 0.030
+[14:31:09] epoch 4/5 batch 60/332 loss 0.11838 (level 0.09398 corr 0.1221) lr 1.36e-04 1.89s/batch gpu 1.95GB rss 2.80GB
+[14:32:21] epoch 4/5 batch 80/332 loss 0.11787 (level 0.09370 corr 0.1205) lr 1.29e-04 2.33s/batch gpu 1.95GB rss 2.64GB
+[14:33:35] epoch 4/5 batch 100/332 loss 0.11806 (level 0.09383 corr 0.1206) lr 1.22e-04 2.60s/batch gpu 1.95GB rss 2.46GB
+[14:33:49]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.037 u.241 0.037 u.469 0.030 coarse 0.029
+[14:34:48] epoch 4/5 batch 120/332 loss 0.11827 (level 0.09406 corr 0.1203) lr 1.15e-04 2.78s/batch gpu 1.95GB rss 2.31GB
+[14:36:01] epoch 4/5 batch 140/332 loss 0.11883 (level 0.09450 corr 0.1211) lr 1.09e-04 2.90s/batch gpu 1.95GB rss 2.22GB
+[14:36:52]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.037 u.241 0.036 u.469 0.030 coarse 0.030
+[14:37:07] epoch 4/5 batch 160/332 loss 0.11842 (level 0.09421 corr 0.1206) lr 1.02e-04 2.95s/batch gpu 1.95GB rss 2.16GB
+[14:37:29] epoch 4/5 batch 180/332 loss 0.11873 (level 0.09446 corr 0.1209) lr 9.55e-05 2.74s/batch gpu 1.95GB rss 2.14GB
+[14:37:50] epoch 4/5 batch 200/332 loss 0.11808 (level 0.09393 corr 0.1204) lr 8.93e-05 2.57s/batch gpu 1.95GB rss 2.12GB
+[14:37:54]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.036 u.469 0.029 coarse 0.029
+[14:38:11] epoch 4/5 batch 220/332 loss 0.11817 (level 0.09402 corr 0.1204) lr 8.32e-05 2.44s/batch gpu 1.95GB rss 2.08GB
+[14:38:32] epoch 4/5 batch 240/332 loss 0.11777 (level 0.09372 corr 0.1197) lr 7.73e-05 2.32s/batch gpu 1.95GB rss 2.06GB
+[14:38:47]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.035 u.469 0.029 coarse 0.028
+[14:38:54] epoch 4/5 batch 260/332 loss 0.11793 (level 0.09386 corr 0.1198) lr 7.16e-05 2.23s/batch gpu 1.95GB rss 2.05GB
+[14:39:15] epoch 4/5 batch 280/332 loss 0.11808 (level 0.09397 corr 0.1201) lr 6.61e-05 2.14s/batch gpu 1.95GB rss 2.03GB
+[14:39:36] epoch 4/5 batch 300/332 loss 0.11809 (level 0.09396 corr 0.1200) lr 6.09e-05 2.07s/batch gpu 1.95GB rss 2.03GB
+[14:39:40]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.037 u.469 0.029 coarse 0.029
+[14:39:58] epoch 4/5 batch 320/332 loss 0.11789 (level 0.09376 corr 0.1200) lr 5.59e-05 2.01s/batch gpu 1.95GB rss 2.04GB
+[14:40:11] epoch 4/5 batch 332/332 loss 0.11812 (level 0.09397 corr 0.1201) lr 5.30e-05 1.98s/batch gpu 1.95GB rss 1.06GB
+[14:40:17] epoch 4 eval (256 seqs, EMA): WP 0.674543 (t0 0.659403 t1 0.689683) | vs base d=+0.00052 CI [-0.0014668160424603643, 0.002650842407156202]
+[14:40:39] epoch 5/5 batch 20/332 loss 0.11705 (level 0.09353 corr 0.1163) lr 4.84e-05 1.10s/batch gpu 1.95GB rss 2.01GB
+[14:40:41]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.038 u.241 0.036 u.469 0.029 coarse 0.028
+[14:41:01] epoch 5/5 batch 40/332 loss 0.11709 (level 0.09316 corr 0.1196) lr 4.40e-05 1.09s/batch gpu 1.95GB rss 2.00GB
+[14:41:23] epoch 5/5 batch 60/332 loss 0.11669 (level 0.09287 corr 0.1186) lr 3.99e-05 1.10s/batch gpu 1.95GB rss 2.00GB
+[14:41:35]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.038 u.241 0.036 u.469 0.029 coarse 0.028
+[14:41:44] epoch 5/5 batch 80/332 loss 0.11618 (level 0.09241 corr 0.1182) lr 3.60e-05 1.08s/batch gpu 1.95GB rss 1.98GB
+[14:42:05] epoch 5/5 batch 100/332 loss 0.11685 (level 0.09297 corr 0.1189) lr 3.24e-05 1.08s/batch gpu 1.95GB rss 1.98GB
+[14:42:27] epoch 5/5 batch 120/332 loss 0.11683 (level 0.09300 corr 0.1185) lr 2.91e-05 1.09s/batch gpu 1.95GB rss 1.99GB
+[14:42:30]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.036 u.469 0.029 coarse 0.028
+[14:42:49] epoch 5/5 batch 140/332 loss 0.11652 (level 0.09278 corr 0.1180) lr 2.61e-05 1.09s/batch gpu 1.95GB rss 1.98GB
+[14:43:11] epoch 5/5 batch 160/332 loss 0.11630 (level 0.09260 corr 0.1176) lr 2.33e-05 1.09s/batch gpu 1.95GB rss 1.99GB
+[14:43:23]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.038 u.241 0.036 u.469 0.028 coarse 0.028
+[14:43:32] epoch 5/5 batch 180/332 loss 0.11599 (level 0.09237 corr 0.1171) lr 2.09e-05 1.08s/batch gpu 1.95GB rss 2.00GB
+[14:43:53] epoch 5/5 batch 200/332 loss 0.11610 (level 0.09248 corr 0.1172) lr 1.87e-05 1.08s/batch gpu 1.95GB rss 2.02GB
+[14:44:14] epoch 5/5 batch 220/332 loss 0.11595 (level 0.09234 corr 0.1171) lr 1.68e-05 1.08s/batch gpu 1.95GB rss 2.03GB
+[14:44:17]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.037 u.241 0.036 u.469 0.028 coarse 0.028
+[14:44:36] epoch 5/5 batch 240/332 loss 0.11565 (level 0.09211 corr 0.1167) lr 1.53e-05 1.08s/batch gpu 1.95GB rss 2.04GB
+[14:44:57] epoch 5/5 batch 260/332 loss 0.11616 (level 0.09248 corr 0.1176) lr 1.40e-05 1.08s/batch gpu 1.95GB rss 2.05GB
+[14:45:10]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.038 u.241 0.035 u.469 0.029 coarse 0.029
+[14:45:18] epoch 5/5 batch 280/332 loss 0.11630 (level 0.09257 corr 0.1179) lr 1.31e-05 1.08s/batch gpu 1.95GB rss 2.06GB
+[14:45:39] epoch 5/5 batch 300/332 loss 0.11645 (level 0.09268 corr 0.1181) lr 1.24e-05 1.07s/batch gpu 1.95GB rss 2.08GB
+[14:46:01] epoch 5/5 batch 320/332 loss 0.11664 (level 0.09283 corr 0.1183) lr 1.21e-05 1.08s/batch gpu 1.95GB rss 2.09GB
+[14:46:04]   adapters (last 1000 chunks): tick-class accuracy 100.0% | rms correction by class: fine 0.039 u.241 0.036 u.469 0.029 coarse 0.028
+[14:46:15] epoch 5/5 batch 332/332 loss 0.11668 (level 0.09285 corr 0.1185) lr 1.20e-05 1.08s/batch gpu 1.95GB rss 1.12GB
+[14:46:20] epoch 5 eval (256 seqs, EMA): WP 0.674589 (t0 0.659539 t1 0.689639) | vs base d=+0.00056 CI [-0.0014204710359199207, 0.002658261263650324]
+[14:46:20] done

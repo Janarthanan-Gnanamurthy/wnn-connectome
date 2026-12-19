@@ -1,0 +1,163 @@
+{
+  "argv": [
+    "train_rsem.py",
+    "--name",
+    "RSEM_smoke_teacher",
+    "--split",
+    "train",
+    "--hidden",
+    "64",
+    "--batch",
+    "2",
+    "--max-train-seqs",
+    "4",
+    "--max-batches",
+    "2",
+    "--epochs",
+    "1",
+    "--eval-seqs",
+    "2",
+    "--eval-batch",
+    "2",
+    "--log-every",
+    "2",
+    "--ce-target",
+    "teacher",
+    "--lambda-chg",
+    "0.02",
+    "--lambda-haz",
+    "0.02",
+    "--lambda-jmp",
+    "0.02",
+    "--labels-causal",
+    "labels/trainC_causal_mean.npy",
+    "--labels-la",
+    "labels/trainLA_LAe2e_la.npy"
+  ],
+  "args": {
+    "name": "RSEM_smoke_teacher",
+    "split": "train",
+    "init": null,
+    "hidden": 64,
+    "layers": 2,
+    "regimes": 6,
+    "head_mid": 192,
+    "epochs": 1,
+    "batch": 2,
+    "chunk": 1000,
+    "lr": 0.0006,
+    "wd": 0.0001,
+    "warmup_frac": 0.05,
+    "lr_floor": 0.03,
+    "ema_decay": 0.999,
+    "u": 0.1,
+    "w_floor": 0.0,
+    "lambda_corr": 0.15,
+    "lambda_ce": 0.1,
+    "lambda_chg": 0.02,
+    "lambda_haz": 0.02,
+    "lambda_jmp": 0.02,
+    "lambda_ent": 0.01,
+    "lambda_sw": 0.01,
+    "lambda_bal": 0.05,
+    "sigma": 0.75,
+    "ce_target": "teacher",
+    "labels_causal": "labels/trainC_causal_mean.npy",
+    "labels_la": "labels/trainLA_LAe2e_la.npy",
+    "w_la": 0.5,
+    "alpha": 0.0,
+    "norm": "batch",
+    "seed": 42,
+    "no_amp": false,
+    "max_batches": 2,
+    "max_train_seqs": 4,
+    "eval_seqs": 2,
+    "eval_batch": 2,
+    "log_every": 2,
+    "runs_root": null
+  },
+  "n_items": 4,
+  "eval_groups": [
+    1,
+    6
+  ],
+  "arch": {
+    "hidden": 64,
+    "n_layers": 2,
+    "regimes": 6,
+    "head_mid": 192,
+    "block": 50,
+    "dropout": 0.1
+  },
+  "labels": {
+    "train": [
+      {
+        "weight": 0.5,
+        "path": "D:\\wnn_connectome_starterpack\\next\\labels\\trainC_causal_mean.npy",
+        "shape": [
+          10607,
+          20000,
+          2
+        ],
+        "dtype": "float16",
+        "kind": "train",
+        "sidecar": "D:\\wnn_connectome_starterpack\\next\\labels\\trainC_causal_mean.json",
+        "covered": 10607,
+        "cross_fitted": null,
+        "producers": [
+          {
+            "id": "causal0",
+            "role": "causal",
+            "path": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s42_20261026_193451\\checkpoints\\epoch005.pt",
+            "md5": "c0a05075c01b",
+            "n_trained_on_valid": 0
+          },
+          {
+            "id": "causal1",
+            "role": "causal",
+            "path": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336\\checkpoints\\epoch005.pt",
+            "md5": "5ac9f0a78789",
+            "n_trained_on_valid": 0
+          },
+          {
+            "id": "causal2",
+            "role": "causal",
+            "path": "D:\\wnn_connectome_starterpack\\next\\runs\\Tms_trainonly_s11_20261026_231736\\checkpoints\\epoch005.pt",
+            "md5": "d708eb0daa62",
+            "n_trained_on_valid": 0
+          },
+          {
+            "id": "causal3",
+            "role": "causal",
+            "path": "D:\\wnn_connectome_starterpack\\next\\runs\\Traw_trainonly_s12_20261026_234932\\checkpoints\\epoch005.pt",
+            "md5": "0fcb2f04cfd9",
+            "n_trained_on_valid": 0
+          }
+        ]
+      },
+      {
+        "weight": 0.5,
+        "path": "D:\\wnn_connectome_starterpack\\next\\labels\\trainLA_LAe2e_la.npy",
+        "shape": [
+          10607,
+          20000,
+          2
+        ],
+        "dtype": "float16",
+        "kind": "train",
+        "sidecar": "D:\\wnn_connectome_starterpack\\next\\labels\\trainLA_LAe2e_la.json",
+        "covered": 10607,
+        "cross_fitted": null,
+        "producers": [
+          {
+            "id": "la",
+            "role": "la",
+            "path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\epoch005.pt",
+            "md5": "5db7fa472bfd",
+            "n_trained_on_valid": 0
+          }
+        ]
+      }
+    ]
+  }
+}

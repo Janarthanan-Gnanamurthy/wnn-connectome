@@ -1,0 +1,9 @@
+engine2 package
+members:
+  m0 w=1 stream/highway H=320 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=320 L=3 (torch-module vs float64-ref max|d| 9.44e-16)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py a5f2a8a92d8b761d3b8e91aa600d0ee9
+md5 gru_engine.c 2b674f761d4cd4d036f398996ffa1ca7
+md5 weights.npz 738f73d501f6b6d44a19b73a1df7a447
+md5 model_fallback.onnx b810d4c9d3ed7b62dca2786a198deb43

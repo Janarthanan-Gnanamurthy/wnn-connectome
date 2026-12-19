@@ -1,0 +1,10 @@
+[2026-11-08 01:45:45] post start; waiting for FINISH_DONE
+[2026-11-08 01:45:45] finisher done: [2026-11-08 01:45:45] POD_REMOVED
+[2026-11-08 01:50:45] fp16 packaged L4H256
+[2026-11-08 02:07:12] int8 validated L4H256: VALZIP PASS | i8: WP 0.680142 vs torch 0.680111 (diff +0.000031) on 256 H seqs | |engine - torch| on req
+[2026-11-08 02:12:37] fp16 packaged L3H320
+[2026-11-08 02:33:13] int8 validated L3H320: VALZIP FAIL | i8: WP 0.680362 vs torch 0.680338 (diff +0.000024) on 256 H seqs | |engine - torch| on req
+[2026-11-08 02:34:00] timing: 5 zips timed (see post_timing.log)
+65bcb1eeb46b7515830e516bd9c4ddae *ready_zips/solc_BT_L4H256_ft2_e3i8.zip
+e28f91fa925ef49a68f9fe9430e27abb *ready_zips/solc_BT_L3H320_ft2_e3i8.zip
+[2026-11-08 02:34:00] POST_DONE

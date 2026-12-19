@@ -1,0 +1,6 @@
+[01:12:34] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)
+[01:35:27] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)
+[01:44:34] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)
+[01:45:13] pull_arch.sh returned (PULL_DONE in pull.log: 1)
+[01:45:14] POD_KEPT: incomplete pull: TFM2(metrics:4) ftTFM2_lr3e-5_H(metrics:0) ftTFM2_lr3e-5_H(oof:0) ftTFM2_lr3e-5_H(ckpt) ftTFM2_lr5e-5_H(metrics:0) ftTFM2_lr5e-5_H(oof:0) ftTFM2_lr5e-5_H(ckpt) TFM2EV(metrics:0) TFM2EV(ckpt) ftTFM2EV_lr3e-5_H(metrics:0) ftTFM2EV_lr3e-5_H(oof:0) ftTFM2EV_lr3e-5_H(ckpt) ftTFM2EV_lr5e-5_H(metrics:0) ftTFM2EV_lr5e-5_H(oof:0) ftTFM2EV_lr5e-5_H(ckpt) TFM2EVSP(metrics:0) TFM2EVSP(ckpt) ftTFM2EVSP_lr3e-5_H(metrics:0) ftTFM2EVSP_lr3e-5_H(oof:0) ftTFM2EVSP_lr3e-5_H(ckpt) ftTFM2EVSP_lr5e-5_H(metrics:0) ftTFM2EVSP_lr5e-5_H(oof:0) ftTFM2EVSP_lr5e-5_H(ckpt)
+[01:45:14] FINISH_DONE

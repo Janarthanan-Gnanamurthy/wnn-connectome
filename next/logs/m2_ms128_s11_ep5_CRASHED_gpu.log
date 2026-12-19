@@ -1,0 +1,39 @@
+[15:49:38] run dir D:\wnn_connectome_starterpack\next\runs\m2_ms128_s11_ep5_20261026_154936 device cuda params 362,790 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'multiscale', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': [0.1, 0.01, 0.002], 'block': 'highway', 'use_out_norm': True} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06}
+[15:49:40] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=362,790 loaded_state=False
+[15:49:40] resumed at epoch 5 step 30560
+[15:50:01] epoch 5/5 batch 20/382 loss 1.28268 (level 1.19719 corr 0.5332) lr 4.90e-05 1.07s/batch gpu 2.76GB rss 3.54GB
+[15:50:21] epoch 5/5 batch 40/382 loss 1.30703 (level 1.22061 corr 0.5380) lr 4.52e-05 1.02s/batch gpu 2.76GB rss 3.55GB
+[15:50:40] epoch 5/5 batch 60/382 loss 1.31059 (level 1.22409 corr 0.5383) lr 4.15e-05 0.99s/batch gpu 2.76GB rss 3.56GB
+[15:50:59] epoch 5/5 batch 80/382 loss 1.31116 (level 1.22475 corr 0.5374) lr 3.80e-05 0.98s/batch gpu 2.76GB rss 3.56GB
+[15:51:18] epoch 5/5 batch 100/382 loss 1.30863 (level 1.22269 corr 0.5340) lr 3.48e-05 0.98s/batch gpu 2.76GB rss 3.56GB
+[15:51:37] epoch 5/5 batch 120/382 loss 1.30489 (level 1.21909 corr 0.5330) lr 3.17e-05 0.97s/batch gpu 2.76GB rss 3.56GB
+[15:51:56] epoch 5/5 batch 140/382 loss 1.30127 (level 1.21579 corr 0.5310) lr 2.89e-05 0.97s/batch gpu 2.76GB rss 3.56GB
+[15:52:15] epoch 5/5 batch 160/382 loss 1.30695 (level 1.22122 corr 0.5326) lr 2.62e-05 0.97s/batch gpu 2.76GB rss 3.56GB
+[15:52:34] epoch 5/5 batch 180/382 loss 1.30759 (level 1.22189 corr 0.5327) lr 2.38e-05 0.97s/batch gpu 2.76GB rss 3.56GB
+[15:52:54] epoch 5/5 batch 200/382 loss 1.30622 (level 1.22050 corr 0.5329) lr 2.16e-05 0.97s/batch gpu 2.76GB rss 3.57GB
+[15:53:13] epoch 5/5 batch 220/382 loss 1.30336 (level 1.21771 corr 0.5325) lr 1.97e-05 0.97s/batch gpu 2.76GB rss 3.57GB
+[15:53:34] epoch 5/5 batch 240/382 loss 1.30369 (level 1.21810 corr 0.5321) lr 1.79e-05 0.98s/batch gpu 2.76GB rss 2.25GB
+[15:53:54] epoch 5/5 batch 260/382 loss 1.30355 (level 1.21797 corr 0.5318) lr 1.64e-05 0.98s/batch gpu 2.76GB rss 2.15GB
+[15:54:23] epoch 5/5 batch 280/382 loss 1.30043 (level 1.21507 corr 0.5303) lr 1.51e-05 1.01s/batch gpu 2.76GB rss 2.07GB
+[15:54:53] epoch 5/5 batch 300/382 loss 1.29985 (level 1.21452 corr 0.5300) lr 1.40e-05 1.04s/batch gpu 2.76GB rss 1.98GB
+[15:55:22] epoch 5/5 batch 320/382 loss 1.29909 (level 1.21363 corr 0.5311) lr 1.31e-05 1.07s/batch gpu 2.76GB rss 1.95GB
+Traceback (most recent call last):
+  File "D:\wnn_connectome_starterpack\next\train_member.py", line 201, in <module>
+    main()
+  File "D:\wnn_connectome_starterpack\next\train_member.py", line 194, in main
+    history, exp, dig = TL.fit(run, model, device, reader, items, eval_groups, lcfg, cfg, None, load_opt=False,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\next\trainloop.py", line 287, in fit
+    optimizer_step(loss, opt, scaler, sched, params, cfg.clip)
+  File "D:\wnn_connectome_starterpack\next\trainloop.py", line 62, in optimizer_step
+    before = scaler.get_scale()
+             ^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\amp\grad_scaler.py", line 546, in get_scale
+    else cast(float, scale.item())
+                     ^^^^^^^^^^^^
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+EXIT 1

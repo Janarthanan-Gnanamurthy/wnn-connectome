@@ -1,0 +1,19 @@
+[2026-11-07 21:18:20] depth chain start: python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-07 21:27:50] inputs ready
+[2026-11-07 21:27:50] START smoke_pre_L4 (try 1)
+[2026-11-07 21:28:03] END smoke_pre_L4 exit=0
+[2026-11-07 21:28:03] START smoke_ft_L4 (try 1)
+[2026-11-07 21:28:14] END smoke_ft_L4 exit=0
+[2026-11-07 21:28:14] SMOKE_OK
+[2026-11-07 21:28:14] START pre_L3e12 (try 1)
+[2026-11-07 21:29:44] START pre_L4 (try 1)
+[2026-11-07 22:14:54] END pre_L4 exit=0
+[2026-11-07 22:14:54] START ft_L4 (try 1)
+[2026-11-07 22:24:36] END ft_L4 exit=0
+[2026-11-07 22:24:36] LANE_L4_DONE
+[2026-11-07 22:28:29] END pre_L3e12 exit=0
+[2026-11-07 22:28:29] START ft_L3e12 (try 1)
+[2026-11-07 22:32:48] END ft_L3e12 exit=0
+[2026-11-07 22:32:48] LANE_L3e12_DONE
+[2026-11-07 22:32:48] summary: 6 steps ok, 0 failed tries
+[2026-11-07 22:32:48] DEPTH_DONE

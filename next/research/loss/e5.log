@@ -1,0 +1,10 @@
+scored global WP t0/t1: [np.float64(0.6584), np.float64(0.6896)]
+all need_pred global WP t0/t1: [np.float64(0.5063), np.float64(0.5199)]
+mean per-chunk WP (16x1000, all rows): 0.4980  (n chunks 1280)
+mean per-chunk WP (16x1000, scored rows): 0.6781  (n chunks 1280)
+t0: between-seq share var(y) 0.140, var(p) 0.335; seq-mean corr 0.868
+t1: between-seq share var(y) 0.152, var(p) 0.364; seq-mean corr 0.894
+class 0: share of |y| weight on scored rows t0/t1 0.144/0.145; zero-target row share (scored) t0/t1 0.043/0.041
+class 1: share of |y| weight on scored rows t0/t1 0.093/0.091; zero-target row share (scored) t0/t1 0.101/0.118
+class 2: share of |y| weight on scored rows t0/t1 0.034/0.029; zero-target row share (scored) t0/t1 0.159/0.306
+class 3: share of |y| weight on scored rows t0/t1 0.145/0.158; zero-target row share (scored) t0/t1 0.379/0.326

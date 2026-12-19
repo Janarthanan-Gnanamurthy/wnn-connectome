@@ -1,0 +1,7 @@
+[2026-11-09 23:23:44] START ftC0
+[2026-11-09 23:26:01] END ftC0 exit=0 epoch 1 eval (256 seqs, EMA): WP 0.673310;epoch 2 eval (256 seqs, EMA): WP 0.674626;epoch 3 eval (256 seqs, EMA): WP 0.675566;
+[2026-11-09 23:26:34] ep2 zip 1371006 bytes md5 902bb35fa47925565cb35e68997540a1
+[2026-11-09 23:26:51] ep2 valzip: WP on 16 H seqs: zip 0.547806 vs torch 0.547817 (diff -0.000011) VALZIP PASS 
+[2026-11-09 23:27:11] ep3 zip 1370903 bytes md5 184b8265d3a5d9cf94e5672751cde268
+[2026-11-09 23:27:26] ep3 valzip: WP on 16 H seqs: zip 0.545794 vs torch 0.545787 (diff +0.000007) VALZIP PASS 
+[2026-11-09 23:27:26] FTC0_DONE

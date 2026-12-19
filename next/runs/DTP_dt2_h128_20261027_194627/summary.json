@@ -1,0 +1,72 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 7.1,
+      "n_eval": 256,
+      "wp": 0.6675588918627222,
+      "t0": 0.6517628642765165,
+      "t1": 0.6833549194489279,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.15909313585900933,
+        "level": 0.12616644228572949,
+        "corr": 0.16636980563761233,
+        "jump": 0.08917912401494589,
+        "delta": 0.07024530848398447,
+        "hard_total": 1.3858111986374286,
+        "hard_level": 1.2921901382326364,
+        "hard_corr": 0.5709989079689405
+      },
+      "train_seconds": 505.1,
+      "batches": 332,
+      "global_step": 6640,
+      "lr": 0.0002220203930216325,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 6.9,
+      "n_eval": 256,
+      "wp": 0.6689771977326932,
+      "t0": 0.6524224481823124,
+      "t1": 0.6855319472830739,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.12354156081620822,
+        "level": 0.09861555264769004,
+        "corr": 0.12617264290351468,
+        "jump": 0.059200431737229685,
+        "delta": 0.06080178628193145,
+        "hard_total": 1.3497964065207773,
+        "hard_level": 1.2616829962076928,
+        "hard_corr": 0.5474219698728215
+      },
+      "train_seconds": 501.8,
+      "batches": 332,
+      "global_step": 13280,
+      "lr": 1.2000024059583299e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "d72ac6e842b3b3b7",
+    "end_digest": "4188d5314728f524"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\DTP_dt2_h128_20261027_194627"
+}

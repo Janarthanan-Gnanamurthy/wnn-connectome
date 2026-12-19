@@ -1,0 +1,10 @@
+engine c variant native-i8 wfmt 2 self-test err 8.41e-03 (build 3s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_4m6az6da: OK err=8.41e-03 isa=47 i8_layout=1 q4=14 child=True
+   32/256 seqs, engine 345.6 us/row (unpinned)
+   64/256 seqs, engine 348.7 us/row (unpinned)
+   96/256 seqs, engine 309.6 us/row (unpinned)
+   128/256 seqs, engine 354.0 us/row (unpinned)
+   160/256 seqs, engine 339.9 us/row (unpinned)
+   192/256 seqs, engine 318.7 us/row (unpinned)
+   224/256 seqs, engine 334.5 us/row (unpinned)
+   256/256 seqs, engine 304.7 us/row (unpinned)
+i8: WP 0.680036 vs torch 0.680502 (diff -0.000466) on 256 H seqs | |engine - torch| on required rows: mean 1.63e-02, p99 6.74e-02, max 3.48e-01, rows > 0.05: 298436

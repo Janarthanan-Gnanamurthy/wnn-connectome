@@ -1,0 +1,24 @@
+[2026-11-04 20:35:27] watcher start
+[2026-11-04 20:35:29] status refreshed (1 starts)
+[2026-11-04 20:38:29] status refreshed (1 starts)
+[2026-11-04 20:41:30] status refreshed (1 starts)
+[2026-11-04 20:44:31] status refreshed (1 starts)
+[2026-11-04 20:47:32] status refreshed (1 starts)
+[2026-11-04 20:50:32] status refreshed (2 starts)
+[2026-11-04 20:53:33] status refreshed (2 starts)
+[2026-11-04 20:54:52] watcher start
+[2026-11-04 20:54:53] status refreshed (2 starts)
+[2026-11-04 20:57:54] status refreshed (2 starts)
+[2026-11-04 21:00:54] status refreshed (2 starts)
+[2026-11-04 21:03:55] status refreshed (4 starts)
+[2026-11-04 21:06:56] status refreshed (8 starts)
+[2026-11-04 21:09:19] watcher start
+[2026-11-04 21:09:20] status refreshed (10 starts)
+[2026-11-04 21:12:21] status refreshed (10 starts)
+[2026-11-04 21:15:22] status refreshed (10 starts)
+[2026-11-04 21:15:22] LVY_DONE seen -> pulling
+[2026-11-04 21:19:55] run dirs pulled
+[2026-11-04 21:22:56] posteriors pulled (8 files)
+[2026-11-04 21:23:43] decoded LVy
+[2026-11-04 21:24:26] decoded LVs
+[2026-11-04 21:24:26] PULL_DONE

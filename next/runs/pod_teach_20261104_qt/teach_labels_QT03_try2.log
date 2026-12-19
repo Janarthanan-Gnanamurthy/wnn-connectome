@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/root/wnn_connectome_starterpack/next_qt/write_labels.py", line 454, in <module>
+    main()
+  File "/root/wnn_connectome_starterpack/next_qt/write_labels.py", line 421, in main
+    out_dir = NL.assert_safe_output(Path(a.out_dir))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/wnn_connectome_starterpack/next_qt/nextlib.py", line 145, in assert_safe_output
+    raise PermissionError(f"refusing to write inside the repo outside the toolkit folder: {p}")
+PermissionError: refusing to write inside the repo outside the toolkit folder: /root/wnn_connectome_starterpack/next/labels

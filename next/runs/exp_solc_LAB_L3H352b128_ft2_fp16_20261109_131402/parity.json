@@ -1,0 +1,107 @@
+{
+  "export": {
+    "nodes": 129,
+    "op_counts": {
+      "Add": 24,
+      "Clip": 1,
+      "Concat": 3,
+      "Constant": 24,
+      "Div": 7,
+      "Erf": 2,
+      "GRU": 3,
+      "MatMul": 8,
+      "Mul": 16,
+      "Pow": 5,
+      "ReduceMean": 10,
+      "Sigmoid": 4,
+      "Sqrt": 5,
+      "Squeeze": 3,
+      "Sub": 8,
+      "Transpose": 6
+    },
+    "opset": 14,
+    "bytes": 12610767,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1",
+      "hidden_2"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1",
+      "next_hidden_2"
+    ]
+  },
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_LAB_L3H352b128_ft2_fp16_20261109_131402\\candidate_ort.zip",
+  "c_package": null,
+  "c2_package": {
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_LAB_L3H352b128_ft2_fp16_20261109_131402\\candidate_c2.zip",
+    "zip_bytes": 13181812,
+    "fp16": true,
+    "md5": {
+      "solution.py": "a5f2a8a92d8b761d3b8e91aa600d0ee9",
+      "gru_engine.c": "2b674f761d4cd4d036f398996ffa1ca7",
+      "weights.npz": "a2001b9770ad643484ef67f188c2b116",
+      "model_fallback.onnx": "b1804ef18eac079076b2e3f487b87c75"
+    },
+    "packager": "engine2 (next/engine2/e2_package.py)"
+  },
+  "groups": [
+    1,
+    6
+  ],
+  "steps": 20000,
+  "alpha": [
+    1.0,
+    1.0
+  ],
+  "beta": [
+    0.0,
+    0.0
+  ],
+  "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 352,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 3,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+  },
+  "cache": null,
+  "per_group": [
+    {
+      "group": 1,
+      "onnx_seconds": 12.2,
+      "onnx_vs_torch": 1.5497207641601562e-06,
+      "c2_pkg_seconds": 11.6,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.00026476383209228516,
+      "c2_pkg_vs_torch": 0.00026553869247436523,
+      "ort_pkg_vs_onnx": 0.0
+    },
+    {
+      "group": 6,
+      "onnx_seconds": 7.7,
+      "onnx_vs_torch": 1.6093254089355469e-06,
+      "c2_pkg_seconds": 6.7,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.00031259655952453613,
+      "c2_pkg_vs_torch": 0.00031247735023498535,
+      "ort_pkg_vs_onnx": 0.0
+    }
+  ],
+  "wp_on_parity_groups": {
+    "torch": 0.7084684080203992,
+    "onnx": 0.7084683905440228,
+    "c2_pkg": 0.7084660293028847,
+    "ort_pkg": 0.7084683905440228
+  },
+  "max_onnx_vs_torch": 1.6093254089355469e-06,
+  "pass_1e-5": true
+}

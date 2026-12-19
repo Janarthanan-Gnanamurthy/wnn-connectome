@@ -1,0 +1,3 @@
+seed 42: G3 0.6788 vs control 0.6767 | gain +0.0021, drop best 3 -0.0012, drop worst 3 +0.0034, seqs helped 40%
+   by class: fine +0.0091 | u.241 +0.0005 | u.469 -0.0009 | coarse -0.0022 | unchained H +0.0038
+seed 43: missing (None, None)

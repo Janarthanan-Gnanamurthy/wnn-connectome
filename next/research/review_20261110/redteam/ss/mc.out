@@ -1,0 +1,135 @@
+C:\Users\janag\AppData\Local\Temp\claude\8b04305891a6bd71\a1a52c62-22af-4dbb-9e72-79c288834909\scratchpad\p2\ss\mc.py:69: RuntimeWarning: Mean of empty slice.
+  print("   %-10s uploaded %.2f | P(>base) %.3f | mean %+.5f sd %.5f" % (n, ok.mean(), (v > 0).mean(), v[ok].mean(), v[ok].std()))
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\numpy\_core\_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\numpy\_core\_methods.py:223: RuntimeWarning: Degrees of freedom <= 0 for slice
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\numpy\_core\_methods.py:181: RuntimeWarning: invalid value encountered in divide
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\numpy\_core\_methods.py:215: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+
+== MY intervals, DRAFT gates (all-valid >= +0.0010 before a lane is uploaded), 1 twin ==
+P(new public best) 0.974 | P(>=0.6655) 0.606 | P(>=0.6660) 0.219 | P(>=0.6665) 0.086 | P(>=0.667) 0.026 | P(>=0.668) 0.0006 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00067 | 5/25/50/75/95/99% = +0.00007 +0.00032 +0.00055 +0.00088 +0.00169 +0.00225
+who holds the new best: F2_soup5 0.24, F3_soft 0.21, combo 0.17, F1_soup 0.14, F4_replay 0.10, S3_e1 0.05, F1_twin0 0.03, S3_e3 0.02, P_p1 0.02
+   S3_e1      uploaded 1.00 | P(>base) 0.115 | mean -0.00120 sd 0.00100
+   S3_e3      uploaded 1.00 | P(>base) 0.093 | mean -0.00080 sd 0.00060
+   F1_twin0   uploaded 1.00 | P(>base) 0.500 | mean +0.00000 sd 0.00025
+   F1_soup    uploaded 1.00 | P(>base) 0.842 | mean +0.00020 sd 0.00021
+   F2_soup5   uploaded 1.00 | P(>base) 0.713 | mean +0.00020 sd 0.00036
+   F3_soft    uploaded 1.00 | P(>base) 0.584 | mean +0.00010 sd 0.00047
+   F4_replay  uploaded 1.00 | P(>base) 0.415 | mean -0.00010 sd 0.00047
+   P_p1       uploaded 0.17 | P(>base) 0.156 | mean +0.00086 sd 0.00059
+   P_p2       uploaded 0.06 | P(>base) 0.040 | mean +0.00030 sd 0.00071
+   P_p3       uploaded 0.05 | P(>base) 0.024 | mean +0.00001 sd 0.00062
+   P_p4       uploaded 0.05 | P(>base) 0.030 | mean +0.00011 sd 0.00062
+   combo      uploaded 0.20 | P(>base) 0.196 | mean +0.00134 sd 0.00051
+
+== MY intervals, LB judges every lane (no all-valid gate), 1 twin ==
+P(new public best) 0.991 | P(>=0.6655) 0.837 | P(>=0.6660) 0.542 | P(>=0.6665) 0.246 | P(>=0.667) 0.070 | P(>=0.668) 0.0014 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00105 | 5/25/50/75/95/99% = +0.00020 +0.00061 +0.00102 +0.00144 +0.00206 +0.00250
+who holds the new best: combo 0.59, F2_soup5 0.09, F3_soft 0.07, P_p1 0.05, F4_replay 0.04, F1_soup 0.04, P_p2 0.03, S3_e1 0.02, P_p4 0.02, P_p3 0.01
+   S3_e1      uploaded 1.00 | P(>base) 0.116 | mean -0.00120 sd 0.00100
+   S3_e3      uploaded 1.00 | P(>base) 0.092 | mean -0.00080 sd 0.00060
+   F1_twin0   uploaded 1.00 | P(>base) 0.500 | mean +0.00000 sd 0.00026
+   F1_soup    uploaded 1.00 | P(>base) 0.842 | mean +0.00020 sd 0.00021
+   F2_soup5   uploaded 1.00 | P(>base) 0.713 | mean +0.00020 sd 0.00036
+   F3_soft    uploaded 1.00 | P(>base) 0.584 | mean +0.00010 sd 0.00047
+   F4_replay  uploaded 1.00 | P(>base) 0.414 | mean -0.00010 sd 0.00048
+   P_p1       uploaded 1.00 | P(>base) 0.621 | mean +0.00030 sd 0.00073
+   P_p2       uploaded 1.00 | P(>base) 0.502 | mean +0.00000 sd 0.00071
+   P_p3       uploaded 1.00 | P(>base) 0.374 | mean -0.00020 sd 0.00062
+   P_p4       uploaded 1.00 | P(>base) 0.436 | mean -0.00010 sd 0.00062
+   combo      uploaded 0.73 | P(>base) 0.731 | mean +0.00124 sd 0.00051
+
+== MY intervals, LB judges every lane, all 4 twins uploaded ==
+P(new public best) 0.993 | P(>=0.6655) 0.839 | P(>=0.6660) 0.541 | P(>=0.6665) 0.245 | P(>=0.667) 0.069 | P(>=0.668) 0.0014 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00105 | 5/25/50/75/95/99% = +0.00021 +0.00061 +0.00101 +0.00144 +0.00206 +0.00250
+who holds the new best: combo 0.59, F2_soup5 0.09, F3_soft 0.07, P_p1 0.05, F4_replay 0.04, F1_soup 0.03, P_p2 0.03, S3_e1 0.02, P_p4 0.02, P_p3 0.01
+   S3_e1      uploaded 1.00 | P(>base) 0.114 | mean -0.00120 sd 0.00100
+   S3_e3      uploaded 1.00 | P(>base) 0.092 | mean -0.00080 sd 0.00060
+   F1_twin0   uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00025
+   F1_twin1   uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00026
+   F1_twin2   uploaded 1.00 | P(>base) 0.499 | mean -0.00000 sd 0.00025
+   F1_twin3   uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00026
+   F1_soup    uploaded 1.00 | P(>base) 0.841 | mean +0.00020 sd 0.00021
+   F2_soup5   uploaded 1.00 | P(>base) 0.713 | mean +0.00020 sd 0.00036
+   F3_soft    uploaded 1.00 | P(>base) 0.583 | mean +0.00010 sd 0.00047
+   F4_replay  uploaded 1.00 | P(>base) 0.416 | mean -0.00010 sd 0.00047
+   P_p1       uploaded 1.00 | P(>base) 0.621 | mean +0.00029 sd 0.00073
+   P_p2       uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00070
+   P_p3       uploaded 1.00 | P(>base) 0.374 | mean -0.00020 sd 0.00062
+   P_p4       uploaded 1.00 | P(>base) 0.437 | mean -0.00010 sd 0.00062
+   combo      uploaded 0.73 | P(>base) 0.730 | mean +0.00124 sd 0.00051
+
+== DRAFT's own intervals (uniform over its ranges), LB judges every lane, 1 twin ==
+P(new public best) 1.000 | P(>=0.6655) 0.974 | P(>=0.6660) 0.825 | P(>=0.6665) 0.464 | P(>=0.667) 0.160 | P(>=0.668) 0.0070 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00143 | 5/25/50/75/95/99% = +0.00059 +0.00108 +0.00140 +0.00176 +0.00236 +0.00284
+who holds the new best: combo 0.84, F2_soup5 0.05, F4_replay 0.04, F1_soup 0.03, F3_soft 0.01
+   S3_e1      uploaded 1.00 | P(>base) 0.115 | mean -0.00120 sd 0.00100
+   S3_e3      uploaded 1.00 | P(>base) 0.093 | mean -0.00080 sd 0.00060
+   F1_twin0   uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00026
+   F1_soup    uploaded 1.00 | P(>base) 0.986 | mean +0.00055 sd 0.00025
+   F2_soup5   uploaded 1.00 | P(>base) 0.924 | mean +0.00050 sd 0.00035
+   F3_soft    uploaded 1.00 | P(>base) 0.713 | mean +0.00025 sd 0.00041
+   F4_replay  uploaded 1.00 | P(>base) 0.664 | mean +0.00025 sd 0.00050
+   P_p1       uploaded 1.00 | P(>base) 0.601 | mean +0.00020 sd 0.00079
+   P_p2       uploaded 1.00 | P(>base) 0.802 | mean +0.00040 sd 0.00047
+   P_p3       uploaded 1.00 | P(>base) 0.728 | mean +0.00025 sd 0.00042
+   P_p4       uploaded 1.00 | P(>base) 0.801 | mean +0.00040 sd 0.00047
+   combo      uploaded 0.90 | P(>base) 0.896 | mean +0.00152 sd 0.00049
+
+== DRAFT's own intervals, DRAFT gates ==
+P(new public best) 0.998 | P(>=0.6655) 0.908 | P(>=0.6660) 0.383 | P(>=0.6665) 0.135 | P(>=0.667) 0.056 | P(>=0.668) 0.0046 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00095 | 5/25/50/75/95/99% = +0.00036 +0.00064 +0.00084 +0.00112 +0.00200 +0.00268
+who holds the new best: F2_soup5 0.25, F1_soup 0.24, combo 0.22, F4_replay 0.16, F3_soft 0.10, S3_e1 0.02
+   S3_e1      uploaded 1.00 | P(>base) 0.115 | mean -0.00120 sd 0.00100
+   S3_e3      uploaded 1.00 | P(>base) 0.092 | mean -0.00080 sd 0.00060
+   F1_twin0   uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00025
+   F1_soup    uploaded 1.00 | P(>base) 0.986 | mean +0.00055 sd 0.00025
+   F2_soup5   uploaded 1.00 | P(>base) 0.923 | mean +0.00050 sd 0.00035
+   F3_soft    uploaded 1.00 | P(>base) 0.713 | mean +0.00025 sd 0.00041
+   F4_replay  uploaded 1.00 | P(>base) 0.664 | mean +0.00025 sd 0.00050
+   P_p1       uploaded 0.15 | P(>base) 0.139 | mean +0.00088 sd 0.00068
+   P_p2       uploaded 0.08 | P(>base) 0.064 | mean +0.00047 sd 0.00047
+   P_p3       uploaded 0.07 | P(>base) 0.050 | mean +0.00028 sd 0.00042
+   P_p4       uploaded 0.08 | P(>base) 0.064 | mean +0.00047 sd 0.00047
+   combo      uploaded 0.23 | P(>base) 0.233 | mean +0.00159 sd 0.00056
+
+== NULL: every item has exactly zero true effect (pure noise draws), LB judges, 1 twin ==
+P(new public best) 0.886 | P(>=0.6655) 0.245 | P(>=0.6660) 0.014 | P(>=0.6665) 0.000 | P(>=0.667) 0.000 | P(>=0.668) 0.0000 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00030 | 5/25/50/75/95/99% = +0.00000 +0.00011 +0.00026 +0.00045 +0.00075 +0.00100
+who holds the new best: F3_soft 0.11, F1_twin0 0.11, F4_replay 0.11, P_p2 0.11, P_p1 0.11, P_p4 0.11, P_p3 0.11, combo 0.05, F1_soup 0.04, F2_soup5 0.03
+   S3_e1      uploaded 0.00 | P(>base) 0.000 | mean +nan sd nan
+   S3_e3      uploaded 0.00 | P(>base) 0.000 | mean +nan sd nan
+   F1_twin0   uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00025
+   F1_soup    uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00020
+   F2_soup5   uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00020
+   F3_soft    uploaded 1.00 | P(>base) 0.500 | mean +0.00000 sd 0.00026
+   F4_replay  uploaded 1.00 | P(>base) 0.501 | mean +0.00000 sd 0.00025
+   P_p1       uploaded 1.00 | P(>base) 0.394 | mean -0.00010 sd 0.00037
+   P_p2       uploaded 1.00 | P(>base) 0.393 | mean -0.00010 sd 0.00037
+   P_p3       uploaded 1.00 | P(>base) 0.393 | mean -0.00010 sd 0.00037
+   P_p4       uploaded 1.00 | P(>base) 0.393 | mean -0.00010 sd 0.00037
+   combo      uploaded 0.34 | P(>base) 0.311 | mean +0.00034 sd 0.00024
+
+== NULL, 4 twins ==
+P(new public best) 0.918 | P(>=0.6655) 0.272 | P(>=0.6660) 0.015 | P(>=0.6665) 0.000 | P(>=0.667) 0.000 | P(>=0.668) 0.0000 | P(>=0.6734) 0.00000
+gain of the public best: mean +0.00032 | 5/25/50/75/95/99% = +0.00000 +0.00014 +0.00029 +0.00047 +0.00077 +0.00100
+who holds the new best: P_p1 0.09, P_p4 0.09, P_p3 0.09, P_p2 0.09, F1_twin0 0.08, F4_replay 0.08, F1_twin1 0.08, F1_twin3 0.08, F3_soft 0.08, F1_twin2 0.08, combo 0.05, F1_soup 0.02, F2_soup5 0.01
+   S3_e1      uploaded 0.00 | P(>base) 0.000 | mean +nan sd nan
+   S3_e3      uploaded 0.00 | P(>base) 0.000 | mean +nan sd nan
+   F1_twin0   uploaded 1.00 | P(>base) 0.499 | mean -0.00000 sd 0.00026
+   F1_twin1   uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00026
+   F1_twin2   uploaded 1.00 | P(>base) 0.499 | mean -0.00000 sd 0.00025
+   F1_twin3   uploaded 1.00 | P(>base) 0.499 | mean -0.00000 sd 0.00026
+   F1_soup    uploaded 1.00 | P(>base) 0.499 | mean -0.00000 sd 0.00020
+   F2_soup5   uploaded 1.00 | P(>base) 0.500 | mean -0.00000 sd 0.00020
+   F3_soft    uploaded 1.00 | P(>base) 0.498 | mean -0.00000 sd 0.00026
+   F4_replay  uploaded 1.00 | P(>base) 0.498 | mean -0.00000 sd 0.00026
+   P_p1       uploaded 1.00 | P(>base) 0.392 | mean -0.00010 sd 0.00037
+   P_p2       uploaded 1.00 | P(>base) 0.392 | mean -0.00010 sd 0.00037
+   P_p3       uploaded 1.00 | P(>base) 0.391 | mean -0.00010 sd 0.00037
+   P_p4       uploaded 1.00 | P(>base) 0.392 | mean -0.00010 sd 0.00037
+   combo      uploaded 0.33 | P(>base) 0.308 | mean +0.00034 sd 0.00024

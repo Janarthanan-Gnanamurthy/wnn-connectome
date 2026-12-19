@@ -1,0 +1,50 @@
+{
+  "package": "submission_hold_jump_resgru",
+  "validation_path": "D:\\wnn_connectome_starterpack\\datasets\\valid.parquet",
+  "sequence_indices": [
+    51,
+    228,
+    285,
+    457,
+    501,
+    563,
+    1309,
+    1518
+  ],
+  "n_sequences_processed": 8,
+  "n_rows_per_sequence_min": 20000,
+  "n_rows_per_sequence_max": 20000,
+  "tau": 0.05,
+  "jump_probability_threshold": 0.5,
+  "hard_gate_threshold": 0.5,
+  "warmup": 99,
+  "deployment_settings": {
+    "ema_alpha": 0.1,
+    "cal_alpha": [
+      1.274999976158142,
+      1.25
+    ],
+    "cal_beta": [
+      0.15000000596046448,
+      -0.05000000074505806
+    ],
+    "delta_gain": [
+      0.5,
+      1.25
+    ],
+    "jump_threshold": [
+      0.0,
+      0.0
+    ],
+    "transition_mix": [
+      0.0,
+      0.5
+    ]
+  },
+  "elapsed_seconds": 17.663298845291138,
+  "outputs": [
+    "forecast_conditional_wp.csv",
+    "jump_classification_metrics.csv",
+    "delta_metrics_on_true_jumps.csv"
+  ]
+}

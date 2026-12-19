@@ -1,0 +1,76 @@
+per-class columns: fine u.241 u.469 coarse; reference epochs are matched (same epoch of the compared run)
+
+== POD: pod ft (5090), e2 = LB 0.66505  [ftDBT_L3H320_H_20261108_012924]
+   e1 H 0.67735  non-fine 0.60192  coarse 0.43654
+      vs CTRL6 e1: total +0.0000 | NON-FINE -0.0000 (drop best 3 -0.0002, helped 48%) | +0.0001 +0.0001 -0.0001 +0.0000
+   e2 H 0.68034  non-fine 0.60570  coarse 0.44350
+      vs CTRL6 e2: total +0.0002 | NON-FINE +0.0003 (drop best 3 +0.0000, helped 37%) | +0.0001 +0.0001 +0.0001 +0.0007
+   e3 H 0.67969  non-fine 0.60412  coarse 0.44113
+      vs CTRL6 e3: total +0.0001 | NON-FINE +0.0002 (drop best 3 -0.0003, helped 43%) | +0.0001 +0.0000 +0.0003 +0.0003
+   e4 H 0.67460  non-fine 0.59610  coarse 0.42912
+      vs CTRL6 e4: total +0.0006 | NON-FINE +0.0008 (drop best 3 -0.0000, helped 37%) | +0.0003 +0.0001 -0.0000 +0.0015
+   e5 H 0.66796  non-fine 0.58609  coarse 0.41487
+      vs CTRL6 e5: total +0.0007 | NON-FINE +0.0009 (drop best 3 -0.0003, helped 36%) | +0.0004 +0.0002 -0.0000 +0.0017
+   e6 H 0.66021  non-fine 0.57473  coarse 0.39894
+      vs CTRL6 e6: total +0.0007 | NON-FINE +0.0010 (drop best 3 -0.0006, helped 35%) | +0.0004 +0.0002 -0.0001 +0.0020
+
+== CTRL6: laptop control, 6 epochs  [ftCTRL6_L3H320_H_20261110_024646]
+   e1 H 0.67730  non-fine 0.60192  coarse 0.43653
+      vs POD   e1: total -0.0000 | NON-FINE +0.0000 (drop best 3 -0.0001, helped 52%) | -0.0001 -0.0001 +0.0001 -0.0000
+   e2 H 0.68011  non-fine 0.60535  coarse 0.44284
+      vs POD   e2: total -0.0002 | NON-FINE -0.0003 (drop best 3 -0.0005, helped 63%) | -0.0001 -0.0001 -0.0001 -0.0007
+   e3 H 0.67956  non-fine 0.60397  coarse 0.44083
+      vs POD   e3: total -0.0001 | NON-FINE -0.0002 (drop best 3 -0.0006, helped 57%) | -0.0001 -0.0000 -0.0003 -0.0003
+   e4 H 0.67398  non-fine 0.59529  coarse 0.42765
+      vs POD   e4: total -0.0006 | NON-FINE -0.0008 (drop best 3 -0.0014, helped 63%) | -0.0003 -0.0001 +0.0000 -0.0015
+   e5 H 0.66725  non-fine 0.58517  coarse 0.41322
+      vs POD   e5: total -0.0007 | NON-FINE -0.0009 (drop best 3 -0.0019, helped 64%) | -0.0004 -0.0002 +0.0000 -0.0017
+   e6 H 0.65948  non-fine 0.57376  coarse 0.39699
+      vs POD   e6: total -0.0007 | NON-FINE -0.0010 (drop best 3 -0.0025, helped 65%) | -0.0004 -0.0002 +0.0001 -0.0020
+
+== CTRL3: laptop control (Nov 9), stopped after e3  [ftCW_CTRL_H_20261109_053400]
+   e1 H 0.67730  non-fine 0.60192  coarse 0.43653
+      vs POD   e1: total -0.0000 | NON-FINE +0.0000 (drop best 3 -0.0001, helped 52%) | -0.0001 -0.0001 +0.0001 -0.0000
+      vs CTRL6 e1: total +0.0000 | NON-FINE +0.0000 (drop best 3 +0.0000, helped 0%) | +0.0000 +0.0000 +0.0000 +0.0000
+   e2 H 0.68011  non-fine 0.60535  coarse 0.44284
+      vs POD   e2: total -0.0002 | NON-FINE -0.0003 (drop best 3 -0.0005, helped 63%) | -0.0001 -0.0001 -0.0001 -0.0007
+      vs CTRL6 e2: total +0.0000 | NON-FINE +0.0000 (drop best 3 +0.0000, helped 0%) | +0.0000 +0.0000 +0.0000 +0.0000
+   e3 H 0.67956  non-fine 0.60397  coarse 0.44083
+      vs POD   e3: total -0.0001 | NON-FINE -0.0002 (drop best 3 -0.0006, helped 57%) | -0.0001 -0.0000 -0.0003 -0.0003
+      vs CTRL6 e3: total +0.0000 | NON-FINE +0.0000 (drop best 3 +0.0000, helped 0%) | +0.0000 +0.0000 +0.0000 +0.0000
+
+== U1: u = 1.0, stopped after e3  [ftU1_L3H320_H_20261110_021203]
+   e1 H 0.67702  non-fine 0.60211  coarse 0.43791
+      vs POD   e1: total -0.0003 | NON-FINE +0.0002 (drop best 3 -0.0009, helped 44%) | -0.0013 -0.0009 -0.0001 +0.0014
+      vs CTRL6 e1: total -0.0003 | NON-FINE +0.0002 (drop best 3 -0.0008, helped 43%) | -0.0012 -0.0007 -0.0002 +0.0014
+   e2 H 0.67895  non-fine 0.60467  coarse 0.44268
+      vs POD   e2: total -0.0014 | NON-FINE -0.0010 (drop best 3 -0.0027, helped 50%) | -0.0026 -0.0011 -0.0005 -0.0008
+      vs CTRL6 e2: total -0.0012 | NON-FINE -0.0007 (drop best 3 -0.0023, helped 47%) | -0.0025 -0.0010 -0.0003 -0.0002
+   e3 H 0.67922  non-fine 0.60472  coarse 0.44273
+      vs POD   e3: total -0.0005 | NON-FINE +0.0006 (drop best 3 -0.0018, helped 40%) | -0.0029 -0.0016 -0.0007 +0.0016
+      vs CTRL6 e3: total -0.0003 | NON-FINE +0.0007 (drop best 3 -0.0015, helped 41%) | -0.0029 -0.0016 -0.0004 +0.0019
+
+== CROP8k: random crop starts U{0..8000}, 6 epochs  [ftCROP8k_L3H320_H_20261110_022531]
+   e1 H 0.67677  non-fine 0.60102  coarse 0.43387
+      vs POD   e1: total -0.0006 | NON-FINE -0.0009 (drop best 3 -0.0021, helped 58%) | -0.0002 +0.0003 +0.0002 -0.0027
+      vs CTRL6 e1: total -0.0005 | NON-FINE -0.0009 (drop best 3 -0.0020, helped 57%) | -0.0001 +0.0004 +0.0001 -0.0027
+   e2 H 0.67890  non-fine 0.60348  coarse 0.43837
+      vs POD   e2: total -0.0014 | NON-FINE -0.0022 (drop best 3 -0.0038, helped 64%) | -0.0003 +0.0011 -0.0002 -0.0051
+      vs CTRL6 e2: total -0.0012 | NON-FINE -0.0019 (drop best 3 -0.0034, helped 65%) | -0.0003 +0.0011 -0.0001 -0.0045
+   e3 H 0.67953  non-fine 0.60425  coarse 0.44086
+      vs POD   e3: total -0.0002 | NON-FINE +0.0001 (drop best 3 -0.0043, helped 43%) | -0.0009 +0.0009 +0.0002 -0.0003
+      vs CTRL6 e3: total -0.0000 | NON-FINE +0.0003 (drop best 3 -0.0041, helped 44%) | -0.0008 +0.0010 +0.0005 +0.0000
+   e4 H 0.67740  non-fine 0.60105  coarse 0.43652
+      vs POD   e4: total +0.0028 | NON-FINE +0.0050 (drop best 3 -0.0024, helped 32%) | -0.0011 +0.0014 +0.0015 +0.0074
+      vs CTRL6 e4: total +0.0034 | NON-FINE +0.0058 (drop best 3 -0.0018, helped 28%) | -0.0008 +0.0015 +0.0015 +0.0089
+   e5 H 0.67049  non-fine 0.59054  coarse 0.41969
+      vs POD   e5: total +0.0025 | NON-FINE +0.0045 (drop best 3 -0.0041, helped 38%) | -0.0017 +0.0014 +0.0016 +0.0048
+      vs CTRL6 e5: total +0.0032 | NON-FINE +0.0054 (drop best 3 -0.0031, helped 36%) | -0.0013 +0.0016 +0.0016 +0.0065
+   e6 H 0.66649  non-fine 0.58452  coarse 0.41118
+      vs POD   e6: total +0.0063 | NON-FINE +0.0098 (drop best 3 +0.0001, helped 30%) | -0.0013 +0.0018 +0.0022 +0.0122
+      vs CTRL6 e6: total +0.0070 | NON-FINE +0.0108 (drop best 3 +0.0008, helped 29%) | -0.0009 +0.0019 +0.0021 +0.0142
+
+== vs the LB-best (pod ft e2) at the candidate's BEST non-fine epoch
+   CTRL6   best e2: total -0.0002 | NON-FINE -0.0003 (drop best 3 -0.0005, helped 63%) | -0.0001 -0.0001 -0.0001 -0.0007
+   U1      best e3: total -0.0011 | NON-FINE -0.0010 (drop best 3 -0.0031, helped 48%) | -0.0024 -0.0017 -0.0027 -0.0008
+   CROP8k  best e3: total -0.0008 | NON-FINE -0.0014 (drop best 3 -0.0055, helped 52%) | -0.0003 +0.0008 -0.0018 -0.0026

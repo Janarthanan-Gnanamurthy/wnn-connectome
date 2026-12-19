@@ -1,0 +1,10 @@
+[2026-11-08 16:23:12] post start; waiting for FINISH_DONE
+[2026-11-08 16:23:12] finisher done: [2026-11-08 16:23:12] POD_REMOVED 
+[2026-11-08 16:26:24] fp16 exported LGD2
+[2026-11-08 16:40:06] int8 checked LGD2: i8: WP 0.679519 vs torch 0.679485 (diff +0.000034) on 256 H seqs | |engine - tor | valzip VALZIP FAIL
+[2026-11-08 16:43:04] fp16 exported RSI1
+[2026-11-08 16:54:33] int8 checked RSI1: i8: WP 0.678945 vs torch 0.678951 (diff -0.000006) on 256 H seqs | |engine - tor | valzip VALZIP PASS
+[2026-11-08 16:54:56] timing: 4 zips timed (see post_timing.log)
+dbabd5119b670215a10f132dcd35108f *ready_zips/solc_BLK_LGD2_ft2_e3i8.zip
+eb50005802228538aaf4bb70719e8c09 *ready_zips/solc_BLK_RSI1_ft2_e3i8.zip
+[2026-11-08 16:54:56] POST_DONE

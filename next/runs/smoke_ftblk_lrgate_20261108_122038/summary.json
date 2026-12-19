@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 27.2,
+      "n_eval": 256,
+      "wp": 0.5432082339094546,
+      "t0": 0.5521708967135084,
+      "t1": 0.5342455711054007,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.4160011142492295,
+        "level": 1.3279096335172653,
+        "corr": 0.5872765131294728,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 11.2,
+      "batches": 2,
+      "global_step": 40,
+      "lr": 3.165652089176512e-06,
+      "dry_run": false
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "ec6b0b316a7f7657",
+    "end_digest": "14deacac38d7be5a"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\smoke_ftblk_lrgate_20261108_122038"
+}

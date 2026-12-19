@@ -1,0 +1,255 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 5.3,
+      "n_eval": 256,
+      "wp": 0.6684330758112923,
+      "t0": 0.6530399254398217,
+      "t1": 0.6838262261827629,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6684330758112924,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.005592441438016182,
+          "t0_delta": -0.005374600025080722,
+          "t1_delta": -0.005810282850951642,
+          "boot_mean": -0.005519326671058705,
+          "boot_se": 0.0015293416225220806,
+          "ci95": [
+            -0.008676857364199066,
+            -0.0027025101388698544
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 3.800489382858738,
+        "level": 0.13744869954682076,
+        "corr": 0.17981264981699277,
+        "jump": 0.10878816279302153,
+        "delta": 0.07540587219101072,
+        "hard_total": 1.3128489227987916,
+        "hard_level": 1.3036392212991255,
+        "hard_corr": 0.0
+      },
+      "train_seconds": 304.4,
+      "batches": 332,
+      "global_step": 6640,
+      "lr": 0.0003766271039443963,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6714797233445412,
+      "t0": 0.6553245517081048,
+      "t1": 0.6876348949809776,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6714797233445413,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.0025457939047672795,
+          "t0_delta": -0.003089973756797315,
+          "t1_delta": -0.002001614052737022,
+          "boot_mean": -0.0024690117786745278,
+          "boot_se": 0.0016860736791372225,
+          "ci95": [
+            -0.006048278285350553,
+            0.00045028927457737205
+          ],
+          "p_gt0": 0.065
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.6149376810674205,
+        "level": 0.09992265005719407,
+        "corr": 0.1231828581092947,
+        "jump": 0.0592313972357885,
+        "delta": 0.06078973312003831,
+        "hard_total": 1.267659289569381,
+        "hard_level": 1.2616582324077565,
+        "hard_corr": 0.0
+      },
+      "train_seconds": 302.5,
+      "batches": 332,
+      "global_step": 13280,
+      "lr": 0.0002839996906508072,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6720322993628216,
+      "t0": 0.656001922939162,
+      "t1": 0.6880626757864811,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6720322993628219,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.0019932178864866534,
+          "t0_delta": -0.0024126025257393824,
+          "t1_delta": -0.0015738332472338135,
+          "boot_mean": -0.0019233318762373198,
+          "boot_se": 0.001694879993115861,
+          "ci95": [
+            -0.005650800289476274,
+            0.0010045896299142698
+          ],
+          "p_gt0": 0.117
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.5129862877080247,
+        "level": 0.09646245378002258,
+        "corr": 0.11842196441917525,
+        "jump": 0.05810535653488687,
+        "delta": 0.06013127388628987,
+        "hard_total": 1.2605277255087737,
+        "hard_level": 1.2546158938343277,
+        "hard_corr": 0.0
+      },
+      "train_seconds": 301.4,
+      "batches": 332,
+      "global_step": 19920,
+      "lr": 0.00015848821829606306,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 4,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6720833908445725,
+      "t0": 0.6555672864501599,
+      "t1": 0.6885994952389849,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6720833908445727,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.0019421264047359,
+          "t0_delta": -0.0028472390147422644,
+          "t1_delta": -0.0010370137947295355,
+          "boot_mean": -0.0018447360215665958,
+          "boot_se": 0.0020436503356601296,
+          "ci95": [
+            -0.006349294365531363,
+            0.0014953097702324197
+          ],
+          "p_gt0": 0.181
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.463222365386515,
+        "level": 0.09448668023189871,
+        "corr": 0.11606003712997384,
+        "jump": 0.05767564693078714,
+        "delta": 0.05988185697611067,
+        "hard_total": 1.2556075457169342,
+        "hard_level": 1.2497296708714538,
+        "hard_corr": 0.0
+      },
+      "train_seconds": 337.2,
+      "batches": 332,
+      "global_step": 26560,
+      "lr": 5.3013622346764504e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    },
+    {
+      "epoch": 5,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6719389994808279,
+      "t0": 0.6551843752918439,
+      "t1": 0.6886936236698119,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6719389994808276,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.002086517768481011,
+          "t0_delta": -0.0032301501730589433,
+          "t1_delta": -0.0009428853639028567,
+          "boot_mean": -0.001979924193938501,
+          "boot_se": 0.0022263853683889595,
+          "ci95": [
+            -0.006839267956838804,
+            0.0015773762481603557
+          ],
+          "p_gt0": 0.186
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.429963546973395,
+        "level": 0.09334959538866686,
+        "corr": 0.11447159942374173,
+        "jump": 0.05740382507449038,
+        "delta": 0.059559589168842304,
+        "hard_total": 1.2535981634923492,
+        "hard_level": 1.247749992056064,
+        "hard_corr": 0.0
+      },
+      "train_seconds": 302.0,
+      "batches": 332,
+      "global_step": 33200,
+      "lr": 1.2000116448373944e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "9164a65714ffe79c",
+    "end_digest": "bb666fae637cb947"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\PB42_20261107_171427"
+}

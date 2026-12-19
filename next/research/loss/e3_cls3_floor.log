@@ -1,0 +1,15 @@
+train rows 400000 test rows 251794
+loaded 0.6
+top states (k0,k1):share [((np.int64(0), np.int64(-1)), np.float64(0.367)), ((np.int64(-1), np.int64(0)), np.float64(0.3222)), ((np.int64(1), np.int64(-3)), np.float64(0.0924)), ((np.int64(-3), np.int64(1)), np.float64(0.0852)), ((np.int64(2), np.int64(-3)), np.float64(0.037)), ((np.int64(-3), np.int64(2)), np.float64(0.0325)), ((np.int64(-3), np.int64(3)), np.float64(0.0256)), ((np.int64(3), np.int64(-3)), np.float64(0.0241)), ((np.int64(-1), np.int64(-1)), np.float64(0.0096)), ((np.int64(0), np.int64(-2)), np.float64(0.0023)), ((np.int64(-2), np.int64(0)), np.float64(0.0019)), ((np.int64(-2), np.int64(-1)), np.float64(0.0001)), ((np.int64(-1), np.int64(-2)), np.float64(0.0001)), ((np.int64(0), np.int64(-3)), np.float64(0.0)), ((np.int64(-3), np.int64(0)), np.float64(0.0))] other 0.0
+lbfgs 300 1.2725671529769897 36.9
+class3 H orig_head     WP=0.42816 (t0 0.4382 t1 0.4182) d_vs_orig=+0.00000 [+0.0000,+0.0000]
+class3 H wLS_W2        WP=0.42420 (t0 0.4345 t1 0.4139) d_vs_orig=-0.00396 [-0.0135,+0.0053]
+class3 H cat_plugin_Q  WP=0.42459 (t0 0.4365 t1 0.4127) d_vs_orig=-0.00357 [-0.0153,+0.0080]
+class3 H cat_plugin_E  WP=0.41351 (t0 0.4294 t1 0.3976) d_vs_orig=-0.01465 [-0.0268,-0.0032]
+class3 H stacked       WP=0.42500 (t0 0.4366 t1 0.4134) d_vs_orig=-0.00316 [-0.0143,+0.0080]
+class3 H cat_plugin_floor0.1 WP=0.42549 (t0 0.4379 t1 0.4130) d_vs_orig=-0.00267 [-0.0144,+0.0086]
+class3 H cat_plugin_floor0.2 WP=0.42579 (t0 0.4386 t1 0.4130) d_vs_orig=-0.00237 [-0.0141,+0.0090]
+class3 H cat_plugin_floor0.5 WP=0.42538 (t0 0.4389 t1 0.4119) d_vs_orig=-0.00278 [-0.0142,+0.0086]
+  direction AUC orig_head     0.7996
+  direction AUC wLS_W2        0.8037
+  direction AUC cat_plugin_Q  0.8016

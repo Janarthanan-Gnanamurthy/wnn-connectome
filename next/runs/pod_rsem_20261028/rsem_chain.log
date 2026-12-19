@@ -1,0 +1,15 @@
+[00:04:05] dataset ready
+[00:04:09] smoke exit=0
+[00:04:09] START RSEM_R6
+[00:04:09] START RSEM_R0
+[00:04:09] START CTRL
+[00:42:41] END CTRL exit=0
+[00:42:41] START ftCTRL (init runs/CTRL_D256_20261028_000410/checkpoints/epoch007.pt)
+[00:43:16] END RSEM_R0 exit=0
+[00:43:16] START ftRSEM_R0
+[00:50:29] END ftCTRL exit=0
+[00:51:39] END RSEM_R6 exit=0
+[00:51:39] START ftRSEM_R6
+[00:52:11] END ftRSEM_R0 exit=0
+[00:57:24] END ftRSEM_R6 exit=0
+[00:57:24] RSEM_DONE

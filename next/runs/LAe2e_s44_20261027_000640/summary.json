@@ -1,0 +1,569 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 6.5,
+      "n_eval": 256,
+      "wp": 0.6556725166875599,
+      "t0": 0.6367856063810396,
+      "t1": 0.67455942699408,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6556725166875593,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.018353000561749266,
+          "t0_delta": -0.021628919083862108,
+          "t1_delta": -0.015077082039636314,
+          "boot_mean": -0.018198478979126895,
+          "boot_se": 0.004088526792003278,
+          "ci95": [
+            -0.026797686337624325,
+            -0.010931748989315506
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.4597160481814158,
+        "level": 1.357060822323862,
+        "corr": 0.6173895770526798,
+        "jump": 0.12173687489142257,
+        "delta": 0.07919883780203846
+      },
+      "train_seconds": 446.7,
+      "batches": 332,
+      "global_step": 6640,
+      "lr": 0.00037665468241780556,
+      "dry_run": false,
+      "cola_train": {
+        "student_soft_total": 1.4597160481814158,
+        "student_soft_level": 1.357060822323862,
+        "student_soft_corr": 0.6173895770526798,
+        "teacher": 1.1157634592110137,
+        "teacher_level": 1.0536369295723462,
+        "teacher_corr": 0.4141768492129911,
+        "mean_alpha": 1.0,
+        "alpha_end": 1.0,
+        "teacher_lr": 0.0009416367060445139,
+        "mean_grad_norm_student": 2.3438078778425613,
+        "mean_grad_norm_teacher": 1.9864879017218615,
+        "optimizer_steps": 6640,
+        "steps_skipped": 4,
+        "nonfinite_grad_steps": {
+          "student_only": 0,
+          "teacher_only": 4,
+          "both": 0
+        },
+        "teacher_graph": {
+          "calls": {
+            "graphed": 6640,
+            "eager": 0
+          },
+          "n_graphs": 2,
+          "disabled": false,
+          "verified": [
+            {
+              "key": "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.34,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            },
+            {
+              "key": "((15, 1000, 128), (15, 1024, 225), (15, 1000, 2), (15, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.24,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            }
+          ],
+          "miss_keys": []
+        }
+      },
+      "teacher_wp": 0.7432059065307683,
+      "teacher_t0": 0.725700299816853,
+      "teacher_t1": 0.7607115132446838,
+      "student_raw_wp": 0.6482655103462112,
+      "student_raw_t0": 0.6292227196693738,
+      "student_raw_t1": 0.6673083010230486,
+      "teacher_eval_seconds": 7.0
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 5.8,
+      "n_eval": 256,
+      "wp": 0.6617960782054118,
+      "t0": 0.6430939051002899,
+      "t1": 0.6804982513105338,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6617960782054115,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.012229439043897061,
+          "t0_delta": -0.015320620364613124,
+          "t1_delta": -0.009138257723180998,
+          "boot_mean": -0.01207994002774914,
+          "boot_se": 0.002677310393270863,
+          "ci95": [
+            -0.017694699410790885,
+            -0.007194255249322399
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3940283412764591,
+        "level": 1.301628439218165,
+        "corr": 0.5739256650658258,
+        "jump": 0.06335128408250766,
+        "delta": 0.06286967094168515
+      },
+      "train_seconds": 445.0,
+      "batches": 332,
+      "global_step": 13280,
+      "lr": 0.0002840527662268619,
+      "dry_run": false,
+      "cola_train": {
+        "student_soft_total": 1.3940283412764591,
+        "student_soft_level": 1.301628439218165,
+        "student_soft_corr": 0.5739256650658258,
+        "teacher": 1.0041318379522088,
+        "teacher_level": 0.9507236950548308,
+        "teacher_corr": 0.3560542717890207,
+        "mean_alpha": 1.0,
+        "alpha_end": 1.0,
+        "teacher_lr": 0.0007101319155671548,
+        "mean_grad_norm_student": 1.3508775282337004,
+        "mean_grad_norm_teacher": 1.5475361179080518,
+        "optimizer_steps": 6640,
+        "steps_skipped": 3,
+        "nonfinite_grad_steps": {
+          "student_only": 0,
+          "teacher_only": 3,
+          "both": 0
+        },
+        "teacher_graph": {
+          "calls": {
+            "graphed": 6640,
+            "eager": 0
+          },
+          "n_graphs": 2,
+          "disabled": false,
+          "verified": [
+            {
+              "key": "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.34,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            },
+            {
+              "key": "((15, 1000, 128), (15, 1024, 225), (15, 1000, 2), (15, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.24,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            }
+          ],
+          "miss_keys": []
+        }
+      },
+      "teacher_wp": 0.7532050156393414,
+      "teacher_t0": 0.7400198928545766,
+      "teacher_t1": 0.7663901384241062,
+      "student_raw_wp": 0.6593102896968004,
+      "student_raw_t0": 0.6406907429111741,
+      "student_raw_t1": 0.6779298364824266,
+      "teacher_eval_seconds": 7.1
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 5.1,
+      "n_eval": 256,
+      "wp": 0.6654178455109607,
+      "t0": 0.6490077602186808,
+      "t1": 0.6818279308032408,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6654178455109607,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.008607671738347866,
+          "t0_delta": -0.009406765246221416,
+          "t1_delta": -0.007808578230474206,
+          "boot_mean": -0.008494459514499406,
+          "boot_se": 0.0017390535564214278,
+          "ci95": [
+            -0.012118782156289,
+            -0.0051744857823283206
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3757627335298503,
+        "level": 1.2851726272827886,
+        "corr": 0.5628175370619595,
+        "jump": 0.06157173146605944,
+        "delta": 0.061777724954019106
+      },
+      "train_seconds": 397.6,
+      "batches": 332,
+      "global_step": 19920,
+      "lr": 0.00015856316292720178,
+      "dry_run": false,
+      "cola_train": {
+        "student_soft_total": 1.3757627335298503,
+        "student_soft_level": 1.2851726272827886,
+        "student_soft_corr": 0.5628175370619595,
+        "teacher": 0.9812580874885418,
+        "teacher_level": 0.9292255818754077,
+        "teacher_corr": 0.34688335414302646,
+        "mean_alpha": 1.0,
+        "alpha_end": 1.0,
+        "teacher_lr": 0.00039640790731800446,
+        "mean_grad_norm_student": 1.3822357398603695,
+        "mean_grad_norm_teacher": 1.3960178146901863,
+        "optimizer_steps": 6640,
+        "steps_skipped": 3,
+        "nonfinite_grad_steps": {
+          "student_only": 0,
+          "teacher_only": 3,
+          "both": 0
+        },
+        "teacher_graph": {
+          "calls": {
+            "graphed": 6640,
+            "eager": 0
+          },
+          "n_graphs": 2,
+          "disabled": false,
+          "verified": [
+            {
+              "key": "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.34,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            },
+            {
+              "key": "((15, 1000, 128), (15, 1024, 225), (15, 1000, 2), (15, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.24,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            }
+          ],
+          "miss_keys": []
+        }
+      },
+      "teacher_wp": 0.7523974235985456,
+      "teacher_t0": 0.7387300213137572,
+      "teacher_t1": 0.766064825883334,
+      "student_raw_wp": 0.6620931244494324,
+      "student_raw_t0": 0.6440202850415996,
+      "student_raw_t1": 0.680165963857265,
+      "teacher_eval_seconds": 5.7
+    },
+    {
+      "epoch": 4,
+      "weights": "ema",
+      "eval_seconds": 5.0,
+      "n_eval": 256,
+      "wp": 0.6663799919777282,
+      "t0": 0.6501744355428645,
+      "t1": 0.682585548412592,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6663799919777291,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.0076455252715794675,
+          "t0_delta": -0.008240089922037064,
+          "t1_delta": -0.007050960621121871,
+          "boot_mean": -0.007516174526111362,
+          "boot_se": 0.0020871173586928015,
+          "ci95": [
+            -0.011976467634891547,
+            -0.004150543750492325
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3592840499278285,
+        "level": 1.270068750826709,
+        "corr": 0.5540900143559079,
+        "jump": 0.0609356515350785,
+        "delta": 0.06110022229518389
+      },
+      "train_seconds": 327.2,
+      "batches": 332,
+      "global_step": 26560,
+      "lr": 5.304927672887938e-05,
+      "dry_run": false,
+      "cola_train": {
+        "student_soft_total": 1.3592840499278285,
+        "student_soft_level": 1.270068750826709,
+        "student_soft_corr": 0.5540900143559079,
+        "teacher": 0.9625301741602187,
+        "teacher_level": 0.9115827293370858,
+        "teacher_corr": 0.33964962111449376,
+        "mean_alpha": 1.0,
+        "alpha_end": 1.0,
+        "teacher_lr": 0.00013262319182219846,
+        "mean_grad_norm_student": 1.5348042593528348,
+        "mean_grad_norm_teacher": 1.3473301737351244,
+        "optimizer_steps": 6640,
+        "steps_skipped": 2,
+        "nonfinite_grad_steps": {
+          "student_only": 0,
+          "teacher_only": 2,
+          "both": 0
+        },
+        "teacher_graph": {
+          "calls": {
+            "graphed": 6640,
+            "eager": 0
+          },
+          "n_graphs": 2,
+          "disabled": false,
+          "verified": [
+            {
+              "key": "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.34,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            },
+            {
+              "key": "((15, 1000, 128), (15, 1024, 225), (15, 1000, 2), (15, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.24,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            }
+          ],
+          "miss_keys": []
+        }
+      },
+      "teacher_wp": 0.7568525394361897,
+      "teacher_t0": 0.743405116524447,
+      "teacher_t1": 0.7702999623479324,
+      "student_raw_wp": 0.6650428056557776,
+      "student_raw_t0": 0.6482821428731147,
+      "student_raw_t1": 0.6818034684384403,
+      "teacher_eval_seconds": 5.7
+    },
+    {
+      "epoch": 5,
+      "weights": "ema",
+      "eval_seconds": 5.1,
+      "n_eval": 256,
+      "wp": 0.6670742008327815,
+      "t0": 0.6517091964782782,
+      "t1": 0.6824392051872846,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6670742008327817,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.006951316416526909,
+          "t0_delta": -0.006705328986623016,
+          "t1_delta": -0.0071973038464308026,
+          "boot_mean": -0.006845192976549407,
+          "boot_se": 0.002003825027142841,
+          "ci95": [
+            -0.010991925292747395,
+            -0.003394610663927739
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3489594186106357,
+        "level": 1.2608104745935964,
+        "corr": 0.5470618330435939,
+        "jump": 0.06069730218999219,
+        "delta": 0.061096013541591394
+      },
+      "train_seconds": 327.6,
+      "batches": 332,
+      "global_step": 33200,
+      "lr": 1.200021653621392e-05,
+      "dry_run": false,
+      "cola_train": {
+        "student_soft_total": 1.3489594186106357,
+        "student_soft_level": 1.2608104745935964,
+        "student_soft_corr": 0.5470618330435939,
+        "teacher": 0.9504079672676261,
+        "teacher_level": 0.9002931976354268,
+        "teacher_corr": 0.3340984481196086,
+        "mean_alpha": 1.0,
+        "alpha_end": 1.0,
+        "teacher_lr": 3.00005413405348e-05,
+        "mean_grad_norm_student": 1.7119237464325257,
+        "mean_grad_norm_teacher": 1.32886935401631,
+        "optimizer_steps": 6640,
+        "steps_skipped": 3,
+        "nonfinite_grad_steps": {
+          "student_only": 0,
+          "teacher_only": 3,
+          "both": 0
+        },
+        "teacher_graph": {
+          "calls": {
+            "graphed": 6640,
+            "eager": 0
+          },
+          "n_graphs": 2,
+          "disabled": false,
+          "verified": [
+            {
+              "key": "((32, 1000, 128), (32, 1024, 225), (32, 1000, 2), (32, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.34,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            },
+            {
+              "key": "((15, 1000, 128), (15, 1024, 225), (15, 1000, 2), (15, 1000), 'torch.float32', 'torch.float32', 'torch.float32', 'torch.float32', True, True, torch.float16)",
+              "capture_seconds": 0.24,
+              "max_rel_diff": 0.0,
+              "n_bitwise_equal": 33,
+              "n_compared": 33,
+              "none_mismatch": 0,
+              "outputs_bitwise_equal": true,
+              "passed": true
+            }
+          ],
+          "miss_keys": []
+        }
+      },
+      "teacher_wp": 0.7579815184410813,
+      "teacher_t0": 0.7462938308762526,
+      "teacher_t1": 0.76966920600591,
+      "student_raw_wp": 0.6664085887530313,
+      "student_raw_t0": 0.6511625580685615,
+      "student_raw_t1": 0.6816546194375013,
+      "teacher_eval_seconds": 5.7
+    }
+  ],
+  "export": {
+    "nodes": 104,
+    "op_counts": {
+      "Add": 20,
+      "Clip": 1,
+      "Concat": 2,
+      "Constant": 20,
+      "Div": 6,
+      "Erf": 2,
+      "GRU": 2,
+      "MatMul": 7,
+      "Mul": 13,
+      "Pow": 4,
+      "ReduceMean": 8,
+      "Sigmoid": 3,
+      "Sqrt": 4,
+      "Squeeze": 2,
+      "Sub": 6,
+      "Transpose": 4
+    },
+    "opset": 14,
+    "bytes": 1314088,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1"
+    ],
+    "parity_onnx_vs_torch_max_abs": 7.748603820800781e-07,
+    "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_ort.zip",
+    "c2_package": {
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_c2.zip",
+      "zip_bytes": 1367864,
+      "fp16": true,
+      "md5": {
+        "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+        "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+        "weights.npz": "2cd7577954dc39de18d9173a1dc72374",
+        "model_fallback.onnx": "1ab630c181b27decdd415b59fa36623b"
+      }
+    },
+    "c2_engine_selected": "c",
+    "parity_c2_vs_onnx_max_abs": 0.00027222931385040283,
+    "c_package": {
+      "packager": "nextlib.package_c_engine_from_weights (engine_pkg/ engine + template)",
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_c.zip",
+      "zip_bytes": 2393686,
+      "members": 1,
+      "fp16": true
+    },
+    "c_engine_selected": "c",
+    "parity_c_vs_onnx_max_abs": 0.00027222931385040283
+  },
+  "digests": {
+    "start_digest": "78a46f6c3de93677",
+    "end_digest": "67314e5698399a3c",
+    "teacher_start_digest": "aeb3b7ab6215799d",
+    "teacher_end_digest": "45a122ec480f7aff"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640"
+}

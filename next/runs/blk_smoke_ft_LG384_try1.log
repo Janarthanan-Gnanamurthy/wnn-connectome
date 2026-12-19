@@ -1,0 +1,11 @@
+[12:47:46] run dir /root/wnn_connectome_starterpack/next/runs/smoke_ftDBLK_LG384_H_20261108_124746  device cuda
+[12:47:47] init runs/smoke_DBLK_LG384_20261108_124735/checkpoints/epoch001.pt md5 cda3460d2da9 format next weights ema epoch 1 stored best_val_wp 0.42619900117368564 arch {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'lrgate', 'use_out_norm': True}
+[12:47:47] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[12:47:47] base cache for comparison: None
+[12:47:47] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=3,090,918 loaded_state=True
+/root/wnn_connectome_starterpack/next/trainloop.py:297: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[12:47:49] epoch 1/1 batch 2/2 loss 1.41278 (level 1.32493 corr 0.5856) lr 3.17e-06 1.02s/batch gpu 2.60GB rss 4.50GB
+[12:47:55] epoch 1 eval (256 seqs, EMA): WP 0.547175 (t0 0.555346 t1 0.539003)
+[12:47:56] done

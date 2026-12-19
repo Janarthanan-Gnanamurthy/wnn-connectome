@@ -1,0 +1,263 @@
+[18:12:18] MTP input-change scale from 24 train seqs: valid dims [112, 112], median rms [0.3297, 0.438]
+[18:12:18] MTP heads: hard targets at +[8, 32, 128] rows (weights [0.5, 0.3, 0.2], lambda 0.2, floor 0.1), input changes at +[8, 32] rows (lambda 0.05)
+[18:12:18] run dir D:\wnn_connectome_starterpack\next\runs\D1MTP_s42_LAe2e_20261106_181215 device cuda params 387,724 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[18:12:19] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.9s)
+[18:12:21] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=387,724 loaded_state=False
+[18:12:21] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[18:12:33]   mtp (mean of last 200 chunks): y+8 1.5533 y+32 1.6112 y+128 1.6127 x+8 0.2866 x+32 0.3157
+[18:12:44]   mtp (mean of last 200 chunks): y+8 1.5127 y+32 1.5429 y+128 1.5401 x+8 0.2722 x+32 0.2992
+[18:12:44] epoch 1/5 batch 20/332 loss 0.77688 (level 0.33040 corr 0.5377) lr 9.66e-05 1.14s/batch gpu 1.95GB rss 3.52GB
+[18:12:55]   mtp (mean of last 200 chunks): y+8 1.4821 y+32 1.5329 y+128 1.5536 x+8 0.2689 x+32 0.2952
+[18:13:06]   mtp (mean of last 200 chunks): y+8 1.4322 y+32 1.4891 y+128 1.5180 x+8 0.2839 x+32 0.3117
+[18:13:06] epoch 1/5 batch 40/332 loss 0.67262 (level 0.26657 corr 0.4003) lr 1.93e-04 1.12s/batch gpu 1.95GB rss 3.52GB
+[18:13:16]   mtp (mean of last 200 chunks): y+8 1.4189 y+32 1.4739 y+128 1.5105 x+8 0.2548 x+32 0.2779
+[18:13:27]   mtp (mean of last 200 chunks): y+8 1.4515 y+32 1.4986 y+128 1.5266 x+8 0.2503 x+32 0.2711
+[18:13:27] epoch 1/5 batch 60/332 loss 0.62233 (level 0.23516 corr 0.3418) lr 2.89e-04 1.10s/batch gpu 1.95GB rss 3.52GB
+[18:13:38]   mtp (mean of last 200 chunks): y+8 1.4436 y+32 1.4961 y+128 1.5301 x+8 0.2391 x+32 0.2609
+[18:13:49]   mtp (mean of last 200 chunks): y+8 1.3812 y+32 1.4364 y+128 1.4738 x+8 0.2469 x+32 0.2685
+[18:13:49] epoch 1/5 batch 80/332 loss 0.58859 (level 0.21341 corr 0.3059) lr 3.86e-04 1.10s/batch gpu 1.95GB rss 3.52GB
+[18:13:59]   mtp (mean of last 200 chunks): y+8 1.3999 y+32 1.4620 y+128 1.5098 x+8 0.2523 x+32 0.2754
+[18:14:10]   mtp (mean of last 200 chunks): y+8 1.3962 y+32 1.4596 y+128 1.5067 x+8 0.2640 x+32 0.2903
+[18:14:10] epoch 1/5 batch 100/332 loss 0.56478 (level 0.19789 corr 0.2782) lr 4.00e-04 1.09s/batch gpu 1.95GB rss 3.52GB
+[18:14:21]   mtp (mean of last 200 chunks): y+8 1.3553 y+32 1.4154 y+128 1.4591 x+8 0.2482 x+32 0.2693
+[18:14:31]   mtp (mean of last 200 chunks): y+8 1.4064 y+32 1.4643 y+128 1.5042 x+8 0.2369 x+32 0.2572
+[18:14:31] epoch 1/5 batch 120/332 loss 0.54710 (level 0.18655 corr 0.2604) lr 3.99e-04 1.09s/batch gpu 1.95GB rss 3.52GB
+[18:14:42]   mtp (mean of last 200 chunks): y+8 1.4143 y+32 1.4784 y+128 1.5175 x+8 0.2528 x+32 0.2755
+[18:14:53]   mtp (mean of last 200 chunks): y+8 1.4491 y+32 1.5130 y+128 1.5501 x+8 0.2490 x+32 0.2684
+[18:14:53] epoch 1/5 batch 140/332 loss 0.53578 (level 0.17836 corr 0.2464) lr 3.99e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:15:03]   mtp (mean of last 200 chunks): y+8 1.3784 y+32 1.4419 y+128 1.4850 x+8 0.2549 x+32 0.2812
+[18:15:14]   mtp (mean of last 200 chunks): y+8 1.4222 y+32 1.4871 y+128 1.5341 x+8 0.2447 x+32 0.2668
+[18:15:14] epoch 1/5 batch 160/332 loss 0.52469 (level 0.17072 corr 0.2336) lr 3.98e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:15:25]   mtp (mean of last 200 chunks): y+8 1.3581 y+32 1.4118 y+128 1.4464 x+8 0.2290 x+32 0.2496
+[18:15:36]   mtp (mean of last 200 chunks): y+8 1.3177 y+32 1.3804 y+128 1.4233 x+8 0.2389 x+32 0.2601
+[18:15:36] epoch 1/5 batch 180/332 loss 0.51361 (level 0.16395 corr 0.2239) lr 3.96e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:15:46]   mtp (mean of last 200 chunks): y+8 1.3753 y+32 1.4418 y+128 1.4851 x+8 0.2493 x+32 0.2726
+[18:15:57]   mtp (mean of last 200 chunks): y+8 1.3697 y+32 1.4276 y+128 1.4646 x+8 0.2253 x+32 0.2448
+[18:15:57] epoch 1/5 batch 200/332 loss 0.50591 (level 0.15889 corr 0.2161) lr 3.95e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:16:08]   mtp (mean of last 200 chunks): y+8 1.3602 y+32 1.4200 y+128 1.4621 x+8 0.2407 x+32 0.2627
+[18:16:19]   mtp (mean of last 200 chunks): y+8 1.3435 y+32 1.4031 y+128 1.4441 x+8 0.2421 x+32 0.2636
+[18:16:19] epoch 1/5 batch 220/332 loss 0.49860 (level 0.15427 corr 0.2092) lr 3.93e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:16:30]   mtp (mean of last 200 chunks): y+8 1.3600 y+32 1.4250 y+128 1.4705 x+8 0.2483 x+32 0.2714
+[18:16:41]   mtp (mean of last 200 chunks): y+8 1.3764 y+32 1.4402 y+128 1.4810 x+8 0.2411 x+32 0.2616
+[18:16:41] epoch 1/5 batch 240/332 loss 0.49321 (level 0.15076 corr 0.2033) lr 3.91e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:16:51]   mtp (mean of last 200 chunks): y+8 1.3888 y+32 1.4535 y+128 1.4955 x+8 0.2297 x+32 0.2494
+[18:17:03]   mtp (mean of last 200 chunks): y+8 1.3834 y+32 1.4438 y+128 1.4797 x+8 0.2372 x+32 0.2587
+[18:17:03] epoch 1/5 batch 260/332 loss 0.48886 (level 0.14777 corr 0.1987) lr 3.88e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:17:14]   mtp (mean of last 200 chunks): y+8 1.3999 y+32 1.4615 y+128 1.5015 x+8 0.2347 x+32 0.2554
+[18:17:24]   mtp (mean of last 200 chunks): y+8 1.3584 y+32 1.4283 y+128 1.4770 x+8 0.2447 x+32 0.2678
+[18:17:24] epoch 1/5 batch 280/332 loss 0.48482 (level 0.14498 corr 0.1943) lr 3.85e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:17:35]   mtp (mean of last 200 chunks): y+8 1.3782 y+32 1.4385 y+128 1.4752 x+8 0.2283 x+32 0.2485
+[18:17:46]   mtp (mean of last 200 chunks): y+8 1.3557 y+32 1.4160 y+128 1.4570 x+8 0.2354 x+32 0.2552
+[18:17:46] epoch 1/5 batch 300/332 loss 0.48116 (level 0.14261 corr 0.1909) lr 3.82e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:17:57]   mtp (mean of last 200 chunks): y+8 1.3840 y+32 1.4492 y+128 1.4945 x+8 0.2351 x+32 0.2553
+[18:18:07]   mtp (mean of last 200 chunks): y+8 1.4231 y+32 1.4927 y+128 1.5357 x+8 0.2452 x+32 0.2650
+[18:18:07] epoch 1/5 batch 320/332 loss 0.47862 (level 0.14067 corr 0.1878) lr 3.79e-04 1.08s/batch gpu 1.95GB rss 3.52GB
+[18:18:18]   mtp (mean of last 200 chunks): y+8 1.3430 y+32 1.4106 y+128 1.4556 x+8 0.2453 x+32 0.2681
+[18:18:20] epoch 1/5 batch 332/332 loss 0.47659 (level 0.13948 corr 0.1858) lr 3.77e-04 1.08s/batch gpu 1.95GB rss 2.54GB
+[18:18:26] epoch 1 eval (256 seqs, EMA): WP 0.665757 (t0 0.650366 t1 0.681149) | vs base d=-0.00827 CI [-0.013160888641419417, -0.00435019603279381]
+[18:18:35]   mtp (mean of last 200 chunks): y+8 1.3553 y+32 1.4227 y+128 1.4679 x+8 0.2358 x+32 0.2578
+[18:18:46]   mtp (mean of last 200 chunks): y+8 1.3750 y+32 1.4384 y+128 1.4811 x+8 0.2346 x+32 0.2546
+[18:18:48] epoch 2/5 batch 20/332 loss 0.42856 (level 0.10655 corr 0.1343) lr 3.73e-04 1.12s/batch gpu 1.95GB rss 3.57GB
+[18:18:57]   mtp (mean of last 200 chunks): y+8 1.3549 y+32 1.4267 y+128 1.4790 x+8 0.2453 x+32 0.2660
+[18:19:08]   mtp (mean of last 200 chunks): y+8 1.3741 y+32 1.4449 y+128 1.4921 x+8 0.2405 x+32 0.2643
+[18:19:10] epoch 2/5 batch 40/332 loss 0.42921 (level 0.10742 corr 0.1327) lr 3.69e-04 1.10s/batch gpu 1.95GB rss 3.57GB
+[18:19:19]   mtp (mean of last 200 chunks): y+8 1.3794 y+32 1.4457 y+128 1.4886 x+8 0.2331 x+32 0.2538
+[18:19:30]   mtp (mean of last 200 chunks): y+8 1.3272 y+32 1.3988 y+128 1.4515 x+8 0.2459 x+32 0.2693
+[18:19:32] epoch 2/5 batch 60/332 loss 0.42623 (level 0.10629 corr 0.1321) lr 3.64e-04 1.10s/batch gpu 1.95GB rss 3.57GB
+[18:19:40]   mtp (mean of last 200 chunks): y+8 1.3421 y+32 1.4058 y+128 1.4518 x+8 0.2381 x+32 0.2566
+[18:19:51]   mtp (mean of last 200 chunks): y+8 1.3663 y+32 1.4344 y+128 1.4790 x+8 0.2302 x+32 0.2510
+[18:19:53] epoch 2/5 batch 80/332 loss 0.42492 (level 0.10576 corr 0.1324) lr 3.60e-04 1.09s/batch gpu 1.95GB rss 3.57GB
+[18:20:02]   mtp (mean of last 200 chunks): y+8 1.3601 y+32 1.4243 y+128 1.4655 x+8 0.2374 x+32 0.2578
+[18:20:12]   mtp (mean of last 200 chunks): y+8 1.4114 y+32 1.4784 y+128 1.5200 x+8 0.2403 x+32 0.2610
+[18:20:15] epoch 2/5 batch 100/332 loss 0.42611 (level 0.10598 corr 0.1328) lr 3.55e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:20:23]   mtp (mean of last 200 chunks): y+8 1.3369 y+32 1.4010 y+128 1.4459 x+8 0.2330 x+32 0.2524
+[18:20:34]   mtp (mean of last 200 chunks): y+8 1.4040 y+32 1.4745 y+128 1.5172 x+8 0.2451 x+32 0.2661
+[18:20:36] epoch 2/5 batch 120/332 loss 0.42615 (level 0.10573 corr 0.1329) lr 3.50e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:20:44]   mtp (mean of last 200 chunks): y+8 1.3798 y+32 1.4491 y+128 1.4954 x+8 0.2455 x+32 0.2657
+[18:20:55]   mtp (mean of last 200 chunks): y+8 1.3828 y+32 1.4506 y+128 1.4968 x+8 0.2376 x+32 0.2572
+[18:20:57] epoch 2/5 batch 140/332 loss 0.42581 (level 0.10528 corr 0.1327) lr 3.45e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:21:06]   mtp (mean of last 200 chunks): y+8 1.3208 y+32 1.3837 y+128 1.4280 x+8 0.2317 x+32 0.2509
+[18:21:20]   mtp (mean of last 200 chunks): y+8 1.3710 y+32 1.4376 y+128 1.4814 x+8 0.2304 x+32 0.2503
+[18:21:27] epoch 2/5 batch 160/332 loss 0.42517 (level 0.10489 corr 0.1328) lr 3.39e-04 1.13s/batch gpu 1.95GB rss 3.57GB
+[18:21:54]   mtp (mean of last 200 chunks): y+8 1.3443 y+32 1.4081 y+128 1.4519 x+8 0.2263 x+32 0.2466
+[18:22:29]   mtp (mean of last 200 chunks): y+8 1.3335 y+32 1.3993 y+128 1.4428 x+8 0.2452 x+32 0.2670
+[18:22:36] epoch 2/5 batch 180/332 loss 0.42420 (level 0.10478 corr 0.1324) lr 3.33e-04 1.39s/batch gpu 1.95GB rss 3.57GB
+[18:23:04]   mtp (mean of last 200 chunks): y+8 1.3995 y+32 1.4642 y+128 1.5070 x+8 0.2250 x+32 0.2444
+[18:23:38]   mtp (mean of last 200 chunks): y+8 1.3708 y+32 1.4345 y+128 1.4737 x+8 0.2261 x+32 0.2470
+[18:23:43] epoch 2/5 batch 200/332 loss 0.42465 (level 0.10464 corr 0.1331) lr 3.27e-04 1.59s/batch gpu 1.95GB rss 3.57GB
+[18:23:52]   mtp (mean of last 200 chunks): y+8 1.4047 y+32 1.4735 y+128 1.5190 x+8 0.2443 x+32 0.2673
+[18:24:03]   mtp (mean of last 200 chunks): y+8 1.3656 y+32 1.4319 y+128 1.4765 x+8 0.2312 x+32 0.2529
+[18:24:05] epoch 2/5 batch 220/332 loss 0.42451 (level 0.10437 corr 0.1324) lr 3.21e-04 1.54s/batch gpu 1.95GB rss 3.57GB
+[18:24:14]   mtp (mean of last 200 chunks): y+8 1.3214 y+32 1.3885 y+128 1.4360 x+8 0.2366 x+32 0.2564
+[18:24:26]   mtp (mean of last 200 chunks): y+8 1.3380 y+32 1.3993 y+128 1.4364 x+8 0.2246 x+32 0.2419
+[18:24:28] epoch 2/5 batch 240/332 loss 0.42329 (level 0.10407 corr 0.1324) lr 3.15e-04 1.51s/batch gpu 1.95GB rss 3.57GB
+[18:24:37]   mtp (mean of last 200 chunks): y+8 1.3616 y+32 1.4250 y+128 1.4664 x+8 0.2232 x+32 0.2423
+[18:24:48]   mtp (mean of last 200 chunks): y+8 1.3586 y+32 1.4217 y+128 1.4654 x+8 0.2351 x+32 0.2550
+[18:24:50] epoch 2/5 batch 260/332 loss 0.42306 (level 0.10386 corr 0.1321) lr 3.09e-04 1.48s/batch gpu 1.95GB rss 3.57GB
+[18:24:59]   mtp (mean of last 200 chunks): y+8 1.3617 y+32 1.4381 y+128 1.4919 x+8 0.2507 x+32 0.2738
+[18:25:10]   mtp (mean of last 200 chunks): y+8 1.3860 y+32 1.4558 y+128 1.5037 x+8 0.2358 x+32 0.2558
+[18:25:12] epoch 2/5 batch 280/332 loss 0.42316 (level 0.10363 corr 0.1317) lr 3.02e-04 1.45s/batch gpu 1.95GB rss 3.57GB
+[18:25:20]   mtp (mean of last 200 chunks): y+8 1.3570 y+32 1.4208 y+128 1.4609 x+8 0.2356 x+32 0.2570
+[18:25:31]   mtp (mean of last 200 chunks): y+8 1.3557 y+32 1.4243 y+128 1.4707 x+8 0.2290 x+32 0.2496
+[18:25:33] epoch 2/5 batch 300/332 loss 0.42268 (level 0.10345 corr 0.1314) lr 2.95e-04 1.42s/batch gpu 1.95GB rss 3.57GB
+[18:25:42]   mtp (mean of last 200 chunks): y+8 1.3651 y+32 1.4305 y+128 1.4735 x+8 0.2364 x+32 0.2570
+[18:25:52]   mtp (mean of last 200 chunks): y+8 1.3833 y+32 1.4502 y+128 1.4935 x+8 0.2351 x+32 0.2549
+[18:25:55] epoch 2/5 batch 320/332 loss 0.42273 (level 0.10335 corr 0.1314) lr 2.88e-04 1.40s/batch gpu 1.95GB rss 3.57GB
+[18:26:03]   mtp (mean of last 200 chunks): y+8 1.3983 y+32 1.4669 y+128 1.5112 x+8 0.2359 x+32 0.2570
+[18:26:07] epoch 2/5 batch 332/332 loss 0.42283 (level 0.10326 corr 0.1315) lr 2.84e-04 1.39s/batch gpu 1.95GB rss 2.59GB
+[18:26:13] epoch 2 eval (256 seqs, EMA): WP 0.669969 (t0 0.654108 t1 0.685830) | vs base d=-0.00406 CI [-0.008528018703174167, -0.0003543865818822269]
+[18:26:20]   mtp (mean of last 200 chunks): y+8 1.3515 y+32 1.4164 y+128 1.4569 x+8 0.2284 x+32 0.2474
+[18:26:30]   mtp (mean of last 200 chunks): y+8 1.3214 y+32 1.3920 y+128 1.4445 x+8 0.2429 x+32 0.2622
+[18:26:35] epoch 3/5 batch 20/332 loss 0.41513 (level 0.10081 corr 0.1266) lr 2.77e-04 1.10s/batch gpu 1.95GB rss 3.57GB
+[18:26:41]   mtp (mean of last 200 chunks): y+8 1.3722 y+32 1.4412 y+128 1.4911 x+8 0.2357 x+32 0.2559
+[18:26:52]   mtp (mean of last 200 chunks): y+8 1.3874 y+32 1.4562 y+128 1.5037 x+8 0.2351 x+32 0.2547
+[18:26:56] epoch 3/5 batch 40/332 loss 0.41754 (level 0.10028 corr 0.1261) lr 2.70e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:27:02]   mtp (mean of last 200 chunks): y+8 1.3613 y+32 1.4274 y+128 1.4736 x+8 0.2282 x+32 0.2490
+[18:27:13]   mtp (mean of last 200 chunks): y+8 1.3465 y+32 1.4150 y+128 1.4615 x+8 0.2332 x+32 0.2536
+[18:27:17] epoch 3/5 batch 60/332 loss 0.41696 (level 0.10044 corr 0.1266) lr 2.62e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:27:24]   mtp (mean of last 200 chunks): y+8 1.3186 y+32 1.3852 y+128 1.4336 x+8 0.2337 x+32 0.2533
+[18:27:34]   mtp (mean of last 200 chunks): y+8 1.3427 y+32 1.4102 y+128 1.4573 x+8 0.2294 x+32 0.2504
+[18:27:38] epoch 3/5 batch 80/332 loss 0.41664 (level 0.09964 corr 0.1267) lr 2.55e-04 1.07s/batch gpu 1.95GB rss 3.57GB
+[18:27:45]   mtp (mean of last 200 chunks): y+8 1.4060 y+32 1.4791 y+128 1.5265 x+8 0.2343 x+32 0.2539
+[18:27:56]   mtp (mean of last 200 chunks): y+8 1.3673 y+32 1.4343 y+128 1.4746 x+8 0.2299 x+32 0.2498
+[18:28:00] epoch 3/5 batch 100/332 loss 0.41728 (level 0.10006 corr 0.1273) lr 2.47e-04 1.07s/batch gpu 1.95GB rss 3.57GB
+[18:28:07]   mtp (mean of last 200 chunks): y+8 1.3483 y+32 1.4201 y+128 1.4708 x+8 0.2398 x+32 0.2600
+[18:28:18]   mtp (mean of last 200 chunks): y+8 1.3490 y+32 1.4144 y+128 1.4620 x+8 0.2258 x+32 0.2448
+[18:28:22] epoch 3/5 batch 120/332 loss 0.41652 (level 0.09956 corr 0.1267) lr 2.40e-04 1.08s/batch gpu 1.95GB rss 3.57GB
+[18:28:28]   mtp (mean of last 200 chunks): y+8 1.2944 y+32 1.3608 y+128 1.4122 x+8 0.2331 x+32 0.2530
+[18:28:39]   mtp (mean of last 200 chunks): y+8 1.4093 y+32 1.4795 y+128 1.5266 x+8 0.2434 x+32 0.2637
+[18:28:43] epoch 3/5 batch 140/332 loss 0.41696 (level 0.09973 corr 0.1263) lr 2.32e-04 1.08s/batch gpu 1.95GB rss 3.46GB
+[18:28:50]   mtp (mean of last 200 chunks): y+8 1.4121 y+32 1.4818 y+128 1.5240 x+8 0.2300 x+32 0.2494
+[18:29:01]   mtp (mean of last 200 chunks): y+8 1.3347 y+32 1.3974 y+128 1.4401 x+8 0.2228 x+32 0.2411
+[18:29:05] epoch 3/5 batch 160/332 loss 0.41671 (level 0.09961 corr 0.1268) lr 2.24e-04 1.08s/batch gpu 1.95GB rss 3.43GB
+[18:29:12]   mtp (mean of last 200 chunks): y+8 1.3229 y+32 1.3944 y+128 1.4456 x+8 0.2384 x+32 0.2593
+[18:29:22]   mtp (mean of last 200 chunks): y+8 1.3916 y+32 1.4601 y+128 1.5059 x+8 0.2369 x+32 0.2568
+[18:29:27] epoch 3/5 batch 180/332 loss 0.41739 (level 0.09986 corr 0.1266) lr 2.17e-04 1.08s/batch gpu 1.95GB rss 3.41GB
+[18:29:33]   mtp (mean of last 200 chunks): y+8 1.3527 y+32 1.4219 y+128 1.4681 x+8 0.2354 x+32 0.2559
+[18:29:44]   mtp (mean of last 200 chunks): y+8 1.3520 y+32 1.4178 y+128 1.4641 x+8 0.2299 x+32 0.2494
+[18:29:48] epoch 3/5 batch 200/332 loss 0.41717 (level 0.09975 corr 0.1266) lr 2.09e-04 1.08s/batch gpu 1.95GB rss 3.41GB
+[18:29:54]   mtp (mean of last 200 chunks): y+8 1.3677 y+32 1.4352 y+128 1.4830 x+8 0.2317 x+32 0.2512
+[18:30:05]   mtp (mean of last 200 chunks): y+8 1.3317 y+32 1.3985 y+128 1.4469 x+8 0.2345 x+32 0.2557
+[18:30:09] epoch 3/5 batch 220/332 loss 0.41636 (level 0.09958 corr 0.1262) lr 2.01e-04 1.08s/batch gpu 1.95GB rss 3.41GB
+[18:30:16]   mtp (mean of last 200 chunks): y+8 1.2835 y+32 1.3521 y+128 1.4021 x+8 0.2443 x+32 0.2662
+[18:30:27]   mtp (mean of last 200 chunks): y+8 1.3643 y+32 1.4311 y+128 1.4728 x+8 0.2290 x+32 0.2476
+[18:30:31] epoch 3/5 batch 240/332 loss 0.41601 (level 0.09939 corr 0.1262) lr 1.94e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:30:37]   mtp (mean of last 200 chunks): y+8 1.3725 y+32 1.4396 y+128 1.4819 x+8 0.2227 x+32 0.2423
+[18:30:48]   mtp (mean of last 200 chunks): y+8 1.3508 y+32 1.4191 y+128 1.4659 x+8 0.2351 x+32 0.2537
+[18:30:52] epoch 3/5 batch 260/332 loss 0.41594 (level 0.09911 corr 0.1261) lr 1.86e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:30:59]   mtp (mean of last 200 chunks): y+8 1.3782 y+32 1.4459 y+128 1.4878 x+8 0.2378 x+32 0.2587
+[18:31:09]   mtp (mean of last 200 chunks): y+8 1.3873 y+32 1.4558 y+128 1.5012 x+8 0.2267 x+32 0.2457
+[18:31:14] epoch 3/5 batch 280/332 loss 0.41629 (level 0.09923 corr 0.1260) lr 1.78e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:31:20]   mtp (mean of last 200 chunks): y+8 1.3613 y+32 1.4312 y+128 1.4756 x+8 0.2378 x+32 0.2571
+[18:31:31]   mtp (mean of last 200 chunks): y+8 1.3516 y+32 1.4197 y+128 1.4661 x+8 0.2408 x+32 0.2610
+[18:31:35] epoch 3/5 batch 300/332 loss 0.41621 (level 0.09916 corr 0.1261) lr 1.71e-04 1.07s/batch gpu 1.95GB rss 3.39GB
+[18:31:41]   mtp (mean of last 200 chunks): y+8 1.3610 y+32 1.4345 y+128 1.4859 x+8 0.2391 x+32 0.2596
+[18:31:52]   mtp (mean of last 200 chunks): y+8 1.3903 y+32 1.4572 y+128 1.5023 x+8 0.2331 x+32 0.2511
+[18:31:56] epoch 3/5 batch 320/332 loss 0.41657 (level 0.09922 corr 0.1262) lr 1.63e-04 1.07s/batch gpu 1.95GB rss 3.39GB
+[18:32:03]   mtp (mean of last 200 chunks): y+8 1.3408 y+32 1.4121 y+128 1.4650 x+8 0.2355 x+32 0.2553
+[18:32:09] epoch 3/5 batch 332/332 loss 0.41610 (level 0.09905 corr 0.1260) lr 1.58e-04 1.07s/batch gpu 1.95GB rss 2.42GB
+[18:32:14] epoch 3 eval (256 seqs, EMA): WP 0.670080 (t0 0.653652 t1 0.686507) | vs base d=-0.00395 CI [-0.009473510656733797, 1.721715178377429e-05]
+[18:32:19]   mtp (mean of last 200 chunks): y+8 1.3313 y+32 1.4027 y+128 1.4523 x+8 0.2389 x+32 0.2585
+[18:32:30]   mtp (mean of last 200 chunks): y+8 1.3406 y+32 1.4134 y+128 1.4663 x+8 0.2312 x+32 0.2511
+[18:32:36] epoch 4/5 batch 20/332 loss 0.40737 (level 0.09585 corr 0.1233) lr 1.51e-04 1.09s/batch gpu 1.95GB rss 3.39GB
+[18:32:41]   mtp (mean of last 200 chunks): y+8 1.3191 y+32 1.3829 y+128 1.4308 x+8 0.2277 x+32 0.2463
+[18:32:51]   mtp (mean of last 200 chunks): y+8 1.3882 y+32 1.4598 y+128 1.5096 x+8 0.2386 x+32 0.2580
+[18:32:58] epoch 4/5 batch 40/332 loss 0.40952 (level 0.09607 corr 0.1249) lr 1.44e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:33:02]   mtp (mean of last 200 chunks): y+8 1.3419 y+32 1.4034 y+128 1.4438 x+8 0.2227 x+32 0.2409
+[18:33:13]   mtp (mean of last 200 chunks): y+8 1.3904 y+32 1.4611 y+128 1.5104 x+8 0.2319 x+32 0.2514
+[18:33:19] epoch 4/5 batch 60/332 loss 0.41299 (level 0.09647 corr 0.1254) lr 1.36e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:33:23]   mtp (mean of last 200 chunks): y+8 1.3257 y+32 1.3906 y+128 1.4366 x+8 0.2334 x+32 0.2522
+[18:33:34]   mtp (mean of last 200 chunks): y+8 1.3578 y+32 1.4270 y+128 1.4806 x+8 0.2261 x+32 0.2464
+[18:33:40] epoch 4/5 batch 80/332 loss 0.41166 (level 0.09617 corr 0.1236) lr 1.29e-04 1.07s/batch gpu 1.95GB rss 3.39GB
+[18:33:45]   mtp (mean of last 200 chunks): y+8 1.3403 y+32 1.4143 y+128 1.4653 x+8 0.2485 x+32 0.2691
+[18:33:55]   mtp (mean of last 200 chunks): y+8 1.3479 y+32 1.4196 y+128 1.4714 x+8 0.2364 x+32 0.2574
+[18:34:02] epoch 4/5 batch 100/332 loss 0.41184 (level 0.09625 corr 0.1236) lr 1.22e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:34:06]   mtp (mean of last 200 chunks): y+8 1.3542 y+32 1.4199 y+128 1.4668 x+8 0.2300 x+32 0.2485
+[18:34:17]   mtp (mean of last 200 chunks): y+8 1.3250 y+32 1.3978 y+128 1.4499 x+8 0.2460 x+32 0.2670
+[18:34:24] epoch 4/5 batch 120/332 loss 0.41170 (level 0.09652 corr 0.1234) lr 1.15e-04 1.08s/batch gpu 1.95GB rss 3.39GB
+[18:34:28]   mtp (mean of last 200 chunks): y+8 1.3650 y+32 1.4348 y+128 1.4807 x+8 0.2265 x+32 0.2445
+[18:34:39]   mtp (mean of last 200 chunks): y+8 1.3732 y+32 1.4360 y+128 1.4747 x+8 0.2235 x+32 0.2434
+[18:34:45] epoch 4/5 batch 140/332 loss 0.41306 (level 0.09694 corr 0.1243) lr 1.09e-04 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:34:50]   mtp (mean of last 200 chunks): y+8 1.3691 y+32 1.4386 y+128 1.4846 x+8 0.2321 x+32 0.2517
+[18:35:00]   mtp (mean of last 200 chunks): y+8 1.3859 y+32 1.4515 y+128 1.4966 x+8 0.2253 x+32 0.2444
+[18:35:07] epoch 4/5 batch 160/332 loss 0.41256 (level 0.09662 corr 0.1237) lr 1.02e-04 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:35:11]   mtp (mean of last 200 chunks): y+8 1.3373 y+32 1.4072 y+128 1.4564 x+8 0.2336 x+32 0.2543
+[18:35:22]   mtp (mean of last 200 chunks): y+8 1.3710 y+32 1.4422 y+128 1.4899 x+8 0.2319 x+32 0.2497
+[18:35:29] epoch 4/5 batch 180/332 loss 0.41305 (level 0.09687 corr 0.1240) lr 9.55e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:35:33]   mtp (mean of last 200 chunks): y+8 1.3311 y+32 1.3962 y+128 1.4405 x+8 0.2226 x+32 0.2404
+[18:35:43]   mtp (mean of last 200 chunks): y+8 1.2982 y+32 1.3715 y+128 1.4219 x+8 0.2382 x+32 0.2571
+[18:35:50] epoch 4/5 batch 200/332 loss 0.41153 (level 0.09631 corr 0.1234) lr 8.92e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:35:54]   mtp (mean of last 200 chunks): y+8 1.3412 y+32 1.4085 y+128 1.4599 x+8 0.2341 x+32 0.2549
+[18:36:05]   mtp (mean of last 200 chunks): y+8 1.3521 y+32 1.4238 y+128 1.4779 x+8 0.2423 x+32 0.2617
+[18:36:11] epoch 4/5 batch 220/332 loss 0.41174 (level 0.09638 corr 0.1234) lr 8.32e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:36:16]   mtp (mean of last 200 chunks): y+8 1.3592 y+32 1.4261 y+128 1.4733 x+8 0.2321 x+32 0.2506
+[18:36:27]   mtp (mean of last 200 chunks): y+8 1.3230 y+32 1.3929 y+128 1.4407 x+8 0.2275 x+32 0.2465
+[18:36:33] epoch 4/5 batch 240/332 loss 0.41097 (level 0.09608 corr 0.1227) lr 7.73e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:36:37]   mtp (mean of last 200 chunks): y+8 1.3269 y+32 1.4058 y+128 1.4634 x+8 0.2540 x+32 0.2780
+[18:36:48]   mtp (mean of last 200 chunks): y+8 1.3117 y+32 1.3859 y+128 1.4428 x+8 0.2390 x+32 0.2588
+[18:36:55] epoch 4/5 batch 260/332 loss 0.41110 (level 0.09622 corr 0.1228) lr 7.16e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:36:59]   mtp (mean of last 200 chunks): y+8 1.3940 y+32 1.4608 y+128 1.5001 x+8 0.2252 x+32 0.2415
+[18:37:10]   mtp (mean of last 200 chunks): y+8 1.3687 y+32 1.4391 y+128 1.4863 x+8 0.2313 x+32 0.2499
+[18:37:16] epoch 4/5 batch 280/332 loss 0.41149 (level 0.09631 corr 0.1231) lr 6.61e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:37:20]   mtp (mean of last 200 chunks): y+8 1.3237 y+32 1.3948 y+128 1.4481 x+8 0.2330 x+32 0.2536
+[18:37:31]   mtp (mean of last 200 chunks): y+8 1.3362 y+32 1.4127 y+128 1.4739 x+8 0.2384 x+32 0.2601
+[18:37:38] epoch 4/5 batch 300/332 loss 0.41126 (level 0.09629 corr 0.1230) lr 6.09e-05 1.08s/batch gpu 1.95GB rss 3.38GB
+[18:37:42]   mtp (mean of last 200 chunks): y+8 1.3244 y+32 1.3915 y+128 1.4388 x+8 0.2285 x+32 0.2465
+[18:37:52]   mtp (mean of last 200 chunks): y+8 1.3428 y+32 1.4073 y+128 1.4535 x+8 0.2211 x+32 0.2379
+[18:37:59] epoch 4/5 batch 320/332 loss 0.41103 (level 0.09607 corr 0.1230) lr 5.59e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:38:03]   mtp (mean of last 200 chunks): y+8 1.3925 y+32 1.4638 y+128 1.5115 x+8 0.2434 x+32 0.2642
+[18:38:11] epoch 4/5 batch 332/332 loss 0.41154 (level 0.09628 corr 0.1231) lr 5.30e-05 1.08s/batch gpu 1.95GB rss 2.40GB
+[18:38:17] epoch 4 eval (256 seqs, EMA): WP 0.670694 (t0 0.654169 t1 0.687218) | vs base d=-0.00333 CI [-0.008948366124424614, 0.0005750983267908622]
+[18:38:20]   mtp (mean of last 200 chunks): y+8 1.3462 y+32 1.4152 y+128 1.4630 x+8 0.2411 x+32 0.2615
+[18:38:30]   mtp (mean of last 200 chunks): y+8 1.3298 y+32 1.4015 y+128 1.4561 x+8 0.2390 x+32 0.2595
+[18:38:39] epoch 5/5 batch 20/332 loss 0.40775 (level 0.09532 corr 0.1186) lr 4.84e-05 1.09s/batch gpu 1.95GB rss 3.37GB
+[18:38:41]   mtp (mean of last 200 chunks): y+8 1.3538 y+32 1.4230 y+128 1.4725 x+8 0.2352 x+32 0.2528
+[18:38:52]   mtp (mean of last 200 chunks): y+8 1.3823 y+32 1.4499 y+128 1.4968 x+8 0.2233 x+32 0.2426
+[18:39:00] epoch 5/5 batch 40/332 loss 0.41220 (level 0.09506 corr 0.1221) lr 4.40e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:39:02]   mtp (mean of last 200 chunks): y+8 1.3878 y+32 1.4619 y+128 1.5119 x+8 0.2285 x+32 0.2472
+[18:39:13]   mtp (mean of last 200 chunks): y+8 1.3110 y+32 1.3770 y+128 1.4242 x+8 0.2358 x+32 0.2563
+[18:39:21] epoch 5/5 batch 60/332 loss 0.40936 (level 0.09475 corr 0.1212) lr 3.99e-05 1.07s/batch gpu 1.95GB rss 3.37GB
+[18:39:23]   mtp (mean of last 200 chunks): y+8 1.3279 y+32 1.3986 y+128 1.4549 x+8 0.2324 x+32 0.2521
+[18:39:34]   mtp (mean of last 200 chunks): y+8 1.3830 y+32 1.4513 y+128 1.4964 x+8 0.2309 x+32 0.2509
+[18:39:43] epoch 5/5 batch 80/332 loss 0.40916 (level 0.09431 corr 0.1207) lr 3.60e-05 1.07s/batch gpu 1.95GB rss 3.37GB
+[18:39:45]   mtp (mean of last 200 chunks): y+8 1.3362 y+32 1.4114 y+128 1.4705 x+8 0.2463 x+32 0.2648
+[18:39:56]   mtp (mean of last 200 chunks): y+8 1.3940 y+32 1.4642 y+128 1.5121 x+8 0.2215 x+32 0.2401
+[18:40:04] epoch 5/5 batch 100/332 loss 0.41098 (level 0.09488 corr 0.1214) lr 3.24e-05 1.07s/batch gpu 1.95GB rss 3.37GB
+[18:40:07]   mtp (mean of last 200 chunks): y+8 1.3541 y+32 1.4254 y+128 1.4755 x+8 0.2346 x+32 0.2533
+[18:40:18]   mtp (mean of last 200 chunks): y+8 1.3178 y+32 1.3910 y+128 1.4477 x+8 0.2432 x+32 0.2649
+[18:40:27] epoch 5/5 batch 120/332 loss 0.41010 (level 0.09491 corr 0.1210) lr 2.91e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:40:29]   mtp (mean of last 200 chunks): y+8 1.3328 y+32 1.4032 y+128 1.4543 x+8 0.2354 x+32 0.2563
+[18:40:39]   mtp (mean of last 200 chunks): y+8 1.3336 y+32 1.4017 y+128 1.4488 x+8 0.2385 x+32 0.2578
+[18:40:48] epoch 5/5 batch 140/332 loss 0.40962 (level 0.09468 corr 0.1205) lr 2.61e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:40:50]   mtp (mean of last 200 chunks): y+8 1.3410 y+32 1.4126 y+128 1.4657 x+8 0.2310 x+32 0.2487
+[18:41:01]   mtp (mean of last 200 chunks): y+8 1.3179 y+32 1.3916 y+128 1.4466 x+8 0.2401 x+32 0.2617
+[18:41:10] epoch 5/5 batch 160/332 loss 0.40883 (level 0.09450 corr 0.1201) lr 2.33e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:41:12]   mtp (mean of last 200 chunks): y+8 1.3321 y+32 1.4029 y+128 1.4559 x+8 0.2331 x+32 0.2522
+[18:41:23]   mtp (mean of last 200 chunks): y+8 1.3314 y+32 1.4043 y+128 1.4572 x+8 0.2374 x+32 0.2572
+[18:41:31] epoch 5/5 batch 180/332 loss 0.40761 (level 0.09428 corr 0.1196) lr 2.09e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:41:34]   mtp (mean of last 200 chunks): y+8 1.2602 y+32 1.3333 y+128 1.3922 x+8 0.2443 x+32 0.2655
+[18:41:44]   mtp (mean of last 200 chunks): y+8 1.3541 y+32 1.4219 y+128 1.4721 x+8 0.2274 x+32 0.2462
+[18:41:53] epoch 5/5 batch 200/332 loss 0.40794 (level 0.09439 corr 0.1197) lr 1.87e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:41:55]   mtp (mean of last 200 chunks): y+8 1.3854 y+32 1.4571 y+128 1.5080 x+8 0.2365 x+32 0.2573
+[18:42:06]   mtp (mean of last 200 chunks): y+8 1.3289 y+32 1.3964 y+128 1.4441 x+8 0.2244 x+32 0.2433
+[18:42:15] epoch 5/5 batch 220/332 loss 0.40781 (level 0.09424 corr 0.1196) lr 1.69e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:42:17]   mtp (mean of last 200 chunks): y+8 1.3335 y+32 1.4050 y+128 1.4586 x+8 0.2348 x+32 0.2535
+[18:42:28]   mtp (mean of last 200 chunks): y+8 1.2828 y+32 1.3504 y+128 1.3982 x+8 0.2267 x+32 0.2469
+[18:42:36] epoch 5/5 batch 240/332 loss 0.40682 (level 0.09400 corr 0.1193) lr 1.53e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:42:39]   mtp (mean of last 200 chunks): y+8 1.3597 y+32 1.4300 y+128 1.4817 x+8 0.2328 x+32 0.2539
+[18:42:50]   mtp (mean of last 200 chunks): y+8 1.3750 y+32 1.4427 y+128 1.4883 x+8 0.2336 x+32 0.2514
+[18:42:58] epoch 5/5 batch 260/332 loss 0.40794 (level 0.09435 corr 0.1200) lr 1.40e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:43:00]   mtp (mean of last 200 chunks): y+8 1.3850 y+32 1.4559 y+128 1.4991 x+8 0.2217 x+32 0.2382
+[18:43:11]   mtp (mean of last 200 chunks): y+8 1.3120 y+32 1.3824 y+128 1.4342 x+8 0.2321 x+32 0.2501
+[18:43:20] epoch 5/5 batch 280/332 loss 0.40810 (level 0.09442 corr 0.1204) lr 1.31e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:43:22]   mtp (mean of last 200 chunks): y+8 1.3530 y+32 1.4208 y+128 1.4652 x+8 0.2296 x+32 0.2476
+[18:43:32]   mtp (mean of last 200 chunks): y+8 1.3233 y+32 1.3880 y+128 1.4341 x+8 0.2333 x+32 0.2522
+[18:43:41] epoch 5/5 batch 300/332 loss 0.40813 (level 0.09453 corr 0.1206) lr 1.24e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:43:43]   mtp (mean of last 200 chunks): y+8 1.3607 y+32 1.4343 y+128 1.4849 x+8 0.2403 x+32 0.2612
+[18:43:54]   mtp (mean of last 200 chunks): y+8 1.3682 y+32 1.4376 y+128 1.4891 x+8 0.2317 x+32 0.2516
+[18:44:02] epoch 5/5 batch 320/332 loss 0.40864 (level 0.09468 corr 0.1207) lr 1.21e-05 1.08s/batch gpu 1.95GB rss 3.37GB
+[18:44:04]   mtp (mean of last 200 chunks): y+8 1.3542 y+32 1.4213 y+128 1.4702 x+8 0.2269 x+32 0.2436
+[18:44:15]   mtp (mean of last 200 chunks): y+8 1.3645 y+32 1.4319 y+128 1.4794 x+8 0.2277 x+32 0.2458
+[18:44:15] epoch 5/5 batch 332/332 loss 0.40865 (level 0.09468 corr 0.1209) lr 1.20e-05 1.08s/batch gpu 1.95GB rss 2.39GB
+[18:44:20] epoch 5 eval (256 seqs, EMA): WP 0.670628 (t0 0.653876 t1 0.687381) | vs base d=-0.00340 CI [-0.009563928384068554, 0.0007803853443055812]
+[18:44:20] done

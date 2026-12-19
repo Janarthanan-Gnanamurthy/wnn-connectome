@@ -1,0 +1,19 @@
+label screen, 2x128 pretrain (batch 32, seed 42), held-out H; control = C0
+
+== epoch 1: C0 total 0.66847 non-fine 0.58846
+   A3 (true direction x teacher size):
+      total -0.0106 | NON-FINE -0.0093 CI [-0.0152, -0.0038] P>0 0.00, drop-best-3 -0.0122, helped 52% | fine/u241/u469/coarse -0.0123 -0.0088 -0.0056 -0.0080
+   A4 (0.15 smoothed truth (Gauss sigma 3) + 0.85 teacher):
+      total -0.0027 | NON-FINE -0.0017 CI [-0.0037, +0.0002] P>0 0.04, drop-best-3 -0.0023, helped 51% | fine/u241/u469/coarse -0.0057 -0.0033 -0.0011 -0.0015
+
+== epoch 2: C0 total 0.67176 non-fine 0.59328
+   A3 (true direction x teacher size):
+      total -0.0100 | NON-FINE -0.0101 CI [-0.0152, -0.0057] P>0 0.00, drop-best-3 -0.0121, helped 58% | fine/u241/u469/coarse -0.0084 -0.0081 -0.0043 -0.0108
+   A4 (0.15 smoothed truth (Gauss sigma 3) + 0.85 teacher):
+      total -0.0017 | NON-FINE -0.0016 CI [-0.0030, -0.0000] P>0 0.03, drop-best-3 -0.0024, helped 49% | fine/u241/u469/coarse -0.0025 -0.0034 -0.0017 -0.0011
+
+== epoch 3: C0 total 0.67202 non-fine 0.59363
+   A3 (true direction x teacher size):
+      total -0.0103 | NON-FINE -0.0099 CI [-0.0141, -0.0061] P>0 0.00, drop-best-3 -0.0115, helped 55% | fine/u241/u469/coarse -0.0092 -0.0075 -0.0029 -0.0103
+   A4 (0.15 smoothed truth (Gauss sigma 3) + 0.85 teacher):
+      total -0.0015 | NON-FINE -0.0014 CI [-0.0028, -0.0000] P>0 0.02, drop-best-3 -0.0020, helped 52% | fine/u241/u469/coarse -0.0023 -0.0029 -0.0014 -0.0011

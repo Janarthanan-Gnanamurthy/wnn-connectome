@@ -1,0 +1,7 @@
+[2026-11-11 23:09:58] WATCH_START (tags A1d )
+[2026-11-11 23:49:55] pulled runs/ANN_A1d_s42_20261111_232204 (md5 ok)
+[2026-11-11 23:50:10] pulled runs/ftANN_A1d_H_20261111_234258 (md5 ok)
+[2026-11-11 23:50:10] PULLED_A1d
+[2026-11-11 23:53:17] pod logs + all-valid results pulled
+[2026-11-11 23:53:38] report written (/d/wnn_connectome_starterpack/next/runs/pod_anneal_20261111/REPORT.txt)
+[2026-11-11 23:53:38] PULL_DONE

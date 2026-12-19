@@ -1,0 +1,10 @@
+[05:15:36] run dir D:\wnn_connectome_starterpack\next\runs\LBF1_frozen_T0_20261027_051536 device cuda argv ['train_lbf.py', '--name', 'LBF1_frozen_T0', '--split', 'H', '--init', 'runs/T0_trainonly_s42_20261026_193451/checkpoints/epoch005.pt', '--frozen', '--mode', 'hold', '--epochs', '3', '--head-lr', '2e-3', '--lambda-ce', '0.1', '--sigma', '0.75']
+[05:15:36] init backbone from runs/T0_trainonly_s42_20261026_193451/checkpoints/epoch005.pt (ema, arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0})
+[05:15:40] items 1617 batches/epoch 51 total steps 3060 trainable 35,732
+[05:17:05] epoch 1/3 batch 10/51 loss 1.56271 level 1.14888 corr 0.4339 ce 3.4875 lr 2.00e-03 8.42s/batch gpu 2.00GB rss 3.12GB
+[05:18:15] epoch 1/3 batch 20/51 loss 1.46582 level 1.09167 corr 0.4107 ce 3.1254 lr 1.97e-03 7.72s/batch gpu 2.00GB rss 2.83GB
+[05:19:28] epoch 1/3 batch 30/51 loss 1.44192 level 1.08540 corr 0.4130 ce 2.9457 lr 1.89e-03 7.60s/batch gpu 2.00GB rss 2.78GB
+[05:20:33] epoch 1/3 batch 40/51 loss 1.42288 level 1.07829 corr 0.4111 ce 2.8293 lr 1.77e-03 7.33s/batch gpu 2.00GB rss 3.07GB
+[05:21:41] epoch 1/3 batch 50/51 loss 1.40113 level 1.06472 corr 0.4061 ce 2.7549 lr 1.62e-03 7.22s/batch gpu 2.00GB rss 1.52GB
+[05:21:42] epoch 1/3 batch 51/51 loss 1.40014 level 1.06445 corr 0.4068 ce 2.7467 lr 1.60e-03 7.10s/batch gpu 2.00GB rss 1.24GB
+[05:22:35] epoch 1 eval (256 H seqs, EMA): WP 0.669302 (t0 0.650700 t1 0.687904)

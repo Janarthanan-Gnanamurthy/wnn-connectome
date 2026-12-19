@@ -1,0 +1,16 @@
+[15:22:12] member backup_lb_models/resgru_auxiliary_epoch5.pt: md5 5bb8c1a26dd2 weights raw arch {'hidden_dim': 128, 'n_layers': 2, 'input_variant': 'stream', 'head_dim': 64, 'use_in_norm': True, 'dropout': 0.1} cal [1.0, 1.0] [0.0, 0.0]
+[15:22:13] member runs/m1_h192_s2_20261026_135613/checkpoints/epoch005.pt: md5 0bbb92125dda weights ema arch {'raw_input_dim': 112, 'hidden_dim': 192, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} cal [1.0, 1.0] [0.0, 0.0]
+[15:22:13] engine2 package
+members:
+  m0 w=0.5 stream/highway H=128 L=2 in_norm=True out_norm=True alphas=[0.1]: resgru_auxiliary_epoch5.pt model stream/highway H=128 L=2 (torch-module vs float64-ref max|d| 1.55e-15)
+  m1 w=0.5 stream/highway H=192 L=2 in_norm=True out_norm=True alphas=[0.1]: epoch005.pt model stream/highway H=192 L=2 (torch-module vs float64-ref max|d| 1.22e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py 09ca4f603e96bdb3fc96d5aa3072e3a1
+md5 gru_engine.c 22641ad175d98a178181bed87dcc8f3a
+md5 weights.npz d8b8d9f0ecde41f43635423af7d06042
+md5 model_fallback.onnx 4016c38e9fc008ae3cf1fcabdb0867b4
+[15:22:13] wrote D:\wnn_connectome_starterpack\next\runs\ensemble_ens_e5_m1_fp16_20261026_152212\candidate_c.zip (2622495 bytes)
+[15:22:13] package {'zip': 'D:\\wnn_connectome_starterpack\\next\\runs\\ensemble_ens_e5_m1_fp16_20261026_152212\\candidate_c.zip', 'zip_bytes': 2622495, 'out_dir': 'D:\\wnn_connectome_starterpack\\next\\runs\\ensemble_ens_e5_m1_fp16_20261026_152212\\candidate_c', 'members': 2, 'fp16': True, 'weights': [0.5, 0.5], 'bank': [[0.1, 0]], 'fallback_members': 1, 'md5': {'solution.py': '09ca4f603e96bdb3fc96d5aa3072e3a1', 'gru_engine.c': '22641ad175d98a178181bed87dcc8f3a', 'weights.npz': 'd8b8d9f0ecde41f43635423af7d06042', 'model_fallback.onnx': '4016c38e9fc008ae3cf1fcabdb0867b4'}, 'packager': 'engine2 (next/engine2/e2_package.py)', 'calibration': 'none'}
+[15:22:30] group 1: engine c max|C ensemble - torch weighted member mean| = 2.17e-04
+[15:22:32] group 6: engine c max|C ensemble - torch weighted member mean| = 2.43e-04

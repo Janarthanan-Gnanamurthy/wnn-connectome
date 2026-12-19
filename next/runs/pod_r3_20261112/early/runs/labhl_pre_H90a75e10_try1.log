@@ -1,0 +1,18 @@
+[20:33:07] run dir /root/wnn_connectome_starterpack/next/runs/HL_H90a75e10_s42_20261112_203306 device cuda params 2,648,984 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'hl_bins': 90, 'hl_vmin': -2.25, 'hl_vmax': 2.25} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'hl_weight': 1.0, 'hl_sigma': 0.75, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0, 'lambda_move_seq': 0.0, 'lambda_dir': 0.0, 'dir_tau': 0.35, 'dir_min_move': 1.2}
+[20:33:10] label check: WARNING 10607 (sequence, producer) pairs with unknown provenance (train labels)
+[20:33:10] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (2.8s)
+[20:33:10] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=2,648,984 loaded_state=False
+[20:33:11] soft targets: yt = 0.75*clip(y) + 0.25*clip(L), L = train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+/root/wnn_connectome_starterpack/next/softlabels.py:898: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[20:34:25] epoch 1/10 batch 20/166 loss 4.41756 (level 4.28700 corr 0.6556) lr 1.40e-04 3.75s/batch gpu 4.75GB rss 5.83GB
+[20:35:37] epoch 1/10 batch 40/166 loss 4.08117 (level 3.96896 corr 0.6052) lr 2.84e-04 3.65s/batch gpu 4.75GB rss 5.85GB
+[20:36:48] epoch 1/10 batch 60/166 loss 3.90723 (level 3.80483 corr 0.5697) lr 4.29e-04 3.63s/batch gpu 4.75GB rss 5.83GB
+[20:37:57] epoch 1/10 batch 80/166 loss 3.79883 (level 3.70188 corr 0.5493) lr 5.74e-04 3.59s/batch gpu 4.75GB rss 5.83GB
+[20:39:10] epoch 1/10 batch 100/166 loss 3.71802 (level 3.62464 corr 0.5361) lr 6.00e-04 3.60s/batch gpu 4.75GB rss 5.83GB
+[20:40:54] epoch 1/10 batch 120/166 loss 3.66082 (level 3.57015 corr 0.5255) lr 5.99e-04 3.86s/batch gpu 4.75GB rss 5.84GB
+[20:42:59] epoch 1/10 batch 140/166 loss 3.61642 (level 3.52769 corr 0.5178) lr 5.98e-04 4.20s/batch gpu 4.75GB rss 5.83GB
+[20:44:38] epoch 1/10 batch 160/166 loss 3.58040 (level 3.49308 corr 0.5126) lr 5.97e-04 4.30s/batch gpu 4.75GB rss 5.84GB
+[20:44:59] epoch 1/10 batch 166/166 loss 3.57238 (level 3.48550 corr 0.5106) lr 5.96e-04 4.27s/batch gpu 4.75GB rss 3.98GB
+[20:45:17] epoch 1 eval (256 seqs, EMA): WP 0.669491 (t0 0.653741 t1 0.685241)

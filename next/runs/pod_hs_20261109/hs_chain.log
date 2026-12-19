@@ -1,0 +1,28 @@
+[2026-11-08 22:27:41] hs chain start (lanes: HS1:2:256:3:512 HS2:3:256:3:384): python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-08 22:42:41] installing pyarrow psutil
+[2026-11-08 22:42:44] inputs ready
+[2026-11-08 22:42:44] START unit_tests (try 1)
+[2026-11-08 22:42:46] END unit_tests exit=0
+[2026-11-08 22:42:46] UNIT_TESTS_OK
+[2026-11-08 22:42:46] START smoke_pre_HS1 (try 1)
+[2026-11-08 22:43:01] END smoke_pre_HS1 exit=0
+[2026-11-08 22:43:01] START smoke_ft_HS1 (try 1)
+[2026-11-08 22:43:14] END smoke_ft_HS1 exit=0
+[2026-11-08 22:43:14] SMOKE_OK_HS1
+[2026-11-08 22:43:14] START smoke_pre_HS2 (try 1)
+[2026-11-08 22:43:28] END smoke_pre_HS2 exit=0
+[2026-11-08 22:43:28] START smoke_ft_HS2 (try 1)
+[2026-11-08 22:43:42] END smoke_ft_HS2 exit=0
+[2026-11-08 22:43:42] SMOKE_OK_HS2
+[2026-11-08 22:43:42] START pre_HS1 (try 1)
+[2026-11-08 22:44:42] START pre_HS2 (try 1)
+[2026-11-09 00:02:35] END pre_HS1 exit=0
+[2026-11-09 00:02:35] START ft_HS1 (try 1)
+[2026-11-09 00:06:45] END pre_HS2 exit=0
+[2026-11-09 00:06:45] START ft_HS2 (try 1)
+[2026-11-09 00:16:03] END ft_HS1 exit=0
+[2026-11-09 00:16:03] LANE_HS1_DONE
+[2026-11-09 00:18:56] END ft_HS2 exit=0
+[2026-11-09 00:18:56] LANE_HS2_DONE
+[2026-11-09 00:18:56] summary: 9 steps ok, 0 failed tries
+[2026-11-09 00:18:56] HS_DONE

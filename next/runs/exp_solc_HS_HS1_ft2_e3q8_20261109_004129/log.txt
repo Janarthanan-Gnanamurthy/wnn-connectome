@@ -1,0 +1,9 @@
+[00:41:29] ckpt runs\ftDHS_HS1_H_20261109_000236\checkpoints\epoch002.pt md5 5d61a2bb0586 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'highway', 'use_out_norm': True, 'slow_hidden': 512, 'slow_layers': 3}
+[00:41:30] member: ftDHS_HS1_H_20261109_000236 e2 model stream/highway H=256 L=2 two-speed slow 3x512 (torch-module vs float64-ref max|d| 1.11e-15)
+[00:41:38] engine2 fp16 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_HS_HS1_ft2_e3q8_20261109_004129\candidate_c2.zip (32.9 MB, intermediate)
+[00:41:51] parity group 1 (5.9% marker rows): fp16 C vs torch max|d| 2.62e-04 mean 3.63e-05
+[00:41:55] parity group 6 (10.3% marker rows): fp16 C vs torch max|d| 3.34e-04 mean 4.27e-05
+[00:41:55] WP on parity groups: torch 0.717511, fp16 C 0.717510 (diff -1.23e-06)
+[00:41:55] parity pass
+[00:41:56] zip members: solution.py 32494, gru_engine.c 33743, weights.npz 7945714, model_fallback.onnx 7949814, BUILD_INFO.txt 737
+[00:41:56] EXPORT_OK D:\wnn_connectome_starterpack\next\ready_zips\solc_HS_HS1_ft2_e3q8.zip (14.61 MB)

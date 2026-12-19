@@ -1,0 +1,46 @@
+[06:10:02] ckpt runs\ftDRA_W384_H_20261111_055616\checkpoints\epoch002.pt md5 4a499ab6aab1 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when runn
+[06:10:08] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_RA_W384_ft2_fp16_20261111_061002\candidate_c2.zip (15650366 bytes)
+[06:11:20] WP on parity groups: {'torch': 0.7207258727360886, 'onnx': 0.7207258388155738, 'c2_pkg': 0.72072534975133, 'ort_pkg': 0.7207258388155738}
+[06:11:20] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_RA_W384_ft2_fp16_20261111_061002
+2adc5f368d8c4c7d80095afd7249a9e3 *ready_zips/solc_RA_W384_ft2_fp16.zip
+-rw-r--r-- 1 janag 197609 15650366 Nov 11 06:11 ready_zips/solc_RA_W384_ft2_fp16.zip
+engine2 package
+members:
+  m0 w=1 stream/highway H=384 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=384 L=3 (torch-module vs float64-ref max|d| 1.11e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+zip members: solution.py 29181, gru_engine.c 31833, weights.npz 7445244, model_fallback.onnx 14823863, BUILD_INFO.txt 470
+engine: c
+rows 320000 in 69s (215.4 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 4.72e-02, mean 3.61e-05, rows > 0.01: 5 of 318416
+WP on 16 H seqs: zip 0.558144 vs torch 0.558146 (diff -0.000002)
+VALZIP PASS
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_W256L3_ft2_fp16.zip                            97.5 us/row (reps 98, 97, 98, 98, 97) | x1.00 vs reference | projected 38.8 min (x1.0) .. 48.5 min (x1.25 margin)
+  solc_RA_W384_ft2_fp16.zip                          210.1 us/row (reps 211, 210, 210, 209, 210) | x2.15 vs reference | projected 83.6 min (x1.0) .. 104.5 min (x1.25 margin)
+PACKAGE_DONE ready_zips/solc_RA_W384_ft2_fp16.zip
+wrote ready_zips\solc_RA_W384_ft2_e3q4wr.zip (15657403 bytes) from solc_RA_W384_ft2_fp16.zip
+== e3q4wr valzip (16 H seqs, DataPoint path)
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_mqzc1bci: OK err=2.36e-03 isa=47 i8_layout=1 q4=6 child=True
+zip members: solution.py 39122, gru_engine.c 50587, weights.npz 7445244, model_fallback.onnx 14823863, BUILD_INFO.txt 647
+engine: c
+rows 320000 in 30s (93.8 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 2.09e-01, mean 1.41e-02, rows > 0.01: 211800 of 318416
+WP on 16 H seqs: zip 0.559378 vs torch 0.558146 (diff +0.001232)
+VALZIP FAIL
+== e3q4wr engine on all 256 H seqs
+engine c variant native-i8 wfmt 2 self-test err 2.36e-03 (build 3s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_pg1a0ser: OK err=2.36e-03 isa=47 i8_layout=1 q4=6 child=True
+i8: WP 0.679830 vs torch 0.679919 (diff -0.000089) on 256 H seqs | |engine - torch| on required rows: mean 1.38e-02, p99 6.16e-02, max 2.90e-01, rows > 0.05: 203781
+wrote ready_zips\solc_RA_W384_ft2_e3q4wrg.zip (15657412 bytes) from solc_RA_W384_ft2_fp16.zip
+== e3q4wrg valzip (16 H seqs, DataPoint path)
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_me49hy0b: OK err=2.30e-03 isa=47 i8_layout=1 q4=14 child=True
+zip members: solution.py 39127, gru_engine.c 50587, weights.npz 7445244, model_fallback.onnx 14823863, BUILD_INFO.txt 652
+engine: c
+rows 320000 in 27s (83.4 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 2.25e-01, mean 1.49e-02, rows > 0.01: 225707 of 318416
+WP on 16 H seqs: zip 0.559245 vs torch 0.558146 (diff +0.001099)
+VALZIP FAIL
+== e3q4wrg engine on all 256 H seqs
+engine c variant native-i8 wfmt 2 self-test err 2.30e-03 (build 2s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_qosqn05m: OK err=2.30e-03 isa=47 i8_layout=1 q4=14 child=True
+i8: WP 0.679808 vs torch 0.679919 (diff -0.000111) on 256 H seqs | |engine - torch| on required rows: mean 1.47e-02, p99 6.41e-02, max 2.98e-01, rows > 0.05: 241997

@@ -1,0 +1,9 @@
+{
+ "zip": "runs\\pkgtest_K2.zip",
+ "engine": "c",
+ "group": 1,
+ "rows": 1500,
+ "max_abs_pkg_vs_torch": 7.748603820800781e-07,
+ "zip_md5": "538704023556250b95b28a4dcff1957c",
+ "zip_bytes": 3683561
+}

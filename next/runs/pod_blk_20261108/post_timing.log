@@ -1,0 +1,8 @@
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+solc_BLK_RS384_ft2_e3i8.zip: engine c
+solc_BLK_LG384_ft2_e3i8.zip: engine c
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                        126.3 us/row (reps 126, 125, 127, 126, 126) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.2 min (x1.25 margin)
+  solc_BLK_RS384_ft2_e3i8.zip                        134.9 us/row (reps 135, 135, 132, 134, 135) | x1.07 vs reference | projected 45.4 min (x1.0) .. 56.8 min (x1.25 margin)
+  solc_BLK_LG384_ft2_e3i8.zip                        158.1 us/row (reps 158, 158, 159, 158, 158) | x1.25 vs reference | projected 53.2 min (x1.0) .. 66.6 min (x1.25 margin)

@@ -1,0 +1,9 @@
+[23:49:11] ckpt runs\smoke_ftDHS_HS1_H_20261108_221148\checkpoints\epoch001.pt md5 21ff242aced4 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'highway', 'use_out_norm': True, 'slow_hidden': 512, 'slow_layers': 3}
+[23:49:12] member: smoke_ftDHS_HS1_H_20261108_221148 e1 model stream/highway H=256 L=2 two-speed slow 3x512 (torch-module vs float64-ref max|d| 4.16e-16)
+[23:49:20] engine2 fp16 package: D:\wnn_connectome_starterpack\next\runs\exp_DRYRUN_HS1_smoke_20261108_234911\candidate_c2.zip (31.9 MB, intermediate)
+[23:49:33] parity group 1 (5.9% marker rows): fp16 C vs torch max|d| 1.17e-04 mean 3.71e-05
+[23:49:37] parity group 6 (10.3% marker rows): fp16 C vs torch max|d| 1.59e-04 mean 2.89e-05
+[23:49:37] WP on parity groups: torch 0.303065, fp16 C 0.303060 (diff -5.50e-06)
+[23:49:37] parity pass
+[23:49:38] zip members: solution.py 32494, gru_engine.c 33743, weights.npz 7945738, model_fallback.onnx 7949814, BUILD_INFO.txt 743
+[23:49:38] EXPORT_OK C:\Users\janag\AppData\Local\Temp\claude\8b04305891a6bd71\b073e63e-b889-470a-ae91-e69085291d85\scratchpad\dryrun\DRYRUN_HS1_smoke.zip (15.80 MB)

@@ -1,0 +1,10 @@
+{
+  "n_items": 15911,
+  "n_eval": 256,
+  "n_scanned": 15911,
+  "n_errors": 0,
+  "unknown_provenance_warnings": 47733,
+  "seconds": 2.0,
+  "labels": "train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy; trainswap: 0.5*trainSWAP_causal_mean.npy + 0.5*trainSWAP_la.npy",
+  "first_errors": []
+}

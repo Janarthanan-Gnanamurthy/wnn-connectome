@@ -1,0 +1,91 @@
+# Competition submission solution: Inference-Optimized MDN + Direct Highway ResGRU.
+# Pruned dead auxiliary outputs, in-place streaming buffers, and zero Python post-processing overhead.
+from pathlib import Path
+import os
+import numpy as np
+import onnxruntime as ort
+
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
+
+EMA_ALPHA = 0.100000
+
+
+class PredictionModel:
+    __slots__ = (
+        "session", "_run", "current_seq_ix", "previous_step",
+        "hidden_0", "hidden_1", "prev_x", "ema_x",
+        "stream_buf", "b0", "b1", "b2", "ort_inputs"
+    )
+
+    def __init__(self):
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = 1
+        options.inter_op_num_threads = 1
+        options.execution_mode = ort.ExecutionMode.ORT_SEQUENTIAL
+        options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+        if hasattr(options, "use_per_session_threads"):
+            options.use_per_session_threads = True
+        options.add_session_config_entry("session.intra_op.allow_spinning", "0")
+        options.add_session_config_entry("session.inter_op.allow_spinning", "0")
+
+        model_path = Path(__file__).resolve().parent / "model.onnx"
+        self.session = ort.InferenceSession(
+            str(model_path), sess_options=options, providers=["CPUExecutionProvider"]
+        )
+        self._run = self.session.run
+        self.current_seq_ix = None
+        self.previous_step = None
+        self.hidden_0 = np.zeros((1, 96), dtype=np.float32)
+        self.hidden_1 = np.zeros((1, 96), dtype=np.float32)
+        self.prev_x = np.zeros((112,), dtype=np.float32)
+        self.ema_x = np.zeros((112,), dtype=np.float32)
+        self.stream_buf = np.zeros((1, 336), dtype=np.float32)
+        self.b0 = self.stream_buf[0, :112]
+        self.b1 = self.stream_buf[0, 112:224]
+        self.b2 = self.stream_buf[0, 224:336]
+        self.ort_inputs = {
+            "stream_features": self.stream_buf,
+            "hidden_0": self.hidden_0,
+            "hidden_1": self.hidden_1,
+        }
+
+    def predict(self, data_point):
+        seq_ix = int(data_point.seq_ix)
+        step = int(data_point.step_in_seq)
+        state = np.asarray(data_point.state, dtype=np.float32)
+        if state.shape != (112,) or not np.isfinite(state).all():
+            raise ValueError("expected 112 finite float32 features")
+
+        if self.current_seq_ix != seq_ix:
+            if step != 0:
+                raise ValueError("a new sequence must start at step zero")
+            self.current_seq_ix = seq_ix
+            self.previous_step = None
+            self.hidden_0.fill(0.0)
+            self.hidden_1.fill(0.0)
+            np.copyto(self.prev_x, state)
+            np.copyto(self.ema_x, state)
+        else:
+            if self.previous_step is not None and step != self.previous_step + 1:
+                raise ValueError("rows must arrive in sequence order")
+            self.ema_x += EMA_ALPHA * (state - self.ema_x)
+
+        self.previous_step = step
+
+        # In-place stream features expansion: [x, dx, dev]
+        self.b0[:] = state
+        np.subtract(state, self.prev_x, out=self.b1)
+        np.subtract(state, self.ema_x, out=self.b2)
+        self.prev_x[:] = state
+
+        self.ort_inputs["hidden_0"] = self.hidden_0
+        self.ort_inputs["hidden_1"] = self.hidden_1
+        prediction, self.hidden_0, self.hidden_1 = self._run(None, self.ort_inputs)
+
+        if not data_point.need_prediction:
+            return None
+
+        return prediction[0]

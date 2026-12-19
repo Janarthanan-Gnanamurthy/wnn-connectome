@@ -1,0 +1,12 @@
+[2026-11-04 01:37:05] ROUND5 chain start: GPUS=0 ARMS=QT03 SEEDS=42 python=3.12.3 2.12.0+cu130
+[2026-11-04 01:37:05] dataset ready
+[2026-11-04 01:37:05] trainC labels present
+[2026-11-04 01:37:05] START T_QT03 (gpu 0, try 1)
+[2026-11-04 01:59:28] END T_QT03 exit=0
+[2026-11-04 01:59:28] START labels_QT03 (gpu 0, try 1)
+[2026-11-04 01:59:29] END labels_QT03 exit=1
+[2026-11-04 02:00:29] START labels_QT03 (gpu 0, try 2)
+[2026-11-04 02:00:30] END labels_QT03 exit=1
+[2026-11-04 02:01:30] ARM QT03: labels FAILED
+[2026-11-04 02:01:30] summary: 1 steps ok, 2 failed tries
+[2026-11-04 02:01:30] TEACH_DONE

@@ -1,0 +1,14 @@
+engine: c native-i8
+  32/256 1.1 min (101.6 us/row)
+  64/256 2.2 min (101.2 us/row)
+  96/256 3.2 min (101.2 us/row)
+  128/256 4.3 min (101.2 us/row)
+  160/256 5.4 min (101.2 us/row)
+  192/256 6.5 min (101.3 us/row)
+  224/256 7.6 min (101.2 us/row)
+  256/256 8.6 min (101.3 us/row)
+warm-up non-None: 0; non-finite required rows: 0
+H all: torch 0.680338 | zip raw (int8) 0.680362 | zip corrected 0.683178 (+0.002816)
+H non-fine: raw 0.605719 | corrected 0.607670 (+0.001951)
+correction zip vs offline (rows away from the +-2 clip, n=458,885): max|diff| t0 7.44e-08, t1 7.40e-08
+_i1 cost: 0.77 us/row

@@ -1,0 +1,7 @@
+[02:37:23] PHASE_C_START
+[02:37:23] START LA50
+[03:13:34] local chain: controller replaced (pod takes D256, D256jy, D2, hybrid); waiting for LA50
+[03:22:54] push_la50: waiting for LA50 to finish (D3 moved to the pod)
+[03:25:10] END LA50 (done); uploading runs/LA50e2e_s45_20261027_023725 to the pod
+ok
+[03:25:13] push_la50: upload exit=0 (LA50_READY set on the pod)

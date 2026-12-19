@@ -1,0 +1,4 @@
+[20:44:37] run dir /root/wnn_connectome_starterpack/next/runs/ftHLsat_H90_H_20261112_204436  device cuda
+[20:44:37] init /root/wnn_connectome_starterpack/next/runs/HL_H90_s42_20261112_194440/checkpoints/epoch007.pt md5 0b795d54d8ce format next weights ema epoch 7 stored best_val_wp 0.6751045649503906 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'hl_bins': 90, 'hl_vmin': -2.25, 'hl_vmax': 2.25}
+[20:44:37] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[20:44:37] base cache for comparison: None

@@ -1,0 +1,21 @@
+sanity: CPU inference of parent A (twin u=0.1 e2) vs its saved GPU predictions, 8 seqs: max|diff| 7.45e-06 rms 6.38e-07
+rms diff rows>=99: parents A vs B 0.05759 | weight soup vs prediction average 0.00394 | soup vs A 0.02912 | soup vs B 0.02901
+pred corr: soup~predavg 0.999983  A~B 0.995572
+
+absolute WP on H (256):
+LB-best pod e2 (u=0.1)         scored: all 0.68034 NF 0.60570 coarse 0.44350 unch 0.71127 | unscored: all 0.49395 NF 0.44244 coarse 0.21891 unch 0.50152 | allrows: all 0.52221 NF 0.46583 coarse 0.28359 unch 0.53304
+twin e2 (u=0.1) = parent A     scored: all 0.68011 NF 0.60535 coarse 0.44284 unch 0.71091 | unscored: all 0.49395 NF 0.44239 coarse 0.21896 unch 0.50145 | allrows: all 0.52217 NF 0.46573 coarse 0.28342 unch 0.53292
+U1 e2 (u=1.0) = parent B       scored: all 0.67895 NF 0.60467 coarse 0.44268 unch 0.70928 | unscored: all 0.49601 NF 0.44538 coarse 0.23267 unch 0.50323 | allrows: all 0.52367 NF 0.46814 coarse 0.29219 unch 0.53408
+prediction average A,B         scored: all 0.67990 NF 0.60555 coarse 0.44368 unch 0.71042 | unscored: all 0.49546 NF 0.44449 coarse 0.22698 unch 0.50280 | allrows: all 0.52338 NF 0.46752 coarse 0.28887 unch 0.53393
+WEIGHT SOUP A,B (CPU fp32)     scored: all 0.67995 NF 0.60562 coarse 0.44377 unch 0.71055 | unscored: all 0.49533 NF 0.44433 coarse 0.22678 unch 0.50268 | allrows: all 0.52328 NF 0.46740 coarse 0.28876 unch 0.53387
+
+delta vs LB-best pod e2, and vs the laptop twin (same machine as the parents); 95% CI bootstrap over seqs, P(>0):
+U1 e2 (u=1.0)            vs pod  | scored: -0.00139 [-0.0038,+0.0009] P0.13 NF -0.00103 co -0.00082 unch -0.00199 | unscored: +0.00206 [+0.0004,+0.0038] P1.00 NF +0.00294 co +0.01376 unch +0.00171 | allrows: +0.00146 [-0.0001,+0.0030] P0.97 NF +0.00231 co +0.00860 unch +0.00104
+U1 e2 (u=1.0)            vs twin | scored: -0.00116 [-0.0034,+0.0012] P0.17 NF -0.00069 co -0.00016 unch -0.00163 | unscored: +0.00206 [+0.0004,+0.0038] P0.99 NF +0.00299 co +0.01370 unch +0.00178 | allrows: +0.00150 [+0.0000,+0.0031] P0.98 NF +0.00241 co +0.00877 unch +0.00116
+prediction average A,B   vs pod  | scored: -0.00044 [-0.0017,+0.0009] P0.26 NF -0.00015 co +0.00019 unch -0.00085 | unscored: +0.00151 [+0.0007,+0.0024] P1.00 NF +0.00205 co +0.00807 unch +0.00128 | allrows: +0.00117 [+0.0004,+0.0020] P1.00 NF +0.00170 co +0.00528 unch +0.00089
+prediction average A,B   vs twin | scored: -0.00021 [-0.0013,+0.0009] P0.38 NF +0.00020 co +0.00085 unch -0.00049 | unscored: +0.00151 [+0.0007,+0.0024] P1.00 NF +0.00210 co +0.00802 unch +0.00135 | allrows: +0.00121 [+0.0005,+0.0020] P1.00 NF +0.00179 co +0.00545 unch +0.00101
+WEIGHT SOUP A,B          vs pod  | scored: -0.00039 [-0.0016,+0.0009] P0.27 NF -0.00008 co +0.00027 unch -0.00072 | unscored: +0.00138 [+0.0005,+0.0022] P1.00 NF +0.00189 co +0.00788 unch +0.00117 | allrows: +0.00107 [+0.0003,+0.0019] P0.99 NF +0.00157 co +0.00517 unch +0.00082
+WEIGHT SOUP A,B          vs twin | scored: -0.00016 [-0.0013,+0.0010] P0.40 NF +0.00026 co +0.00093 unch -0.00036 | unscored: +0.00138 [+0.0006,+0.0023] P1.00 NF +0.00194 co +0.00782 unch +0.00123 | allrows: +0.00111 [+0.0003,+0.0019] P1.00 NF +0.00167 co +0.00534 unch +0.00094
+soup vs pod, scored: drop-best-3 -0.00096; share of seqs with positive influence 52%; per class c0 -0.00118 c1 -0.00028 c2 -0.00020 c3 +0.00027
+soup vs pod, unscored: drop-best-3 +0.00094; share of seqs with positive influence 44%; per class c0 +0.00037 c1 +0.00090 c2 +0.00073 c3 +0.00788
+soup vs pod, allrows: drop-best-3 +0.00070; share of seqs with positive influence 46%; per class c0 -0.00000 c1 +0.00070 c2 +0.00065 c3 +0.00517

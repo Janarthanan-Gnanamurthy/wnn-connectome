@@ -1,0 +1,27 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\janag\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 448, in _job_hybrid
+    LPall = np.load(OUT / f"logp_{tag}_c{c}.npy", mmap_mode="r")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\wnn_connectome_starterpack\venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 451, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\wnn_connectome_starterpack\\next\\runs\\stair_20261104\\logp_AUX_hlgauss_c0.npy'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 535, in <module>
+    main()
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 322, in main
+    {"posteriors": cmd_posteriors, "gated": cmd_gated, "holdmean": cmd_holdmean, "decode": cmd_decode}[a.cmd](a)
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 512, in cmd_decode
+    for c, f, pos, dec, kap in pool.imap_unordered(_job_hybrid, jobs):
+  File "C:\Users\janag\AppData\Local\Programs\Python\Python311\Lib\multiprocessing\pool.py", line 873, in next
+    raise value
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\wnn_connectome_starterpack\\next\\runs\\stair_20261104\\logp_AUX_hlgauss_c0.npy'

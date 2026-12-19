@@ -1,0 +1,107 @@
+[01:22:57] loaded L3H320_big2: ema weights, 2,637,414 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:57] loaded L4H256_big2: ema weights, 2,243,558 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 4, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L4H256_old: ema weights, 2,243,558 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 4, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H256_old: ema weights, 1,716,966 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L2H256_old: ema weights, 1,190,374 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L2H256_ctrl_l40s: ema weights, 1,190,374 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H256_e12: ema weights, 1,716,966 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H320_TD97: ema weights, 2,637,414 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H320_TDMIX: ema weights, 2,637,414 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H352_lab_b128: ema weights, 3,171,366 params, {'raw_input_dim': 112, 'hidden_dim': 352, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:22:58] loaded L3H384_plain_TD97: ema weights, 2,866,278 params, {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'plain', 'use_out_norm': True}
+[01:22:59] loaded L3H384_resscale01: ema weights, 2,869,734 params, {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'resscale', 'use_out_norm': True}
+[01:22:59] loaded L3H384_resscale1: ema weights, 2,869,734 params, {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'resscale', 'use_out_norm': True}
+[01:22:59] loaded L3H384_lrgate: ema weights, 3,090,918 params, {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'lrgate', 'use_out_norm': True}
+[01:22:59] loaded L3H384_lrgate_do2: ema weights, 3,090,918 params, {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'lrgate', 'use_out_norm': True}
+[01:22:59] loaded HS1_twospeed: ema weights, 7,898,598 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'highway', 'use_out_norm': True, 'slow_hidden': 512, 'slow_layers': 3}
+[01:23:00] loaded HS2_twospeed: ema weights, 5,568,486 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'highway', 'use_out_norm': True, 'slow_hidden': 384, 'slow_layers': 3}
+[01:23:00] loaded L2H320_LA50: ema weights, 1,815,334 params, {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:23:00] loaded L2H256_LA50: ema weights, 1,190,374 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:23:00] loaded L2H256_LA100: ema weights, 1,190,374 params, {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[01:23:01] 20 models, 1873 valid sequences, batch 32, device cuda
+[01:23:49]   32/1873 seqs, 48s elapsed, ETA 2738s
+[01:24:33]   64/1873 seqs, 92s elapsed, ETA 2603s
+[01:25:17]   96/1873 seqs, 136s elapsed, ETA 2524s
+[01:26:00]   128/1873 seqs, 179s elapsed, ETA 2437s
+[01:26:43]   160/1873 seqs, 222s elapsed, ETA 2375s
+[01:27:26]   192/1873 seqs, 265s elapsed, ETA 2322s
+[01:28:13]   224/1873 seqs, 312s elapsed, ETA 2294s
+[01:29:00]   256/1873 seqs, 358s elapsed, ETA 2264s
+[01:29:46]   288/1873 seqs, 404s elapsed, ETA 2226s
+[01:30:32]   320/1873 seqs, 451s elapsed, ETA 2188s
+[01:31:19]   352/1873 seqs, 498s elapsed, ETA 2152s
+[01:32:07]   384/1873 seqs, 545s elapsed, ETA 2115s
+[01:32:53]   416/1873 seqs, 592s elapsed, ETA 2073s
+[01:33:36]   448/1873 seqs, 635s elapsed, ETA 2020s
+[01:34:21]   480/1873 seqs, 680s elapsed, ETA 1973s
+[01:35:05]   512/1873 seqs, 724s elapsed, ETA 1924s
+[01:35:50]   544/1873 seqs, 769s elapsed, ETA 1878s
+[01:36:35]   576/1873 seqs, 814s elapsed, ETA 1833s
+[01:37:19]   608/1873 seqs, 858s elapsed, ETA 1786s
+[01:38:04]   640/1873 seqs, 903s elapsed, ETA 1740s
+[01:38:49]   672/1873 seqs, 948s elapsed, ETA 1694s
+[01:39:34]   704/1873 seqs, 993s elapsed, ETA 1648s
+[01:40:19]   736/1873 seqs, 1038s elapsed, ETA 1603s
+[01:41:05]   768/1873 seqs, 1084s elapsed, ETA 1559s
+[01:41:51]   800/1873 seqs, 1130s elapsed, ETA 1515s
+[01:42:38]   832/1873 seqs, 1176s elapsed, ETA 1472s
+[01:43:25]   864/1873 seqs, 1224s elapsed, ETA 1429s
+[01:44:12]   896/1873 seqs, 1270s elapsed, ETA 1385s
+[01:44:58]   928/1873 seqs, 1317s elapsed, ETA 1341s
+[01:45:44]   960/1873 seqs, 1363s elapsed, ETA 1296s
+[01:46:29]   992/1873 seqs, 1408s elapsed, ETA 1250s
+[01:47:14]   1024/1873 seqs, 1452s elapsed, ETA 1204s
+[01:47:59]   1056/1873 seqs, 1498s elapsed, ETA 1159s
+[01:48:41]   1088/1873 seqs, 1540s elapsed, ETA 1111s
+[01:49:25]   1120/1873 seqs, 1584s elapsed, ETA 1065s
+[01:50:13]   1152/1873 seqs, 1631s elapsed, ETA 1021s
+[01:51:00]   1184/1873 seqs, 1679s elapsed, ETA 977s
+[01:51:46]   1216/1873 seqs, 1725s elapsed, ETA 932s
+[01:52:31]   1248/1873 seqs, 1770s elapsed, ETA 886s
+[01:53:17]   1280/1873 seqs, 1816s elapsed, ETA 841s
+[01:54:04]   1312/1873 seqs, 1862s elapsed, ETA 796s
+[01:54:50]   1344/1873 seqs, 1909s elapsed, ETA 751s
+[01:55:37]   1376/1873 seqs, 1956s elapsed, ETA 706s
+[01:56:24]   1408/1873 seqs, 2003s elapsed, ETA 662s
+[01:57:12]   1440/1873 seqs, 2051s elapsed, ETA 617s
+[01:57:57]   1472/1873 seqs, 2096s elapsed, ETA 571s
+[01:58:44]   1504/1873 seqs, 2143s elapsed, ETA 526s
+[01:59:30]   1536/1873 seqs, 2189s elapsed, ETA 480s
+[02:00:17]   1568/1873 seqs, 2236s elapsed, ETA 435s
+[02:01:03]   1600/1873 seqs, 2282s elapsed, ETA 389s
+[02:01:50]   1632/1873 seqs, 2329s elapsed, ETA 344s
+[02:02:38]   1664/1873 seqs, 2377s elapsed, ETA 299s
+[02:03:26]   1696/1873 seqs, 2425s elapsed, ETA 253s
+[02:04:12]   1728/1873 seqs, 2471s elapsed, ETA 207s
+[02:04:59]   1760/1873 seqs, 2518s elapsed, ETA 162s
+[02:05:46]   1792/1873 seqs, 2565s elapsed, ETA 116s
+[02:06:33]   1824/1873 seqs, 2612s elapsed, ETA 70s
+[02:07:21]   1856/1873 seqs, 2660s elapsed, ETA 24s
+[02:08:04]   1873/1873 seqs, 2702s elapsed, ETA 0s
+[02:08:09] # All-valid pretrain evaluation (1873 sequences, EMA weights, chunk 1000)
+
+Reference: L3H320_big2. Paired bootstrap d = tag - ref (1000 resamples over sequences).
+
+| tag | params | all | NON-FINE | fine | u241 | u469 | coarse | H all | H non-fine | R non-fine | d non-fine vs ref [CI] | d all vs ref | note |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|
+| L3H320_big2 | 2.64M | 0.6903 | **0.6043** | 0.8018 | 0.7761 | 0.7354 | 0.4432 | 0.6766 | 0.6011 | 0.6048 | ref | ref | LB-best pretrain (ft -> 0.66505; pre-only 0.66195) |
+| HS2_twospeed | 5.57M | 0.6902 | **0.6039** | 0.8024 | 0.7756 | 0.7349 | 0.4425 | 0.6776 | 0.6002 | 0.6045 | -0.0004 [-0.0011,+0.0004] P>0 0.18 | -0.0000 [-0.0007,+0.0007] P>0 0.45 | two-speed 3x256 + slow 3x384 (ft -> 0.66419) |
+| L3H352_lab_b128 | 3.17M | 0.6901 | **0.6039** | 0.8020 | 0.7761 | 0.7351 | 0.4422 | 0.6774 | 0.6003 | 0.6044 | -0.0004 [-0.0011,+0.0003] P>0 0.12 | -0.0002 [-0.0007,+0.0005] P>0 0.28 | 3x352 batch 128 (ft -> 0.66453) |
+| L4H256_big2 | 2.24M | 0.6901 | **0.6039** | 0.8019 | 0.7755 | 0.7349 | 0.4426 | 0.6769 | 0.6004 | 0.6044 | -0.0004 [-0.0013,+0.0004] P>0 0.18 | -0.0002 [-0.0007,+0.0004] P>0 0.24 | 4x256 Big2 labels (ft -> 0.66439) |
+| HS1_twospeed | 7.90M | 0.6901 | **0.6035** | 0.8027 | 0.7755 | 0.7352 | 0.4416 | 0.6789 | 0.6004 | 0.6039 | -0.0008 [-0.0016,+0.0000] P>0 0.03 | -0.0002 [-0.0010,+0.0008] P>0 0.31 | two-speed 2x256 + slow 3x512 |
+| L3H384_lrgate_do2 | 3.09M | 0.6898 | **0.6034** | 0.8020 | 0.7757 | 0.7349 | 0.4416 | 0.6767 | 0.5994 | 0.6040 | -0.0009 [-0.0018,-0.0001] P>0 0.02 | -0.0005 [-0.0011,+0.0002] P>0 0.07 | 3x384 low-rank gate, dropout 0.2 |
+| L3H384_lrgate | 3.09M | 0.6896 | **0.6034** | 0.8015 | 0.7759 | 0.7351 | 0.4412 | 0.6749 | 0.5985 | 0.6041 | -0.0009 [-0.0018,-0.0001] P>0 0.02 | -0.0006 [-0.0012,-0.0001] P>0 0.01 | 3x384 low-rank gate |
+| L3H320_TDMIX | 2.64M | 0.6897 | **0.6033** | 0.8017 | 0.7752 | 0.7350 | 0.4418 | 0.6769 | 0.6001 | 0.6038 | -0.0010 [-0.0016,-0.0003] P>0 0.00 | -0.0006 [-0.0010,-0.0001] P>0 0.01 | 3x320 0.5 LA + 0.5 TD97 (not uploaded) |
+| L3H384_resscale1 | 2.87M | 0.6894 | **0.6031** | 0.8014 | 0.7753 | 0.7347 | 0.4409 | 0.6765 | 0.6002 | 0.6035 | -0.0012 [-0.0022,-0.0004] P>0 0.01 | -0.0008 [-0.0014,-0.0002] P>0 0.00 | 3x384 resscale init 1.0 (ft -> 0.66425) |
+| L3H384_resscale01 | 2.87M | 0.6893 | **0.6030** | 0.8009 | 0.7749 | 0.7347 | 0.4409 | 0.6758 | 0.5998 | 0.6035 | -0.0013 [-0.0021,-0.0004] P>0 0.00 | -0.0010 [-0.0015,-0.0005] P>0 0.00 | 3x384 resscale init 0.1 |
+| L3H256_e12 | 1.72M | 0.6891 | **0.6027** | 0.8008 | 0.7741 | 0.7339 | 0.4410 | 0.6761 | 0.5987 | 0.6033 | -0.0016 [-0.0025,-0.0006] P>0 0.00 | -0.0012 [-0.0019,-0.0004] P>0 0.00 | 3x256 12-epoch pretrain (ft -> 0.66194) |
+| L3H320_TD97 | 2.64M | 0.6892 | **0.6027** | 0.8013 | 0.7740 | 0.7349 | 0.4414 | 0.6774 | 0.6002 | 0.6030 | -0.0016 [-0.0024,-0.0007] P>0 0.00 | -0.0010 [-0.0017,-0.0003] P>0 0.01 | 3x320 TD97 look-ahead labels (ft -> 0.66453) |
+| L3H256_old | 1.72M | 0.6891 | **0.6026** | 0.8010 | 0.7741 | 0.7341 | 0.4408 | 0.6768 | 0.5992 | 0.6031 | -0.0017 [-0.0025,-0.0009] P>0 0.00 | -0.0012 [-0.0018,-0.0005] P>0 0.00 | 3x256 old labels (ft -> 0.66366) |
+| L4H256_old | 2.24M | 0.6889 | **0.6022** | 0.8011 | 0.7740 | 0.7341 | 0.4400 | 0.6767 | 0.5988 | 0.6027 | -0.0021 [-0.0028,-0.0014] P>0 0.00 | -0.0014 [-0.0020,-0.0007] P>0 0.00 | 4x256 old labels (ft -> 0.66435 / int8 0.66431) |
+| L3H384_plain_TD97 | 2.87M | 0.6887 | **0.6022** | 0.8004 | 0.7733 | 0.7337 | 0.4409 | 0.6760 | 0.5989 | 0.6027 | -0.0021 [-0.0030,-0.0012] P>0 0.00 | -0.0016 [-0.0022,-0.0009] P>0 0.00 | 3x384 plain blocks + TD97 |
+| L2H320_LA50 | 1.82M | 0.6884 | **0.6016** | 0.8007 | 0.7736 | 0.7351 | 0.4386 | 0.6766 | 0.5990 | 0.6019 | -0.0028 [-0.0039,-0.0017] P>0 0.00 | -0.0019 [-0.0027,-0.0010] P>0 0.00 | 2x320 LA50 labels |
+| L2H256_old | 1.19M | 0.6883 | **0.6015** | 0.8005 | 0.7735 | 0.7338 | 0.4388 | 0.6760 | 0.5979 | 0.6020 | -0.0028 [-0.0035,-0.0020] P>0 0.00 | -0.0020 [-0.0026,-0.0012] P>0 0.00 | 2x256 (ft -> 0.66235) |
+| L2H256_ctrl_l40s | 1.19M | 0.6883 | **0.6015** | 0.8005 | 0.7735 | 0.7338 | 0.4388 | 0.6760 | 0.5979 | 0.6020 | -0.0028 [-0.0035,-0.0020] P>0 0.00 | -0.0020 [-0.0026,-0.0012] P>0 0.00 | 2x256 same recipe, other GPU (noise pair) |
+| L2H256_LA50 | 1.19M | 0.6877 | **0.6006** | 0.8003 | 0.7731 | 0.7342 | 0.4371 | 0.6756 | 0.5976 | 0.6011 | -0.0037 [-0.0047,-0.0026] P>0 0.00 | -0.0026 [-0.0034,-0.0016] P>0 0.00 | 2x256 LA50 labels |
+| L2H256_LA100 | 1.19M | 0.6869 | **0.5998** | 0.7995 | 0.7723 | 0.7333 | 0.4360 | 0.6734 | 0.5952 | 0.6005 | -0.0045 [-0.0060,-0.0033] P>0 0.00 | -0.0033 [-0.0043,-0.0024] P>0 0.00 | 2x256 LA100 labels |
+[02:08:09] ALLVALID_DONE

@@ -1,0 +1,60 @@
+{
+ "format": "softlabels-v1",
+ "kind": "valid",
+ "n": 1873,
+ "shape": [
+  1873,
+  20000,
+  2
+ ],
+ "dtype": "float16",
+ "output": "la",
+ "coverage": "validLA_LAe2e_done.npy",
+ "producers": [
+  {
+   "role": "la",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\epoch005.pt",
+   "md5": "5db7fa472bfd",
+   "weights": "raw",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "teacher_path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\teacher_epoch005.pt",
+   "teacher_md5": "6df067dd17c4",
+   "teacher_arch": {
+    "hidden": 128,
+    "in_dim": 224,
+    "C": 64,
+    "K": 25,
+    "head_dim": 64,
+    "dilations": [
+     1,
+     2,
+     4,
+     8,
+     9
+    ],
+    "gamma": 1.0,
+    "reader_off": false
+   },
+   "teacher_epoch": 5,
+   "trained_on_valid": [],
+   "id": "la",
+   "key": "la:5db7fa472bfd:raw:6df067dd17c4"
+  }
+ ],
+ "group_producers": "all",
+ "cross_fitted": null,
+ "manifest": "validLA_LAe2e_manifest.json",
+ "note": "cross-fitting is judged per sequence from producers[].trained_on_valid"
+}

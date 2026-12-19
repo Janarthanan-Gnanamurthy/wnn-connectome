@@ -1,0 +1,22 @@
+[00:41:29] ckpt runs\ftDHS_HS1_H_20261109_000236\checkpoints\epoch002.pt md5 5d61a2bb0586 weights ema arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'ema_alphas': None, 'block': 'highway', 'use_out_norm': True, 'slow_hidden': 512, 'slow_layers': 3}
+[00:41:30] member: ftDHS_HS1_H_20261109_000236 e2 model stream/highway H=256 L=2 two-speed slow 3x512 (torch-module vs float64-ref max|d| 1.11e-15)
+[00:41:38] engine2 fp16 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_HS_HS1_ft2_e3q8_20261109_004129\candidate_c2.zip (32.9 MB, intermediate)
+[00:41:51] parity group 1 (5.9% marker rows): fp16 C vs torch max|d| 2.62e-04 mean 3.63e-05
+[00:41:55] parity group 6 (10.3% marker rows): fp16 C vs torch max|d| 3.34e-04 mean 4.27e-05
+[00:41:55] WP on parity groups: torch 0.717511, fp16 C 0.717510 (diff -1.23e-06)
+[00:41:55] parity pass
+18 matrices int8-stored; weights.npz 7.9 MB, model_fallback.onnx 7.9 MB
+wrote D:\wnn_connectome_starterpack\next\ready_zips\solc_HS_HS1_ft2_e3q8.zip (14614717 bytes) from candidate_c2.zip
+[00:41:56] zip members: solution.py 32494, gru_engine.c 33743, weights.npz 7945714, model_fallback.onnx 7949814, BUILD_INFO.txt 737
+[00:41:56] EXPORT_OK D:\wnn_connectome_starterpack\next\ready_zips\solc_HS_HS1_ft2_e3q8.zip (14.61 MB)
+== int8 valzip (16 H seqs, DataPoint path)
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_yceyg38e: OK err=9.69e-04 isa=15 child=True
+zip members: solution.py 32494, gru_engine.c 33743, weights.npz 7945714, model_fallback.onnx 7949814, BUILD_INFO.txt 737
+engine: c
+rows 320000 in 27s (84.3 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 9.47e-02, mean 2.31e-03, rows > 0.01: 3365 of 318416
+WP on 16 H seqs: zip 0.556429 vs torch 0.556592 (diff -0.000163)
+VALZIP FAIL
+== int8 engine on all 256 H seqs
+engine c variant native-i8 wfmt 2 self-test err 9.69e-04 (build 2s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_kn4w20wu: OK err=9.69e-04 isa=15 child=True
+i8: WP 0.681347 vs torch 0.681430 (diff -0.000083) on 256 H seqs | |engine - torch| on required rows: mean 2.35e-03, p99 9.02e-03, max 1.67e-01, rows > 0.05: 427

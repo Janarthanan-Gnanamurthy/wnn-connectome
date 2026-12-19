@@ -1,0 +1,33 @@
+[2026-11-08 09:58:21] td chain start (lanes: TD97:labels/trainTD_l97_la.npy TDMIX:labels/trainLATD_mix_la.npy): python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-08 10:06:21] installing pyarrow psutil
+[2026-11-08 10:06:24] inputs ready
+[2026-11-08 10:06:24] START smoke_pre (try 1)
+[2026-11-08 10:06:47] END smoke_pre exit=0
+[2026-11-08 10:06:47] START smoke_ft (try 1)
+[2026-11-08 10:07:04] END smoke_ft exit=0
+[2026-11-08 10:07:04] SMOKE_OK
+[2026-11-08 10:07:04] START pre_TD97 (try 1)
+[2026-11-08 10:08:04] START pre_TDMIX (try 1)
+[2026-11-08 10:14:57] W384P lane start (3x384 plain blocks, LB-best labels)
+[2026-11-08 10:15:42] START smoke_pre_W384P (try 1)
+[2026-11-08 10:16:25] W384T lane start (3x384 plain blocks, TD97 look-ahead labels; user: wider model WITH TD)
+[2026-11-08 10:16:25] START smoke_pre_W384T (try 1)
+[2026-11-08 10:17:00] END smoke_pre_W384T exit=0
+[2026-11-08 10:17:00] START smoke_ft_W384T (try 1)
+[2026-11-08 10:17:33] END smoke_ft_W384T exit=0
+[2026-11-08 10:17:33] SMOKE_OK_W384T
+[2026-11-08 10:17:33] START pre_W384T (try 1)
+[2026-11-08 11:05:34] END pre_TD97 exit=0
+[2026-11-08 11:05:34] START ft_TD97 (try 1)
+[2026-11-08 11:07:56] END pre_TDMIX exit=0
+[2026-11-08 11:07:56] START ft_TDMIX (try 1)
+[2026-11-08 11:17:02] END pre_W384T exit=0
+[2026-11-08 11:17:02] START ft_W384T (try 1)
+[2026-11-08 11:18:56] END ft_TD97 exit=0
+[2026-11-08 11:18:56] LANE_TD97_DONE
+[2026-11-08 11:20:35] END ft_TDMIX exit=0
+[2026-11-08 11:20:35] LANE_TDMIX_DONE
+[2026-11-08 11:20:35] summary: 9 steps ok, 0 failed tries
+[2026-11-08 11:20:35] TD_DONE
+[2026-11-08 11:25:10] END ft_W384T exit=0
+[2026-11-08 11:25:10] LANE_W384T_DONE

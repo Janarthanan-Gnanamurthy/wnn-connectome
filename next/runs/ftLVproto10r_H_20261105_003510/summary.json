@@ -1,0 +1,125 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 17.9,
+      "n_eval": 256,
+      "wp": 0.6791740401376052,
+      "t0": 0.6648085150378095,
+      "t1": 0.693539565237401,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.642981157933964,
+        "level": 0.9775669695992096,
+        "corr": 0.3736652533213299,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 129.7,
+      "batches": 51,
+      "global_step": 1020,
+      "lr": 2.8255312972556033e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6815784185760412,
+      "t0": 0.6684239036438995,
+      "t1": 0.6947329335081828,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.6380677957160796,
+        "level": 0.9767452250800882,
+        "corr": 0.3719274910349471,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 100.2,
+      "batches": 51,
+      "global_step": 2040,
+      "lr": 2.1320576956191582e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 17.6,
+      "n_eval": 256,
+      "wp": 0.6824911815400577,
+      "t0": 0.6695935452140026,
+      "t1": 0.6953888178661128,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.6317393758717706,
+        "level": 0.9744985402799118,
+        "corr": 0.3722259032960032,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 50.8,
+      "batches": 51,
+      "global_step": 3060,
+      "lr": 1.1905630335520437e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 4,
+      "weights": "ema",
+      "eval_seconds": 5.3,
+      "n_eval": 256,
+      "wp": 0.6815226441557474,
+      "t0": 0.6687794903278593,
+      "t1": 0.6942657979836354,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.6259266368314322,
+        "level": 0.9694508034224602,
+        "corr": 0.3682684303790917,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 135.2,
+      "batches": 51,
+      "global_step": 4080,
+      "lr": 3.985411678775361e-06,
+      "dry_run": false
+    },
+    {
+      "epoch": 5,
+      "weights": "ema",
+      "eval_seconds": 13.3,
+      "n_eval": 256,
+      "wp": 0.6816179946553453,
+      "t0": 0.6688577656575769,
+      "t1": 0.6943782236531139,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 2.619882437762092,
+        "level": 0.9651856137549174,
+        "corr": 0.3678690845475477,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 108.4,
+      "batches": 51,
+      "global_step": 5100,
+      "lr": 9.000275288172518e-07,
+      "dry_run": false
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "7b6afc0a58cbcb83",
+    "end_digest": "805e799dc08917b8"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\ftLVproto10r_H_20261105_003510"
+}

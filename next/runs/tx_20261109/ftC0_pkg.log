@@ -1,0 +1,32 @@
+[23:26:03] ckpt runs\ftTX_C0_H_20261109_232346\checkpoints\epoch002.pt md5 86f889125aa5 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn(
+[23:26:04] ONNX: 104 nodes, ops {'Add': 20, 'Clip': 1, 'Concat': 2, 'Constant': 20, 'Div': 6, 'Erf': 2, 'GRU': 2, 'MatMul': 7, 'Mul': 13, 'Pow': 4, 'ReduceMean': 8, 'Sigmoid': 3, 'Sqrt': 4, 'Squeeze': 2, 'Sub': 6, 'Transpose': 4}
+[23:26:05] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_TXC0_h128_ft2_fp16_20261109_232603\candidate_c2.zip (1371006 bytes)
+[23:26:27] group 1: {'group': 1, 'onnx_seconds': 2.1, 'onnx_vs_torch': 1.296401023864746e-06, 'c2_pkg_seconds': 13.4, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.00036989152431488037, 'c2_pkg_vs_torch': 0.0003701150417327881, 'ort_pkg_vs_onnx': 0.0}
+[23:26:33] group 6: {'group': 6, 'onnx_seconds': 2.0, 'onnx_vs_torch': 1.430511474609375e-06, 'c2_pkg_seconds': 1.9, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.00042176246643066406, 'c2_pkg_vs_torch': 0.0004227757453918457, 'ort_pkg_vs_onnx': 0.0}
+[23:26:33] WP on parity groups: {'torch': 0.7063680811461913, 'onnx': 0.7063680817473801, 'c2_pkg': 0.7063682369754403, 'ort_pkg': 0.7063680817473801}
+[23:26:33] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_TXC0_h128_ft2_fp16_20261109_232603
+== valzip ep2
+zip members: solution.py 29181, gru_engine.c 31833, weights.npz 649770, model_fallback.onnx 1270822, BUILD_INFO.txt 470
+engine: c
+rows 320000 in 8s (25.0 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 6.47e-03, mean 7.16e-05, rows > 0.01: 0 of 318416
+WP on 16 H seqs: zip 0.547806 vs torch 0.547817 (diff -0.000011)
+VALZIP PASS
+[23:26:53] ckpt runs\ftTX_C0_H_20261109_232346\checkpoints\epoch003.pt md5 fb56f96f79c1 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn(
+[23:26:54] ONNX: 104 nodes, ops {'Add': 20, 'Clip': 1, 'Concat': 2, 'Constant': 20, 'Div': 6, 'Erf': 2, 'GRU': 2, 'MatMul': 7, 'Mul': 13, 'Pow': 4, 'ReduceMean': 8, 'Sigmoid': 3, 'Sqrt': 4, 'Squeeze': 2, 'Sub': 6, 'Transpose': 4}
+[23:26:55] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_TXC0_h128_ft3_fp16_20261109_232653\candidate_c2.zip (1370903 bytes)
+[23:27:04] group 1: {'group': 1, 'onnx_seconds': 2.1, 'onnx_vs_torch': 1.3113021850585938e-06, 'c2_pkg_seconds': 1.9, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.0003243386745452881, 'c2_pkg_vs_torch': 0.00032454729080200195, 'ort_pkg_vs_onnx': 0.0}
+[23:27:11] group 6: {'group': 6, 'onnx_seconds': 2.0, 'onnx_vs_torch': 1.430511474609375e-06, 'c2_pkg_seconds': 2.0, 'c2_engine': 'c', 'c2_pkg_vs_onnx': 0.0003636777400970459, 'c2_pkg_vs_torch': 0.0003635138273239136, 'ort_pkg_vs_onnx': 0.0}
+[23:27:11] WP on parity groups: {'torch': 0.7064054482954194, 'onnx': 0.7064054547250654, 'c2_pkg': 0.7064027460220828, 'ort_pkg': 0.7064054547250654}
+[23:27:11] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_TXC0_h128_ft3_fp16_20261109_232653
+== valzip ep3
+zip members: solution.py 29181, gru_engine.c 31833, weights.npz 649770, model_fallback.onnx 1270822, BUILD_INFO.txt 470
+engine: c
+rows 320000 in 8s (25.3 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 1.22e-02, mean 5.14e-05, rows > 0.01: 1 of 318416
+WP on 16 H seqs: zip 0.545794 vs torch 0.545787 (diff +0.000007)
+VALZIP PASS

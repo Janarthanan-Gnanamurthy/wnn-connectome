@@ -1,0 +1,20 @@
+model {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} (ema weights)
+quantised matrices: ['input_proj.weight', 'blocks.0.highway_gate.weight', 'blocks.1.highway_gate.weight', 'blocks.2.highway_gate.weight', 'head_direct.0.weight']
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\nn\modules\rnn.py:1393: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\cudnn\RNN.cpp:1412.)
+  result = _VF.gru(
+fp32 (torch reference)   all 0.68034  non-fine 0.60570  coarse 0.44350  fine 0.78147  (26.6s)
+int8 col                 all 0.68035  non-fine 0.60571  coarse 0.44351  fine 0.78149  d_all +0.00001 CI[-0.0000,+0.0001]  d_nonfine +0.00001  (25.8s)
+int4 col                 all 0.67933  non-fine 0.60383  coarse 0.44089  fine 0.78173  d_all -0.00101 CI[-0.0025,+0.0007]  d_nonfine -0.00187  (25.1s)
+int4 g128                all 0.67997  non-fine 0.60557  coarse 0.44327  fine 0.78049  d_all -0.00036 CI[-0.0015,+0.0006]  d_nonfine -0.00013  (24.5s)
+int4 g64                 all 0.67991  non-fine 0.60532  coarse 0.44310  fine 0.78093  d_all -0.00042 CI[-0.0010,+0.0001]  d_nonfine -0.00038  (24.9s)
+int4 g32                 all 0.68033  non-fine 0.60583  coarse 0.44401  fine 0.78146  d_all -0.00001 CI[-0.0003,+0.0003]  d_nonfine +0.00013  (25.5s)
+int4 g16                 all 0.68016  non-fine 0.60564  coarse 0.44350  fine 0.78131  d_all -0.00018 CI[-0.0006,+0.0002]  d_nonfine -0.00006  (25.1s)
+int5 g64                 all 0.68022  non-fine 0.60566  coarse 0.44354  fine 0.78102  d_all -0.00011 CI[-0.0004,+0.0001]  d_nonfine -0.00003  (24.9s)
+int3 g32                 all 0.67866  non-fine 0.60393  coarse 0.44067  fine 0.77999  d_all -0.00168 CI[-0.0029,-0.0004]  d_nonfine -0.00177  (25.1s)
+int4 g64, IP int8        all 0.68033  non-fine 0.60580  coarse 0.44363  fine 0.78113  d_all -0.00001 CI[-0.0002,+0.0002]  d_nonfine +0.00010  (25.0s)
+int4 g64, IP+HD int8     all 0.68033  non-fine 0.60573  coarse 0.44356  fine 0.78139  d_all -0.00001 CI[-0.0002,+0.0001]  d_nonfine +0.00003  (25.1s)
+int4 g64, IP+G int8      all 0.68035  non-fine 0.60578  coarse 0.44359  fine 0.78123  d_all +0.00001 CI[-0.0001,+0.0001]  d_nonfine +0.00009  (25.6s)
+int4 g64 on IH+HH only, rest int8 all 0.68035  non-fine 0.60571  coarse 0.44351  fine 0.78149  d_all +0.00001 CI[-0.0000,+0.0001]  d_nonfine +0.00001  (26.0s)
+int4 g32 on IH+HH only, rest int8 all 0.68035  non-fine 0.60571  coarse 0.44351  fine 0.78149  d_all +0.00001 CI[-0.0000,+0.0001]  d_nonfine +0.00001  (25.7s)
+int4 g64 on HH only, rest int8 all 0.68035  non-fine 0.60571  coarse 0.44351  fine 0.78149  d_all +0.00001 CI[-0.0000,+0.0001]  d_nonfine +0.00001  (26.1s)
+INT4_PROBE_DONE

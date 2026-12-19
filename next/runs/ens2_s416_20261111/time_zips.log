@@ -1,0 +1,15 @@
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+solc_BT_L3H320_ft2_e3q4wr.zip: engine c
+solc_HS_HS2_ft2_e3q8.zip: engine c
+solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip: engine c
+s416ens_e3q8q4wrg.zip: engine c
+s416ens_e3q8q4wrg_vp.zip: engine c
+timing rows: valid group 1, a6 marker rows 4.1%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                        226.9 us/row (reps 235, 231, 227, 96, 99) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.1 min (x1.25 margin)
+  solc_BT_L3H320_ft2_e3q4wr.zip                      122.3 us/row (reps 124, 122, 124, 55, 55) | x0.54 vs reference | projected 22.9 min (x1.0) .. 28.6 min (x1.25 margin)
+  solc_HS_HS2_ft2_e3q8.zip                           147.1 us/row (reps 147, 157, 154, 68, 67) | x0.65 vs reference | projected 27.5 min (x1.0) .. 34.4 min (x1.25 margin)
+  solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip               206.7 us/row (reps 216, 218, 207, 89, 87) | x0.91 vs reference | projected 38.7 min (x1.0) .. 48.4 min (x1.25 margin)
+  s416ens_e3q8q4wrg.zip                              388.6 us/row (reps 413, 408, 389, 262, 171) | x1.71 vs reference | projected 72.8 min (x1.0) .. 91.0 min (x1.25 margin)
+  s416ens_e3q8q4wrg_vp.zip                           313.1 us/row (reps 307, 321, 313, 322, 134) | x1.38 vs reference | projected 58.6 min (x1.0) .. 73.3 min (x1.25 margin)

@@ -1,0 +1,7 @@
+FINE-TUNED: look-ahead label only (w_la 1.0): ftTX_W1_H vs control ftTX_C0_H on held-out H
+  e1: arm 0.67257 (non-fine 0.59428) control 0.67331 (non-fine 0.59510)
+      total -0.0007 | NON-FINE -0.0008 CI [-0.0020, +0.0005] P>0 0.10, drop-best-3 -0.0014, helped 53% | fine/u241/u469/coarse -0.0007 -0.0014 -0.0009 -0.0008
+  e2: arm 0.67379 (non-fine 0.59584) control 0.67463 (non-fine 0.59638)
+      total -0.0008 | NON-FINE -0.0005 CI [-0.0017, +0.0007] P>0 0.21, drop-best-3 -0.0011, helped 53% | fine/u241/u469/coarse -0.0016 -0.0013 -0.0005 -0.0004
+  e3: arm 0.67432 (non-fine 0.59664) control 0.67557 (non-fine 0.59749)
+      total -0.0012 | NON-FINE -0.0008 CI [-0.0023, +0.0005] P>0 0.13, drop-best-3 -0.0014, helped 57% | fine/u241/u469/coarse -0.0023 -0.0011 -0.0005 -0.0011

@@ -1,0 +1,9 @@
+[18:12:54] START I0P_i0only
+[18:24:57] END I0P_i0only exit=0
+[18:24:57] START I0P_ctrl
+[18:35:23] END I0P_ctrl exit=0
+[18:19:46] epoch 1 eval (256 seqs, EMA): WP 0.656720 (t0 0.640357 t1 0.673083)
+[18:24:56] epoch 2 eval (256 seqs, EMA): WP 0.658626 (t0 0.641502 t1 0.675750)
+[18:30:13] epoch 1 eval (256 seqs, EMA): WP 0.668485 (t0 0.653064 t1 0.683905)
+[18:35:22] epoch 2 eval (256 seqs, EMA): WP 0.670679 (t0 0.654922 t1 0.686435)
+[18:35:23] I0P_DONE

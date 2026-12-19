@@ -1,0 +1,28 @@
+
+=== LB-best 3x320 fine-tuned e2 (u=0.1): scored WP 0.68034; unscored-row WP 0.49395
+  fine   t0: mean|y| scored 0.732 unscored 0.583; tilted-mean curves: weighted mean abs diff 0.1278 (spread of scored curve 0.975); scored = 0.953*unscored -0.089; model vs scored curve: mean abs diff 0.1491
+  fine   t1: mean|y| scored 0.716 unscored 0.564; tilted-mean curves: weighted mean abs diff 0.0885 (spread of scored curve 1.075); scored = 0.950*unscored -0.051; model vs scored curve: mean abs diff 0.0824
+  u241   t0: mean|y| scored 0.722 unscored 0.596; tilted-mean curves: weighted mean abs diff 0.0518 (spread of scored curve 0.967); scored = 0.976*unscored -0.024; model vs scored curve: mean abs diff 0.0702
+  u241   t1: mean|y| scored 0.709 unscored 0.596; tilted-mean curves: weighted mean abs diff 0.0869 (spread of scored curve 0.989); scored = 0.970*unscored -0.074; model vs scored curve: mean abs diff 0.0947
+  u469   t0: mean|y| scored 0.795 unscored 0.692; tilted-mean curves: weighted mean abs diff 0.0564 (spread of scored curve 0.871); scored = 0.962*unscored -0.033; model vs scored curve: mean abs diff 0.0700
+  u469   t1: mean|y| scored 0.658 unscored 0.676; tilted-mean curves: weighted mean abs diff 0.0917 (spread of scored curve 0.938); scored = 0.943*unscored -0.082; model vs scored curve: mean abs diff 0.1028
+  coarse t0: mean|y| scored 0.630 unscored 0.563; tilted-mean curves: weighted mean abs diff 0.1420 (spread of scored curve 0.594); scored = 1.197*unscored +0.201; model vs scored curve: mean abs diff 0.1172
+  coarse t1: mean|y| scored 0.703 unscored 0.567; tilted-mean curves: weighted mean abs diff 0.1032 (spread of scored curve 0.534); scored = 1.097*unscored +0.062; model vs scored curve: mean abs diff 0.0750
+  in-sample recalibration to the SCORED tilted mean (4 classes x 2 targets x 40 bins): +0.00380
+  recalibration to the UNSCORED tilted mean, scored on scored rows:                     -0.00494
+     fine: scored-recal +0.00574  unscored-recal -0.00324;     u241: scored-recal +0.00053  unscored-recal -0.00110;     u469: scored-recal +0.00166  unscored-recal -0.00151;     coarse: scored-recal +0.00416  unscored-recal -0.00787;
+pretrain oof files: ['ema_epoch07_pred.npy']
+
+=== its pretrain e7 (never saw valid, all rows weighted): scored WP 0.67662; unscored-row WP 0.48894
+  fine   t0: mean|y| scored 0.732 unscored 0.583; tilted-mean curves: weighted mean abs diff 0.1169 (spread of scored curve 0.969); scored = 0.970*unscored -0.082; model vs scored curve: mean abs diff 0.1364
+  fine   t1: mean|y| scored 0.716 unscored 0.564; tilted-mean curves: weighted mean abs diff 0.0861 (spread of scored curve 1.072); scored = 0.970*unscored -0.045; model vs scored curve: mean abs diff 0.0674
+  u241   t0: mean|y| scored 0.722 unscored 0.596; tilted-mean curves: weighted mean abs diff 0.0596 (spread of scored curve 0.964); scored = 0.969*unscored -0.024; model vs scored curve: mean abs diff 0.0668
+  u241   t1: mean|y| scored 0.709 unscored 0.596; tilted-mean curves: weighted mean abs diff 0.0920 (spread of scored curve 0.984); scored = 0.980*unscored -0.071; model vs scored curve: mean abs diff 0.0977
+  u469   t0: mean|y| scored 0.795 unscored 0.692; tilted-mean curves: weighted mean abs diff 0.0561 (spread of scored curve 0.868); scored = 0.971*unscored -0.019; model vs scored curve: mean abs diff 0.0969
+  u469   t1: mean|y| scored 0.658 unscored 0.676; tilted-mean curves: weighted mean abs diff 0.1028 (spread of scored curve 0.932); scored = 0.933*unscored -0.107; model vs scored curve: mean abs diff 0.1908
+  coarse t0: mean|y| scored 0.630 unscored 0.563; tilted-mean curves: weighted mean abs diff 0.1092 (spread of scored curve 0.592); scored = 0.958*unscored -0.030; model vs scored curve: mean abs diff 0.0775
+  coarse t1: mean|y| scored 0.703 unscored 0.567; tilted-mean curves: weighted mean abs diff 0.1153 (spread of scored curve 0.525); scored = 1.029*unscored +0.033; model vs scored curve: mean abs diff 0.1003
+  in-sample recalibration to the SCORED tilted mean (4 classes x 2 targets x 40 bins): +0.00472
+  recalibration to the UNSCORED tilted mean, scored on scored rows:                     -0.00272
+     fine: scored-recal +0.00536  unscored-recal -0.00195;     u241: scored-recal +0.00201  unscored-recal +0.00000;     u469: scored-recal +0.00229  unscored-recal -0.00007;     coarse: scored-recal +0.00584  unscored-recal -0.01022;
+u=1.0 candidates: ['D:\\wnn_connectome_starterpack\\next\\runs\\ftU1_L3H320_H_20261110_021203\\oof\\ema_epoch02_pred.npy', 'D:\\wnn_connectome_starterpack\\next\\runs\\ftU1_L3H320_H_20261110_021203\\oof\\ema_epoch02_pred.npy']

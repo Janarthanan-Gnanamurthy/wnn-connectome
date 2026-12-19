@@ -1,0 +1,4 @@
+a6 min over H seqs: min -5.199337 max -5.199337
+clipped-y change rows vs a6 marker: TP 856019 FP 2308 FN 0  precision 0.9973 recall 1.0000
+raw-y change rows recall 1.0000
+worst seqs (g, n_chg, n_mark, n_both): [(493, 5556, 5658, 5556), (93, 4544, 4628, 4544), (1125, 4993, 5063, 4993), (88, 4401, 4459, 4401), (1220, 2982, 3039, 2982)]

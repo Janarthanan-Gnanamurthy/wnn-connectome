@@ -1,0 +1,112 @@
+batch-Pearson objective: {"entry": "pre", "decay": 0.95, "anchor": 0.1, "lam": 1.0, "keep_mse": 0.0} | output loss = 1.0 x (1 - pooled weighted Pearson) + 0.1 x anchor (no MSE, no per-chunk Pearson)
+[17:49:53] run dir D:\wnn_connectome_starterpack\next\runs\PB43_20261107_174952 device cuda params 333,670 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[17:49:55] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.9s)
+[17:49:57] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=333,670 loaded_state=False
+[17:49:57] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[17:50:17] epoch 1/5 batch 20/332 loss 11.98718 (level 0.39273 corr 0.5767) lr 9.64e-05 1.00s/batch gpu 1.95GB rss 3.51GB
+[17:50:35] epoch 1/5 batch 40/332 loss 8.76192 (level 0.29447 corr 0.4188) lr 1.93e-04 0.95s/batch gpu 1.95GB rss 3.51GB
+[17:50:53] epoch 1/5 batch 60/332 loss 7.40162 (level 0.25167 corr 0.3526) lr 2.89e-04 0.94s/batch gpu 1.95GB rss 3.51GB
+[17:51:11] epoch 1/5 batch 80/332 loss 6.55894 (level 0.22637 corr 0.3120) lr 3.86e-04 0.93s/batch gpu 1.95GB rss 3.51GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.2795 t1 0.2880 | pred sd / anchor sd t0 1.003 t1 1.126 | mean offset (target sds) t0 +0.120 t1 +0.105
+[17:51:30] epoch 1/5 batch 100/332 loss 5.97428 (level 0.20761 corr 0.2838) lr 4.00e-04 0.92s/batch gpu 1.95GB rss 3.51GB
+[17:51:48] epoch 1/5 batch 120/332 loss 5.52941 (level 0.19418 corr 0.2625) lr 3.99e-04 0.92s/batch gpu 1.95GB rss 3.51GB
+[17:52:07] epoch 1/5 batch 140/332 loss 5.17704 (level 0.18249 corr 0.2456) lr 3.99e-04 0.92s/batch gpu 1.95GB rss 3.51GB
+[17:52:39] epoch 1/5 batch 160/332 loss 4.91121 (level 0.17388 corr 0.2329) lr 3.98e-04 1.01s/batch gpu 1.95GB rss 3.51GB
+[17:52:58] epoch 1/5 batch 180/332 loss 4.69259 (level 0.16678 corr 0.2224) lr 3.96e-04 1.00s/batch gpu 1.95GB rss 3.51GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1457 t1 0.1438 | pred sd / anchor sd t0 1.017 t1 1.017 | mean offset (target sds) t0 +0.019 t1 +0.021
+[17:53:16] epoch 1/5 batch 200/332 loss 4.52047 (level 0.16136 corr 0.2142) lr 3.95e-04 1.00s/batch gpu 1.95GB rss 3.51GB
+[17:53:34] epoch 1/5 batch 220/332 loss 4.36829 (level 0.15632 corr 0.2069) lr 3.93e-04 0.99s/batch gpu 1.95GB rss 3.51GB
+[17:53:52] epoch 1/5 batch 240/332 loss 4.23799 (level 0.15236 corr 0.2007) lr 3.91e-04 0.98s/batch gpu 1.95GB rss 3.51GB
+[17:54:11] epoch 1/5 batch 260/332 loss 4.13347 (level 0.14888 corr 0.1957) lr 3.88e-04 0.97s/batch gpu 1.95GB rss 3.51GB
+[17:54:29] epoch 1/5 batch 280/332 loss 4.02937 (level 0.14596 corr 0.1908) lr 3.85e-04 0.97s/batch gpu 1.95GB rss 3.51GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1325 t1 0.1315 | pred sd / anchor sd t0 1.008 t1 1.007 | mean offset (target sds) t0 +0.014 t1 +0.012
+[17:54:47] epoch 1/5 batch 300/332 loss 3.94698 (level 0.14326 corr 0.1868) lr 3.82e-04 0.97s/batch gpu 1.95GB rss 3.51GB
+[17:55:05] epoch 1/5 batch 320/332 loss 3.86856 (level 0.14090 corr 0.1831) lr 3.79e-04 0.96s/batch gpu 1.95GB rss 3.51GB
+[17:55:16] epoch 1/5 batch 332/332 loss 3.83058 (level 0.13939 corr 0.1810) lr 3.77e-04 0.96s/batch gpu 1.95GB rss 2.54GB
+[17:55:21] epoch 1 eval (256 seqs, EMA): WP 0.668112 (t0 0.651667 t1 0.684557) | vs base d=-0.00591 CI [-0.010888081396603817, -0.002022884954742583]
+[17:55:40] epoch 2/5 batch 20/332 loss 2.62794 (level 0.09973 corr 0.1259) lr 3.73e-04 0.93s/batch gpu 1.95GB rss 3.56GB
+[17:55:58] epoch 2/5 batch 40/332 loss 2.63967 (level 0.10121 corr 0.1256) lr 3.69e-04 0.92s/batch gpu 1.95GB rss 3.56GB
+[17:56:16] epoch 2/5 batch 60/332 loss 2.62591 (level 0.09983 corr 0.1244) lr 3.64e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1265 t1 0.1247 | pred sd / anchor sd t0 1.005 t1 1.004 | mean offset (target sds) t0 +0.012 t1 +0.010
+[17:56:34] epoch 2/5 batch 80/332 loss 2.65056 (level 0.09999 corr 0.1255) lr 3.60e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:56:52] epoch 2/5 batch 100/332 loss 2.65926 (level 0.09997 corr 0.1258) lr 3.55e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:57:10] epoch 2/5 batch 120/332 loss 2.66116 (level 0.10050 corr 0.1258) lr 3.50e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:57:28] epoch 2/5 batch 140/332 loss 2.64996 (level 0.10052 corr 0.1253) lr 3.45e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:57:46] epoch 2/5 batch 160/332 loss 2.63858 (level 0.10014 corr 0.1247) lr 3.39e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1254 t1 0.1227 | pred sd / anchor sd t0 1.004 t1 1.004 | mean offset (target sds) t0 +0.009 t1 +0.009
+[17:58:05] epoch 2/5 batch 180/332 loss 2.63508 (level 0.09998 corr 0.1246) lr 3.33e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:58:24] epoch 2/5 batch 200/332 loss 2.64124 (level 0.09984 corr 0.1248) lr 3.27e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:58:42] epoch 2/5 batch 220/332 loss 2.64838 (level 0.10019 corr 0.1251) lr 3.21e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:59:00] epoch 2/5 batch 240/332 loss 2.64663 (level 0.10036 corr 0.1250) lr 3.15e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:59:19] epoch 2/5 batch 260/332 loss 2.64186 (level 0.10008 corr 0.1248) lr 3.09e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1253 t1 0.1234 | pred sd / anchor sd t0 1.002 t1 1.002 | mean offset (target sds) t0 +0.008 t1 +0.007
+[17:59:37] epoch 2/5 batch 280/332 loss 2.63313 (level 0.09994 corr 0.1244) lr 3.02e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[17:59:55] epoch 2/5 batch 300/332 loss 2.62625 (level 0.10019 corr 0.1240) lr 2.95e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[18:00:13] epoch 2/5 batch 320/332 loss 2.62079 (level 0.10018 corr 0.1238) lr 2.88e-04 0.91s/batch gpu 1.95GB rss 3.56GB
+[18:00:24] epoch 2/5 batch 332/332 loss 2.62116 (level 0.10009 corr 0.1235) lr 2.84e-04 0.91s/batch gpu 1.95GB rss 2.59GB
+[18:00:30] epoch 2 eval (256 seqs, EMA): WP 0.670761 (t0 0.654380 t1 0.687141) | vs base d=-0.00326 CI [-0.007632207789342535, 0.0001273475549949498]
+[18:00:49] epoch 3/5 batch 20/332 loss 2.50897 (level 0.09888 corr 0.1200) lr 2.77e-04 0.95s/batch gpu 1.95GB rss 3.57GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1207 t1 0.1193 | pred sd / anchor sd t0 1.001 t1 1.001 | mean offset (target sds) t0 +0.006 t1 +0.006
+[18:01:07] epoch 3/5 batch 40/332 loss 2.52685 (level 0.09810 corr 0.1201) lr 2.70e-04 0.93s/batch gpu 1.95GB rss 3.57GB
+[18:01:25] epoch 3/5 batch 60/332 loss 2.54632 (level 0.09724 corr 0.1206) lr 2.62e-04 0.92s/batch gpu 1.95GB rss 3.57GB
+[18:01:43] epoch 3/5 batch 80/332 loss 2.52811 (level 0.09720 corr 0.1197) lr 2.55e-04 0.92s/batch gpu 1.95GB rss 3.57GB
+[18:02:01] epoch 3/5 batch 100/332 loss 2.53224 (level 0.09757 corr 0.1198) lr 2.47e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:02:19] epoch 3/5 batch 120/332 loss 2.52210 (level 0.09784 corr 0.1192) lr 2.40e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1189 t1 0.1180 | pred sd / anchor sd t0 1.001 t1 1.000 | mean offset (target sds) t0 +0.006 t1 +0.004
+[18:02:37] epoch 3/5 batch 140/332 loss 2.51685 (level 0.09771 corr 0.1190) lr 2.32e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:02:55] epoch 3/5 batch 160/332 loss 2.50853 (level 0.09751 corr 0.1185) lr 2.24e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:03:13] epoch 3/5 batch 180/332 loss 2.50744 (level 0.09720 corr 0.1184) lr 2.17e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:03:31] epoch 3/5 batch 200/332 loss 2.50776 (level 0.09686 corr 0.1184) lr 2.09e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:03:49] epoch 3/5 batch 220/332 loss 2.50444 (level 0.09672 corr 0.1183) lr 2.01e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1189 t1 0.1158 | pred sd / anchor sd t0 1.000 t1 1.000 | mean offset (target sds) t0 +0.005 t1 +0.005
+[18:04:08] epoch 3/5 batch 240/332 loss 2.50792 (level 0.09680 corr 0.1184) lr 1.94e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:04:27] epoch 3/5 batch 260/332 loss 2.50792 (level 0.09668 corr 0.1184) lr 1.86e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:04:45] epoch 3/5 batch 280/332 loss 2.50508 (level 0.09678 corr 0.1183) lr 1.78e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:05:03] epoch 3/5 batch 300/332 loss 2.51606 (level 0.09680 corr 0.1188) lr 1.71e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:05:22] epoch 3/5 batch 320/332 loss 2.51988 (level 0.09679 corr 0.1189) lr 1.63e-04 0.91s/batch gpu 1.95GB rss 3.57GB
+[18:05:32] epoch 3/5 batch 332/332 loss 2.52217 (level 0.09656 corr 0.1188) lr 1.59e-04 0.91s/batch gpu 1.95GB rss 2.59GB
+[18:05:38] epoch 3 eval (256 seqs, EMA): WP 0.671562 (t0 0.655084 t1 0.688040) | vs base d=-0.00246 CI [-0.006564735890756371, 0.0008113396589983553]
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1210 t1 0.1185 | pred sd / anchor sd t0 1.000 t1 1.000 | mean offset (target sds) t0 +0.005 t1 +0.006
+[18:05:56] epoch 4/5 batch 20/332 loss 2.39680 (level 0.09259 corr 0.1152) lr 1.51e-04 0.93s/batch gpu 1.96GB rss 3.57GB
+[18:06:15] epoch 4/5 batch 40/332 loss 2.41818 (level 0.09289 corr 0.1151) lr 1.44e-04 0.93s/batch gpu 1.96GB rss 3.57GB
+[18:06:33] epoch 4/5 batch 60/332 loss 2.47341 (level 0.09449 corr 0.1174) lr 1.36e-04 0.92s/batch gpu 1.96GB rss 3.43GB
+[18:06:52] epoch 4/5 batch 80/332 loss 2.47054 (level 0.09478 corr 0.1170) lr 1.29e-04 0.92s/batch gpu 1.96GB rss 3.43GB
+[18:07:10] epoch 4/5 batch 100/332 loss 2.46499 (level 0.09427 corr 0.1166) lr 1.22e-04 0.92s/batch gpu 1.96GB rss 3.43GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1178 t1 0.1153 | pred sd / anchor sd t0 1.000 t1 1.000 | mean offset (target sds) t0 +0.005 t1 +0.005
+[18:07:28] epoch 4/5 batch 120/332 loss 2.46444 (level 0.09421 corr 0.1166) lr 1.15e-04 0.92s/batch gpu 1.96GB rss 3.43GB
+[18:07:46] epoch 4/5 batch 140/332 loss 2.46831 (level 0.09403 corr 0.1167) lr 1.09e-04 0.91s/batch gpu 1.96GB rss 3.43GB
+[18:08:04] epoch 4/5 batch 160/332 loss 2.46922 (level 0.09451 corr 0.1167) lr 1.02e-04 0.91s/batch gpu 1.96GB rss 3.42GB
+[18:08:22] epoch 4/5 batch 180/332 loss 2.46937 (level 0.09458 corr 0.1168) lr 9.55e-05 0.91s/batch gpu 1.96GB rss 3.42GB
+[18:08:40] epoch 4/5 batch 200/332 loss 2.46032 (level 0.09431 corr 0.1163) lr 8.93e-05 0.91s/batch gpu 1.96GB rss 3.42GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1175 t1 0.1152 | pred sd / anchor sd t0 0.999 t1 0.999 | mean offset (target sds) t0 +0.005 t1 +0.004
+[18:08:58] epoch 4/5 batch 220/332 loss 2.46858 (level 0.09461 corr 0.1166) lr 8.32e-05 0.91s/batch gpu 1.96GB rss 3.42GB
+[18:09:16] epoch 4/5 batch 240/332 loss 2.46406 (level 0.09439 corr 0.1164) lr 7.73e-05 0.91s/batch gpu 1.96GB rss 3.42GB
+[18:09:34] epoch 4/5 batch 260/332 loss 2.46728 (level 0.09455 corr 0.1165) lr 7.16e-05 0.91s/batch gpu 1.96GB rss 3.41GB
+[18:09:53] epoch 4/5 batch 280/332 loss 2.46587 (level 0.09437 corr 0.1165) lr 6.62e-05 0.91s/batch gpu 1.96GB rss 3.41GB
+[18:10:12] epoch 4/5 batch 300/332 loss 2.46208 (level 0.09450 corr 0.1163) lr 6.09e-05 0.91s/batch gpu 1.96GB rss 3.41GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1178 t1 0.1149 | pred sd / anchor sd t0 0.999 t1 0.999 | mean offset (target sds) t0 +0.003 t1 +0.004
+[18:10:30] epoch 4/5 batch 320/332 loss 2.45908 (level 0.09457 corr 0.1161) lr 5.59e-05 0.91s/batch gpu 1.96GB rss 3.41GB
+[18:10:40] epoch 4/5 batch 332/332 loss 2.46005 (level 0.09465 corr 0.1160) lr 5.30e-05 0.91s/batch gpu 1.96GB rss 2.43GB
+[18:10:46] epoch 4 eval (256 seqs, EMA): WP 0.672107 (t0 0.655643 t1 0.688570) | vs base d=-0.00192 CI [-0.006336339616623735, 0.0015737459274465676]
+[18:11:05] epoch 5/5 batch 20/332 loss 2.35242 (level 0.09469 corr 0.1128) lr 4.84e-05 0.95s/batch gpu 1.96GB rss 3.40GB
+[18:11:23] epoch 5/5 batch 40/332 loss 2.42281 (level 0.09513 corr 0.1152) lr 4.40e-05 0.94s/batch gpu 1.96GB rss 3.40GB
+[18:11:41] epoch 5/5 batch 60/332 loss 2.44119 (level 0.09509 corr 0.1157) lr 3.99e-05 0.93s/batch gpu 1.96GB rss 3.40GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1150 t1 0.1135 | pred sd / anchor sd t0 0.999 t1 0.999 | mean offset (target sds) t0 +0.003 t1 +0.003
+[18:12:00] epoch 5/5 batch 80/332 loss 2.44121 (level 0.09501 corr 0.1156) lr 3.60e-05 0.92s/batch gpu 1.96GB rss 3.40GB
+[18:12:18] epoch 5/5 batch 100/332 loss 2.46301 (level 0.09525 corr 0.1165) lr 3.24e-05 0.92s/batch gpu 1.96GB rss 3.37GB
+[18:12:36] epoch 5/5 batch 120/332 loss 2.46699 (level 0.09518 corr 0.1166) lr 2.91e-05 0.92s/batch gpu 1.96GB rss 3.35GB
+[18:12:55] epoch 5/5 batch 140/332 loss 2.45488 (level 0.09521 corr 0.1161) lr 2.61e-05 0.92s/batch gpu 1.96GB rss 3.34GB
+[18:13:13] epoch 5/5 batch 160/332 loss 2.44478 (level 0.09471 corr 0.1156) lr 2.33e-05 0.92s/batch gpu 1.96GB rss 3.32GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1170 t1 0.1145 | pred sd / anchor sd t0 0.999 t1 0.999 | mean offset (target sds) t0 +0.003 t1 +0.004
+[18:13:31] epoch 5/5 batch 180/332 loss 2.44205 (level 0.09435 corr 0.1154) lr 2.09e-05 0.92s/batch gpu 1.96GB rss 3.32GB
+[18:13:49] epoch 5/5 batch 200/332 loss 2.42412 (level 0.09415 corr 0.1145) lr 1.87e-05 0.92s/batch gpu 1.96GB rss 3.31GB
+[18:14:07] epoch 5/5 batch 220/332 loss 2.41978 (level 0.09360 corr 0.1143) lr 1.69e-05 0.91s/batch gpu 1.96GB rss 3.31GB
+[18:14:25] epoch 5/5 batch 240/332 loss 2.42184 (level 0.09379 corr 0.1144) lr 1.53e-05 0.91s/batch gpu 1.96GB rss 3.31GB
+[18:14:43] epoch 5/5 batch 260/332 loss 2.42016 (level 0.09357 corr 0.1143) lr 1.40e-05 0.91s/batch gpu 1.96GB rss 3.31GB
+  batch-Pearson (last 2000 chunks): 1 - pooled rho t0 0.1134 t1 0.1111 | pred sd / anchor sd t0 0.998 t1 0.999 | mean offset (target sds) t0 +0.003 t1 +0.004
+[18:15:01] epoch 5/5 batch 280/332 loss 2.42472 (level 0.09339 corr 0.1145) lr 1.31e-05 0.91s/batch gpu 1.96GB rss 3.31GB
+[18:15:19] epoch 5/5 batch 300/332 loss 2.42568 (level 0.09353 corr 0.1145) lr 1.24e-05 0.91s/batch gpu 1.96GB rss 3.30GB
+[18:15:36] epoch 5/5 batch 320/332 loss 2.42793 (level 0.09348 corr 0.1146) lr 1.21e-05 0.91s/batch gpu 1.96GB rss 3.28GB
+[18:15:47] epoch 5/5 batch 332/332 loss 2.43247 (level 0.09346 corr 0.1146) lr 1.20e-05 0.91s/batch gpu 1.96GB rss 2.30GB
+[18:15:52] epoch 5 eval (256 seqs, EMA): WP 0.671997 (t0 0.655394 t1 0.688599) | vs base d=-0.00203 CI [-0.006612213695107977, 0.0015402090821034322]
+[18:15:52] done

@@ -1,0 +1,9 @@
+engine2 package
+members:
+  m0 w=1 stream/resscale H=384 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/resscale H=384 L=3 (torch-module vs float64-ref max|d| 1.11e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py eeb9ff747add69e0c089b1538740ad2d
+md5 gru_engine.c 9f3b5895cad14431b1a0cd8fe62a0db4
+md5 weights.npz a1ee757fd8214412c0c8a9932e49604a
+md5 model_fallback.onnx d8989fdec1ce863fa44b64c3a1382a0f

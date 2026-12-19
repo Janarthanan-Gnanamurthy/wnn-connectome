@@ -1,0 +1,8 @@
+[16:50:38] ckpt runs\ftD256_H_chunk2000_20261027_163206\checkpoints\epoch006.pt md5 ef55e90d60bf weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+[16:50:39] ONNX: 104 nodes, ops {'Add': 20, 'Clip': 1, 'Concat': 2, 'Constant': 20, 'Div': 6, 'Erf': 2, 'GRU': 2, 'MatMul': 7, 'Mul': 13, 'Pow': 4, 'ReduceMean': 8, 'Sigmoid': 3, 'Sqrt': 4, 'Squeeze': 2, 'Sub': 6, 'Transpose': 4}
+[16:50:42] C package: D:\wnn_connectome_starterpack\next\runs\exp_solc_W256distill_chunk2000_ft6_fp16_20261027_165038\candidate_c.zip (8657002 bytes) via nextlib.package_c_engine_from_weights (engine_pkg/ engine + template)
+[16:50:43] weights.npz vs make_solution.py route: max |diff| 0.00e+00 keys equal True
+[16:52:01] group 1: {'group': 1, 'onnx_seconds': 21.8, 'onnx_vs_torch': 3.6656856536865234e-06, 'c_pkg_seconds': 20.6, 'c_engine': 'c', 'c_pkg_vs_onnx': 1.8477439880371094e-06, 'ort_pkg_vs_onnx': 0.0}
+[16:52:55] group 6: {'group': 6, 'onnx_seconds': 20.9, 'onnx_vs_torch': 4.827976226806641e-06, 'c_pkg_seconds': 11.5, 'c_engine': 'c', 'c_pkg_vs_onnx': 2.2649765014648438e-06, 'ort_pkg_vs_onnx': 0.0}
+[16:52:55] WP on parity groups: {'torch': 0.7104911127589846, 'onnx': 0.7104911228666508, 'c_pkg': 0.7104911132755689, 'ort_pkg': 0.7104911228666508}
+[16:52:55] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_W256distill_chunk2000_ft6_fp16_20261027_165038

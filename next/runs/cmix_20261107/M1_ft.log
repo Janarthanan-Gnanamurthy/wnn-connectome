@@ -1,0 +1,37 @@
+[11:57:58] run dir D:\wnn_connectome_starterpack\next\runs\ftCMIX_ft_H_20261107_115758  device cuda
+[11:57:58] init runs\D1_s42_LAe2e_20261027_011125\checkpoints\epoch005.pt md5 44bf7d50a307 format next weights ema epoch 5 stored best_val_wp 0.6723229724374331 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[11:57:58] coarse joint state head (new), lambda_joint 0.3; output = score-optimal readout
+[11:57:58] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[11:57:58] base cache for comparison: None
+[11:58:01] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=369,147 loaded_state=True
+[11:58:20] epoch 1/6 batch 20/51 loss 2.27064 (level 1.01828 corr 0.3861) lr 9.99e-05 0.94s/batch gpu 1.98GB rss 3.46GB
+[11:58:37] epoch 1/6 batch 40/51 loss 1.99337 (level 1.03233 corr 0.3954) lr 9.83e-05 0.89s/batch gpu 1.98GB rss 3.46GB
+[11:58:45]   coarse mix (last 1000 chunks): joint CE 2.531, joint state accuracy 35.7% (coarse rows) | tick-class accuracy 82.6%, mean P(coarse) 0.31
+[11:58:46] epoch 1/6 batch 51/51 loss 1.89847 (level 1.02384 corr 0.3927) lr 9.64e-05 0.88s/batch gpu 1.98GB rss 2.52GB
+[11:58:52] epoch 1 eval (256 seqs, EMA): WP 0.672786 (t0 0.655165 t1 0.690406)
+[11:59:09] epoch 2/6 batch 20/51 loss 1.55214 (level 1.00855 corr 0.3899) lr 9.15e-05 0.87s/batch gpu 1.98GB rss 3.51GB
+[11:59:26] epoch 2/6 batch 40/51 loss 1.55699 (level 1.01486 corr 0.3899) lr 8.47e-05 0.86s/batch gpu 1.98GB rss 3.51GB
+[11:59:34]   coarse mix (last 1000 chunks): joint CE 1.597, joint state accuracy 43.2% (coarse rows) | tick-class accuracy 99.7%, mean P(coarse) 0.37
+[11:59:35] epoch 2/6 batch 51/51 loss 1.55662 (level 1.01482 corr 0.3896) lr 8.03e-05 0.85s/batch gpu 1.98GB rss 2.57GB
+[11:59:41] epoch 2 eval (256 seqs, EMA): WP 0.674761 (t0 0.657520 t1 0.692001)
+[11:59:58] epoch 3/6 batch 20/51 loss 1.54716 (level 1.01777 corr 0.3837) lr 7.12e-05 0.86s/batch gpu 1.98GB rss 3.51GB
+[12:00:15] epoch 3/6 batch 40/51 loss 1.54038 (level 1.01038 corr 0.3832) lr 6.13e-05 0.85s/batch gpu 1.98GB rss 3.51GB
+[12:00:22]   coarse mix (last 1000 chunks): joint CE 1.565, joint state accuracy 43.9% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.37
+[12:00:24] epoch 3/6 batch 51/51 loss 1.53118 (level 1.00345 corr 0.3849) lr 5.56e-05 0.85s/batch gpu 1.98GB rss 2.57GB
+[12:00:30] epoch 3 eval (256 seqs, EMA): WP 0.675238 (t0 0.658587 t1 0.691889)
+[12:00:47] epoch 4/6 batch 20/51 loss 1.51621 (level 0.99039 corr 0.3806) lr 4.51e-05 0.87s/batch gpu 1.98GB rss 3.51GB
+[12:01:04] epoch 4/6 batch 40/51 loss 1.52442 (level 0.99716 corr 0.3818) lr 3.50e-05 0.86s/batch gpu 1.98GB rss 3.51GB
+[12:01:10]   coarse mix (last 1000 chunks): joint CE 1.567, joint state accuracy 43.7% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.36
+[12:01:13] epoch 4/6 batch 51/51 loss 1.52141 (level 0.99717 corr 0.3825) lr 2.97e-05 0.85s/batch gpu 1.98GB rss 2.57GB
+[12:01:19] epoch 4 eval (256 seqs, EMA): WP 0.674857 (t0 0.658390 t1 0.691323)
+[12:01:36] epoch 5/6 batch 20/51 loss 1.52721 (level 1.00111 corr 0.3815) lr 2.09e-05 0.86s/batch gpu 1.98GB rss 3.51GB
+[12:01:53] epoch 5/6 batch 40/51 loss 1.52713 (level 1.00023 corr 0.3826) lr 1.35e-05 0.85s/batch gpu 1.98GB rss 3.51GB
+[12:01:58]   coarse mix (last 1000 chunks): joint CE 1.543, joint state accuracy 44.7% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.38
+[12:02:02] epoch 5/6 batch 51/51 loss 1.51386 (level 0.99143 corr 0.3798) lr 1.02e-05 0.84s/batch gpu 1.98GB rss 2.57GB
+[12:02:07] epoch 5 eval (256 seqs, EMA): WP 0.675409 (t0 0.659204 t1 0.691614)
+[12:02:25] epoch 6/6 batch 20/51 loss 1.49420 (level 0.97641 corr 0.3723) lr 5.72e-06 0.86s/batch gpu 1.98GB rss 3.51GB
+[12:03:06] epoch 6/6 batch 40/51 loss 1.50256 (level 0.98112 corr 0.3726) lr 3.35e-06 1.46s/batch gpu 1.98GB rss 3.51GB
+[12:03:18]   coarse mix (last 1000 chunks): joint CE 1.547, joint state accuracy 44.4% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.36
+[12:03:32] epoch 6/6 batch 51/51 loss 1.51391 (level 0.99040 corr 0.3782) lr 3.00e-06 1.66s/batch gpu 1.98GB rss 2.57GB
+[12:03:51] epoch 6 eval (256 seqs, EMA): WP 0.675747 (t0 0.659993 t1 0.691502)
+[12:03:51] done

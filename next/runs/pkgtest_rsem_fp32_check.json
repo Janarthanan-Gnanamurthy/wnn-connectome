@@ -1,0 +1,10 @@
+{
+ "zip": "runs\\pkgtest_rsem_fp32.zip",
+ "engine": "c",
+ "fp16": false,
+ "group": 1,
+ "rows": 1500,
+ "max_abs_pkg_vs_torch": 7.152557373046875e-07,
+ "zip_md5": "8944676fa431690737466bafc8670be3",
+ "zip_bytes": 13220135
+}

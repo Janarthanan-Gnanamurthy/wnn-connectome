@@ -1,0 +1,31 @@
+== probe
+0, NVIDIA GeForce RTX 5090, 32607 MiB
+cpus 12
+Mem:             125           4         113           0           8         120
+/lium-cipher    951G 1002M  950G   1% /root
+torch 2.12.0+cu130 cuda True
+== dataset download (detached)
+download-running
+== installs
+pyarrow 26.0.1 numpy 2.5.2
+== upload code
+149
+upload 3 s
+== labels
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 188.27.255.192 port 41900
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 188.27.255.192 port 41900
+Connection closed by 188.27.255.192 port 41900
+Connection closed by 188.27.255.192 port 41900
+[13:36:36]   pass 1: 26 chunks to push
+[13:37:55]   pass 2: 4 chunks to push
+[13:38:41] trainLA_LAe2e_la.npy OK md5 9a2595811d19ce664d7941a966c7d702
+[13:38:41] UPLOAD_DONE
+trainBig2_causal_mean md5 ok
+trainLA_LAe2e_la md5 ok
+labels 258 s
+== launch pod_awd15.sh
+[2026-11-15 13:38:48] AWD_START lanes A320 + A416 + T416(truth only) (AWD wdrop 0.3 + locked + in-drop 0.1); GPUs 1
+[13:33:37] DL_START
+BOOT_DONE: watcher script /d/wnn_connectome_starterpack/next/runs/pod_awd_20261115/watch.sh (status /d/wnn_connectome_starterpack/next/runs/pod_awd_20261115/status.txt; pull log /d/wnn_connectome_starterpack/next/runs/pod_awd_20261115/pull.log; pod removal after the pull: OFF)

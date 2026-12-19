@@ -1,0 +1,277 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 4.9,
+      "n_eval": 256,
+      "wp": 0.6578484528525658,
+      "t0": 0.6399744360532481,
+      "t1": 0.6757224696518834,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.657848452852565,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.0161770643967436,
+          "t0_delta": -0.01844008941165476,
+          "t1_delta": -0.013914039381832444,
+          "boot_mean": -0.01604105982382486,
+          "boot_se": 0.0035236496429305723,
+          "ci95": [
+            -0.023599826948541416,
+            -0.009892658128841566
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.4566538256245212,
+        "level": 1.3547863972025465,
+        "corr": 0.6148727374712386,
+        "jump": 0.11381160606046664,
+        "delta": 0.07891865438158925
+      },
+      "train_seconds": 284.2,
+      "batches": 332,
+      "global_step": 6640,
+      "lr": 0.0003766454912863609,
+      "dry_run": false
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 5.0,
+      "n_eval": 256,
+      "wp": 0.6629425231340311,
+      "t0": 0.6455751960600944,
+      "t1": 0.6803098502079677,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.662942523134031,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.011082994115277578,
+          "t0_delta": -0.01283932940480792,
+          "t1_delta": -0.009326658825747125,
+          "boot_mean": -0.010919163494662232,
+          "boot_se": 0.0036271389029615413,
+          "ci95": [
+            -0.019208509251537824,
+            -0.004892878833783959
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3918294092348542,
+        "level": 1.2996883851128174,
+        "corr": 0.5726129261978781,
+        "jump": 0.06218691434857091,
+        "delta": 0.0627947003431955
+      },
+      "train_seconds": 279.2,
+      "batches": 332,
+      "global_step": 13280,
+      "lr": 0.00028403507514234176,
+      "dry_run": false
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 5.1,
+      "n_eval": 256,
+      "wp": 0.6666012021722388,
+      "t0": 0.6500322285113583,
+      "t1": 0.6831701758331193,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6666012021722385,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.007424315077070087,
+          "t0_delta": -0.00838229695354431,
+          "t1_delta": -0.006466333200595753,
+          "boot_mean": -0.007274631013290384,
+          "boot_se": 0.0027708775108268315,
+          "ci95": [
+            -0.013503560733913095,
+            -0.0028595504813359266
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.370783127458339,
+        "level": 1.2806898048125128,
+        "corr": 0.5598677495651583,
+        "jump": 0.06061333348548201,
+        "delta": 0.061649802297421015
+      },
+      "train_seconds": 278.7,
+      "batches": 332,
+      "global_step": 19920,
+      "lr": 0.0001585444260629871,
+      "dry_run": false
+    },
+    {
+      "epoch": 4,
+      "weights": "ema",
+      "eval_seconds": 6.8,
+      "n_eval": 256,
+      "wp": 0.6672507891870073,
+      "t0": 0.6509110448818499,
+      "t1": 0.6835905334921647,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6672507891870076,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.00677472806230095,
+          "t0_delta": -0.007503480583052058,
+          "t1_delta": -0.006045975541549842,
+          "boot_mean": -0.006633872213080518,
+          "boot_se": 0.002568338801314591,
+          "ci95": [
+            -0.01246573551998694,
+            -0.0025487683174489463
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3567082331033364,
+        "level": 1.267977128124021,
+        "corr": 0.5511660846870342,
+        "jump": 0.059973799946426175,
+        "delta": 0.06114998203309546
+      },
+      "train_seconds": 277.9,
+      "batches": 332,
+      "global_step": 26560,
+      "lr": 5.303739041718665e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 5,
+      "weights": "ema",
+      "eval_seconds": 5.2,
+      "n_eval": 256,
+      "wp": 0.6677631379541731,
+      "t0": 0.6516815277481768,
+      "t1": 0.6838447481601693,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6677631379541725,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.006262379295136067,
+          "t0_delta": -0.006732997716725531,
+          "t1_delta": -0.005791760873546492,
+          "boot_mean": -0.0061461831268376805,
+          "boot_se": 0.0025234113765032476,
+          "ci95": [
+            -0.011771862714074172,
+            -0.001947637210384437
+          ],
+          "p_gt0": 0.001
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.3443535154752693,
+        "level": 1.2567159213035954,
+        "corr": 0.5440795000238593,
+        "jump": 0.05966519478888038,
+        "delta": 0.06084813831054251
+      },
+      "train_seconds": 279.3,
+      "batches": 332,
+      "global_step": 33200,
+      "lr": 1.2000188627106432e-05,
+      "dry_run": false
+    }
+  ],
+  "export": {
+    "nodes": 104,
+    "op_counts": {
+      "Add": 20,
+      "Clip": 1,
+      "Concat": 2,
+      "Constant": 20,
+      "Div": 6,
+      "Erf": 2,
+      "GRU": 2,
+      "MatMul": 7,
+      "Mul": 13,
+      "Pow": 4,
+      "ReduceMean": 8,
+      "Sigmoid": 3,
+      "Sqrt": 4,
+      "Squeeze": 2,
+      "Sub": 6,
+      "Transpose": 4
+    },
+    "opset": 14,
+    "bytes": 1314088,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1"
+    ],
+    "parity_onnx_vs_torch_max_abs": 8.940696716308594e-07,
+    "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336\\export\\candidate_ort.zip",
+    "c2_package": {
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336\\export\\candidate_c2.zip",
+      "zip_bytes": 1368520,
+      "fp16": true,
+      "md5": {
+        "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+        "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+        "weights.npz": "6f09cdc67c3e5f7be2c7140e01873e8f",
+        "model_fallback.onnx": "b88ef8db025a69d5b3b681cf6210dfa9"
+      }
+    },
+    "c2_engine_selected": "c",
+    "parity_c2_vs_onnx_max_abs": 0.00021477043628692627,
+    "c_package": {
+      "packager": "nextlib.package_c_engine_from_weights (engine_pkg/ engine + template)",
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336\\export\\candidate_c.zip",
+      "zip_bytes": 2393621,
+      "members": 1,
+      "fp16": true
+    },
+    "c_engine_selected": "c",
+    "parity_c_vs_onnx_max_abs": 0.00021477043628692627
+  },
+  "digests": {
+    "start_digest": "2da668ab52dced3f",
+    "end_digest": "655e1b45e0c905c4"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\T0_trainonly_s43_20261026_225336"
+}

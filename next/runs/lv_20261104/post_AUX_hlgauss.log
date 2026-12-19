@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 535, in <module>
+    main()
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 322, in main
+    {"posteriors": cmd_posteriors, "gated": cmd_gated, "holdmean": cmd_holdmean, "decode": cmd_decode}[a.cmd](a)
+  File "D:\wnn_connectome_starterpack\next\look_lab.py", line 108, in cmd_posteriors
+    rd = sorted((HERE / "runs").glob(a.run + "_2*"))[-1]
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+IndexError: list index out of range

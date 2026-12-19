@@ -1,0 +1,102 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 26.5,
+      "n_eval": 256,
+      "wp": 0.6772769725362533,
+      "t0": 0.6575389557593262,
+      "t1": 0.6970149893131804,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0568416246012147,
+        "level": 0.9997164818586088,
+        "corr": 0.3808342531615613,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 239.0,
+      "batches": 51,
+      "global_step": 510,
+      "lr": 9.643496225991788e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 2,
+      "weights": "ema",
+      "eval_seconds": 29.1,
+      "n_eval": 256,
+      "wp": 0.6801334934084469,
+      "t0": 0.6612582036846016,
+      "t1": 0.6990087831322921,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0411753161280763,
+        "level": 0.9852007209085952,
+        "corr": 0.37316396066955493,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 236.0,
+      "batches": 51,
+      "global_step": 1020,
+      "lr": 8.022340975425155e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 3,
+      "weights": "ema",
+      "eval_seconds": 29.5,
+      "n_eval": 256,
+      "wp": 0.6807706351994699,
+      "t0": 0.662793309039379,
+      "t1": 0.6987479613595607,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.0091894300544961,
+        "level": 0.9551546972171934,
+        "corr": 0.36023154714528244,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 251.4,
+      "batches": 51,
+      "global_step": 1530,
+      "lr": 5.555733079887837e-05,
+      "dry_run": false
+    },
+    {
+      "epoch": 4,
+      "weights": "ema",
+      "eval_seconds": 29.5,
+      "n_eval": 256,
+      "wp": 0.6781265840462318,
+      "t0": 0.6602908768810979,
+      "t1": 0.6959622912113657,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.9764287976657644,
+        "level": 0.9242999083271216,
+        "corr": 0.3475259091924218,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 251.2,
+      "batches": 51,
+      "global_step": 2040,
+      "lr": 2.9694216273313048e-05,
+      "dry_run": false
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "053a8dd058df8cc5",
+    "end_digest": "03ae67057d71af2a"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\ftCHUNK2k_L3H320_H_20261111_022440"
+}

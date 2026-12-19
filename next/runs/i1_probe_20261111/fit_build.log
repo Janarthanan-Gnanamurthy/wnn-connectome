@@ -1,0 +1,5 @@
+sd 36.65357314431044  slope full-H -0.637702 (halves -0.384978 / -0.795665)  FM -0.022633533034427777  C = 0.5*slope = -0.3188510357178026
+|d| max 0.3261, mean 0.02150
+in-sample (full-H fit): all +0.00282 NF +0.00195
+cross-fit: all +0.00213 NF +0.00183 | unchained seqs (182) +0.00166 | chained +0.00332
+wrote D:\wnn_connectome_starterpack\next\ready_zips\solc_BT_L3H320_ft2_e3i8_i1x.zip 0d5403bec0a01b00122e84f460b23d9b

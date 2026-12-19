@@ -1,0 +1,7 @@
+[2026-11-04 23:51:12] AUX chain start
+[2026-11-04 23:51:12] START ftAUX_hlgauss_H
+[2026-11-05 00:00:42] END ftAUX_hlgauss_H exit=0
+[2026-11-05 00:00:42] START ftAUX_coral_H
+[2026-11-05 00:07:04] END ftAUX_coral_H exit=0
+[2026-11-05 00:07:04] START ftAUX_tea_H
+[2026-11-05 00:13:22] STOPPED by user request during ftAUX_tea_H epoch 6 (e5 WP 0.675786)

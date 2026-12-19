@@ -1,0 +1,20 @@
+
+== RS384 vs the LB-best 3x320 highway
+   pretrain H by epoch  new 0.6697 0.6732 0.6748 0.6755 0.6756 0.6758 0.6758
+                        best 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   fine-tune H by epoch new 0.6761 0.6773 0.6761 0.6714 0.6677 0.6628
+                        best 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+   pretrain e7        : 0.67579 vs 0.67662 | gain -0.0008, unchained -0.0007, drop best 3 -0.0017, helped 51% | fine -0.0005 u.241 -0.0005 u.469 -0.0012 coarse -0.0025
+   fine-tune e2 (packaged): 0.67731 vs 0.68034 | gain -0.0030, unchained -0.0032, drop best 3 -0.0038, helped 55% | fine -0.0012 u.241 -0.0019 u.469 -0.0003 coarse -0.0079
+   fine-tune e3           : 0.67614 vs 0.67969 | gain -0.0036, unchained -0.0030, drop best 3 -0.0054, helped 59% | fine -0.0021 u.241 -0.0023 u.469 +0.0008 coarse -0.0096
+
+== LG384 vs the LB-best 3x320 highway
+   pretrain H by epoch  new 0.6725 0.6748 0.6751 0.6754 0.6750 0.6752 0.6749
+                        best 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   fine-tune H by epoch new 0.6761 0.6787 0.6776 0.6699 0.6596 0.6512
+                        best 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+   pretrain e7        : 0.67492 vs 0.67662 | gain -0.0017, unchained -0.0019, drop best 3 -0.0022, helped 57% | fine -0.0004 u.241 -0.0007 u.469 +0.0006 coarse -0.0055
+   fine-tune e2 (packaged): 0.67872 vs 0.68034 | gain -0.0016, unchained -0.0014, drop best 3 -0.0024, helped 61% | fine -0.0009 u.241 -0.0015 u.469 +0.0027 coarse -0.0046
+   fine-tune e3           : 0.67757 vs 0.67969 | gain -0.0021, unchained -0.0016, drop best 3 -0.0042, helped 59% | fine -0.0011 u.241 -0.0018 u.469 +0.0028 coarse -0.0057
+
+Reminder: sub-0.003 H differences are noise; the LB decides.

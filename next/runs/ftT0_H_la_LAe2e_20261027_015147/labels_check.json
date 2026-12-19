@@ -1,0 +1,10 @@
+{
+  "n_items": 1617,
+  "n_eval": 256,
+  "n_scanned": 1617,
+  "n_errors": 0,
+  "unknown_provenance_warnings": 0,
+  "seconds": 0.2,
+  "labels": "valid: 1*validLA_LAe2e_la.npy",
+  "first_errors": []
+}

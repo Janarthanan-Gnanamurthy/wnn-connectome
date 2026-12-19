@@ -1,0 +1,7 @@
+[01:19:57] dataset + labels ready; lanes: tfm tfmev tfmevsp
+[01:21:00] END TFM2EVSP exit=1
+[01:27:16] END TFM2EV exit=143
+[01:12:34] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)
+[01:35:27] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)
+labels copied from the volume
+== md5 of the labels on the pod vs local

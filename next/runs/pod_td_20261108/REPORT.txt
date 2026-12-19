@@ -1,0 +1,29 @@
+
+== TD97 vs the LB-best 3x320 (LAe2e look-ahead)
+   pretrain H by epoch  new 0.6739 0.6751 0.6765 0.6766 0.6770 0.6773 0.6774
+                        best 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   fine-tune H by epoch new 0.6783 0.6813 0.6811 0.6759 0.6700 0.6634
+                        best 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+   pretrain e7        : 0.67740 vs 0.67662 | gain +0.0008, unchained +0.0009, drop best 3 -0.0014, helped 37% | fine +0.0041 u.241 -0.0025 u.469 -0.0002 coarse -0.0002
+   fine-tune e2 (packaged): 0.68125 vs 0.68034 | gain +0.0009, unchained +0.0005, drop best 3 -0.0011, helped 38% | fine +0.0038 u.241 -0.0016 u.469 -0.0000 coarse -0.0000
+   fine-tune e3           : 0.68110 vs 0.67969 | gain +0.0014, unchained +0.0003, drop best 3 -0.0012, helped 37% | fine +0.0036 u.241 -0.0013 u.469 +0.0002 coarse +0.0016
+
+== TDMIX vs the LB-best 3x320 (LAe2e look-ahead)
+   pretrain H by epoch  new 0.6730 0.6747 0.6760 0.6764 0.6764 0.6768 0.6769
+                        best 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   fine-tune H by epoch new 0.6776 0.6805 0.6805 0.6756 0.6686 0.6606
+                        best 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+   pretrain e7        : 0.67688 vs 0.67662 | gain +0.0003, unchained +0.0010, drop best 3 -0.0011, helped 38% | fine +0.0027 u.241 -0.0017 u.469 -0.0010 coarse -0.0010
+   fine-tune e2 (packaged): 0.68050 vs 0.68034 | gain +0.0002, unchained +0.0003, drop best 3 -0.0014, helped 42% | fine +0.0030 u.241 -0.0008 u.469 +0.0003 coarse -0.0023
+   fine-tune e3           : 0.68051 vs 0.67969 | gain +0.0008, unchained +0.0011, drop best 3 -0.0014, helped 42% | fine +0.0038 u.241 -0.0008 u.469 +0.0005 coarse -0.0011
+
+== W384T vs the LB-best 3x320 (LAe2e look-ahead)
+   pretrain H by epoch  new 0.6731 0.6740 0.6754 0.6757 0.6756 0.6758 0.6760
+                        best 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   fine-tune H by epoch new 0.6768 0.6794 0.6796 0.6766 0.6727 0.6674
+                        best 0.6773 0.6803 0.6797 0.6746 0.6680 0.6602
+   pretrain e7        : 0.67595 vs 0.67662 | gain -0.0007, unchained -0.0009, drop best 3 -0.0025, helped 39% | fine +0.0019 u.241 -0.0032 u.469 -0.0018 coarse -0.0027
+   fine-tune e2 (packaged): 0.67943 vs 0.68034 | gain -0.0009, unchained -0.0009, drop best 3 -0.0032, helped 45% | fine +0.0040 u.241 -0.0024 u.469 -0.0005 coarse -0.0060
+   fine-tune e3           : 0.67957 vs 0.67969 | gain -0.0001, unchained +0.0002, drop best 3 -0.0037, helped 44% | fine +0.0045 u.241 -0.0020 u.469 +0.0000 coarse -0.0046
+
+Reminder: sub-0.003 H differences are noise; the LB decides.

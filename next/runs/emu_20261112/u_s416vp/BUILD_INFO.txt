@@ -1,0 +1,13 @@
+engine2 package
+members:
+  m0 w=1 stream/highway H=416 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=416 L=3 (torch-module vs float64-ref max|d| 1.33e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py a5f2a8a92d8b761d3b8e91aa600d0ee9
+md5 gru_engine.c 2b674f761d4cd4d036f398996ffa1ca7
+md5 weights.npz 485f652eda62e98775c72f95fbc2a921
+md5 model_fallback.onnx f3825aef54a1fd68ad7da3cc20c98c0a
+engine3: int8 -> fp16 -> fp32 weight-format ladder (converted from candidate_c.zip)
+engine3 --q4=WX,RH,GATE: these matrices are int4 (64-row groups) in the VNNI int8 build
+engine3 --q8: 11 matrices int8-stored; weights.npz 4.4 MB, model_fallback.onnx 17.3 MB (md5 lines above refer to the engine2 files)
+gru_engine.c replaced by fast_engine/gru_engine_vecprelude.c (md5 a36abbb4245a7a6bcc2204291080e261)

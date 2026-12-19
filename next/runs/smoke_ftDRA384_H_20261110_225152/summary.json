@@ -1,0 +1,33 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 26.6,
+      "n_eval": 256,
+      "wp": 0.5348647141606326,
+      "t0": 0.534887746161426,
+      "t1": 0.5348416821598393,
+      "rows": 482543,
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.4305669158697127,
+        "level": 1.3404058322310448,
+        "corr": 0.6010738611221313,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 12.1,
+      "batches": 2,
+      "global_step": 40,
+      "lr": 3e-06,
+      "dry_run": false
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "0deb593b288ae4fa",
+    "end_digest": "3b87e37114175065"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\smoke_ftDRA384_H_20261110_225152"
+}

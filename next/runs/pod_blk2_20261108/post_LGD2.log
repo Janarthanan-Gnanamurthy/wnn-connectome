@@ -1,0 +1,34 @@
+[16:23:16] ckpt runs\ftDBLK_LGD2_H_20261108_160913\checkpoints\epoch002.pt md5 038705374ca9 weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when runn
+[16:23:22] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_BLK_LGD2_ft2_fp16_20261108_162316\candidate_c2.zip (12857804 bytes)
+[16:24:38] WP on parity groups: {'torch': 0.7202213530744571, 'onnx': 0.7202213369560829, 'c2_pkg': 0.7202204953501035, 'ort_pkg': 0.7202213369560829}
+[16:24:38] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_BLK_LGD2_ft2_fp16_20261108_162316
+1115108e09b4ef828d741f9bf2ba92d6 *ready_zips/solc_BLK_LGD2_ft2_fp16.zip
+-rw-r--r-- 1 janag 197609 12857804 Nov  8 16:24 ready_zips/solc_BLK_LGD2_ft2_fp16.zip
+engine2 package
+members:
+  m0 w=1 stream/lrgate H=384 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/lrgate H=384 L=3 (torch-module vs float64-ref max|d| 1.33e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+zip members: solution.py 25978, gru_engine.c 24034, weights.npz 6118898, model_fallback.onnx 12170708, BUILD_INFO.txt 468
+engine: c
+rows 320000 in 77s (240.2 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 6.05e-02, mean 3.79e-05, rows > 0.01: 13 of 318416
+WP on 16 H seqs: zip 0.551363 vs torch 0.551361 (diff +0.000002)
+VALZIP FAIL
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_W256L3_ft2_fp16.zip                           129.5 us/row (reps 129, 126, 125, 130, 130) | x1.00 vs reference | projected 38.8 min (x1.0) .. 48.5 min (x1.25 margin)
+  solc_BLK_LGD2_ft2_fp16.zip                         230.1 us/row (reps 230, 227, 226, 232, 231) | x1.78 vs reference | projected 68.9 min (x1.0) .. 86.1 min (x1.25 margin)
+PACKAGE_DONE ready_zips/solc_BLK_LGD2_ft2_fp16.zip
+wrote ready_zips\solc_BLK_LGD2_ft2_e3i8.zip (12860076 bytes) from solc_BLK_LGD2_ft2_fp16.zip
+== int8 valzip (16 H seqs, DataPoint path)
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_48hc_aan: OK err=4.31e-04 isa=15 child=True
+zip members: solution.py 28859, gru_engine.c 28333, weights.npz 6118898, model_fallback.onnx 12170708, BUILD_INFO.txt 563
+engine: c
+rows 320000 in 53s (166.0 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 6.05e-02, mean 1.94e-03, rows > 0.01: 1461 of 318416
+WP on 16 H seqs: zip 0.551259 vs torch 0.551361 (diff -0.000101)
+VALZIP FAIL
+== int8 engine on all 256 H seqs
+engine c variant native-i8 wfmt 2 self-test err 4.31e-04 (build 3s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_j_5_0we4: OK err=4.31e-04 isa=15 child=True
+i8: WP 0.679519 vs torch 0.679485 (diff +0.000034) on 256 H seqs | |engine - torch| on required rows: mean 1.92e-03, p99 8.06e-03, max 1.64e-01, rows > 0.05: 86

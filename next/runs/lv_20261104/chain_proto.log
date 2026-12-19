@@ -1,0 +1,12 @@
+[2026-11-04 23:20:16] PROTO chain start
+[2026-11-04 23:20:16] START ftLVproto_H
+[2026-11-04 23:31:25] END ftLVproto_H exit=0
+[2026-11-04 23:31:25] START post_LVproto
+[2026-11-04 23:31:38] END post_LVproto exit=0
+[2026-11-04 23:31:38] START post_LV1
+[2026-11-04 23:32:18] END post_LV1 exit=0
+[2026-11-04 23:32:18] START decode_LV1
+[2026-11-04 23:33:36] END decode_LV1 exit=0
+[2026-11-04 23:33:36] START decode_LVproto
+[2026-11-04 23:34:41] END decode_LVproto exit=0
+[2026-11-04 23:34:41] PROTO_DONE

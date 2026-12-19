@@ -1,0 +1,24 @@
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_743mf9v8: OK err=5.27e-04 isa=15 child=True
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_m42714o3: OK err=7.63e-04 isa=15 child=True
+solc_HS_HS2_ft2_e3q8.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_vkl2f_d3: OK err=2.40e-03 isa=47 i8_layout=1 q4=6 child=True
+solc_BT_L3H320_ft2_e3q4wr.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_cuga_1yd: OK err=1.10e-02 isa=47 i8_layout=1 q4=14 child=True
+solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_cw3esin_: OK err=7.63e-04 isa=47 i8_layout=0 q4=0 child=True
+pair_vp_L0.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_307op7vt: OK err=8.41e-03 isa=47 i8_layout=1 q4=14 child=True
+solc_ISW_S416_ft2_e3q8q4wrg.zip: engine c
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_vwb7_53k: OK err=3.22e-04 isa=47 i8_layout=0 q4=0 child=True
+s416_L0.zip: engine c
+timing rows: valid group 1, a6 marker rows 4.1%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                        219.1 us/row (reps 219, 247, 236, 93, 95) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.1 min (x1.25 margin)
+  solc_HS_HS2_ft2_e3q8.zip                            67.6 us/row (reps 68, 159, 160, 65, 66) | x0.31 vs reference | projected 13.1 min (x1.0) .. 16.4 min (x1.25 margin)
+  solc_BT_L3H320_ft2_e3q4wr.zip                       54.9 us/row (reps 55, 126, 126, 52, 53) | x0.25 vs reference | projected 10.6 min (x1.0) .. 13.3 min (x1.25 margin)
+  solc_ENS2_BT320_HS2_e3q8q4wrg_vp.zip                87.8 us/row (reps 88, 214, 207, 85, 84) | x0.40 vs reference | projected 17.0 min (x1.0) .. 21.3 min (x1.25 margin)
+  pair_vp_L0.zip                                     181.3 us/row (reps 181, 318, 292, 173, 175) | x0.83 vs reference | projected 35.2 min (x1.0) .. 44.0 min (x1.25 margin)
+  solc_ISW_S416_ft2_e3q8q4wrg.zip                     95.7 us/row (reps 97, 96, 96, 93, 92) | x0.44 vs reference | projected 18.6 min (x1.0) .. 23.2 min (x1.25 margin)
+  s416_L0.zip                                        155.8 us/row (reps 158, 161, 156, 155, 155) | x0.71 vs reference | projected 30.2 min (x1.0) .. 37.8 min (x1.25 margin)

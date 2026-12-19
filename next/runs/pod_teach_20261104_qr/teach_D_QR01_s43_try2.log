@@ -1,0 +1,7 @@
+[01:59:33] run dir /root/wnn_connectome_starterpack/next_qr/runs/D_QR01_s43_20261104_015932 device cuda params 333,670 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.1, 'rank_pairs': 8192, 'rank_tau': 0.5}
+[01:59:34] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (1.3s)
+[01:59:34] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=333,670 loaded_state=False
+[01:59:34] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_K25_la.npy (weights / aux / eval on the hard label)
+/root/wnn_connectome_starterpack/next_qr/softlabels.py:734: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)

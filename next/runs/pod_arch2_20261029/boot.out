@@ -1,0 +1,36 @@
+== probe
+NVIDIA GeForce RTX 5090, 32607 MiB
+16
+Mem:              47           3          38           0           5          43
+s3fs           fuse.s3fs       256T     0  256T   0% /mnt
+/lium-cipher   fuse.gocryptfs  197G  233M  197G   1% /root
+LABELS_READY
+trainC_causal_mean.json
+trainC_causal_mean.npy
+trainC_done.npy
+trainC_manifest.json
+2.12.0+cu130
+== dataset download (detached)
+ok
+download-launched
+== installs
+26.0.0 2.12.0+cu130
+== upload code
+83
+code upload 3 s
+== labels
+total 1670304
+drwxr-xr-x 2 root root       131 Oct 29 01:11 .
+drwxr-xr-x 5 root root      4096 Oct 29 01:10 ..
+-rwxr-xr-x 1 root root 848560128 Oct 29 01:11 trainC_causal_mean.npy
+-rwxr-xr-x 1 root root 848560128 Oct 29 01:11 trainLA_LAe2e_la.npy
+labels copied from the volume
+== md5 of the labels on the pod vs local
+ec5295f428ac5d6978a50c9373ec27b2
+9a2595811d19ce664d7941a966c7d702
+ec5295f428ac5d6978a50c9373ec27b2
+9a2595811d19ce664d7941a966c7d702
+== launch pod_arch2.sh (LANES=tfm tfmev tfmevsp GPUS=0)
+3
+[01:10:17] DL_START
+BOOT_DONE (start the local watcher/finisher separately: finish_arch*.sh via Start-Process)

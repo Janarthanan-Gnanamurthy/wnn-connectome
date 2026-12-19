@@ -1,0 +1,37 @@
+[00:06:37] causal teachers: runs/T0_trainonly_s42_20261026_193451/checkpoints/epoch005.pt runs/T0_trainonly_s43_20261026_225336/checkpoints/epoch005.pt runs/Tms_trainonly_s11_20261026_231736/checkpoints/epoch005.pt runs/Traw_trainonly_s12_20261026_234932/checkpoints/epoch005.pt
+[00:06:37] START labels_trainC
+[00:23:35] END labels_trainC exit=0
+[00:23:35] START labels_validC
+[00:26:46] END labels_validC exit=0
+[00:26:46] PHASE_B1_DONE
+[00:40:49] look-ahead teacher: LAe2e (runs/LAe2e_s44_20261027_000640/checkpoints/epoch005.pt) | H teacher WP A1=0.757931 LAe2e=0.757982
+[00:40:49] START labels_trainLA
+[00:44:13] END labels_trainLA exit=0
+[00:44:13] START labels_validLA
+[00:44:56] END labels_validLA exit=0
+[00:44:56] START ftcola_f0
+[00:50:13] END ftcola_f0 exit=0
+[00:50:13] START ftcola_f1
+[00:55:29] END ftcola_f1 exit=0
+[00:55:29] START ftcola_f2
+[01:00:47] END ftcola_f2 exit=0
+[01:00:47] START ftcola_f3
+[01:06:03] END ftcola_f3 exit=0
+[01:06:03] START ftcola_f4
+[01:11:19] END ftcola_f4 exit=0
+[01:11:19] START ftcola_assemble
+[01:11:23] END ftcola_assemble exit=0
+[01:11:23] START D1_s42
+[01:37:29] END D1_s42 exit=0
+[01:37:29] START ftD1_H
+[01:42:06] END ftD1_H exit=0
+[01:42:06] START ftT0_H_xfit
+[01:46:42] END ftT0_H_xfit exit=0
+[01:46:42] PHASE_B_DONE
+[01:47:08] START ftD1_H_la
+[01:51:44] END ftD1_H_la exit=0
+[01:51:44] START ftT0_H_la
+[01:56:20] END ftT0_H_la exit=0
+[01:56:20] START ftD1_H_hard
+[02:00:48] END ftD1_H_hard exit=0
+[02:00:48] PHASE_B3_DONE

@@ -1,0 +1,107 @@
+{
+  "export": {
+    "nodes": 129,
+    "op_counts": {
+      "Add": 24,
+      "Clip": 1,
+      "Concat": 3,
+      "Constant": 24,
+      "Div": 7,
+      "Erf": 2,
+      "GRU": 3,
+      "MatMul": 8,
+      "Mul": 16,
+      "Pow": 5,
+      "ReduceMean": 10,
+      "Sigmoid": 4,
+      "Sqrt": 5,
+      "Squeeze": 3,
+      "Sub": 8,
+      "Transpose": 6
+    },
+    "opset": 14,
+    "bytes": 10483151,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1",
+      "hidden_2"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1",
+      "next_hidden_2"
+    ]
+  },
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_BT_L3H320_ft2_fp16_20261108_020717\\candidate_ort.zip",
+  "c_package": null,
+  "c2_package": {
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\exp_solc_BT_L3H320_ft2_fp16_20261108_020717\\candidate_c2.zip",
+    "zip_bytes": 10980358,
+    "fp16": true,
+    "md5": {
+      "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+      "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+      "weights.npz": "bf8bd0bb9dac8cec781aefc42dbc16fd",
+      "model_fallback.onnx": "220d83d0033a0dc56636f9f38174a3d9"
+    },
+    "packager": "engine2 (next/engine2/e2_package.py)"
+  },
+  "groups": [
+    1,
+    6
+  ],
+  "steps": 20000,
+  "alpha": [
+    1.0,
+    1.0
+  ],
+  "beta": [
+    0.0,
+    0.0
+  ],
+  "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 320,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 3,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+  },
+  "cache": null,
+  "per_group": [
+    {
+      "group": 1,
+      "onnx_seconds": 19.6,
+      "onnx_vs_torch": 1.5497207641601562e-06,
+      "c2_pkg_seconds": 11.3,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.0002670884132385254,
+      "c2_pkg_vs_torch": 0.00026670098304748535,
+      "ort_pkg_vs_onnx": 0.0
+    },
+    {
+      "group": 6,
+      "onnx_seconds": 19.7,
+      "onnx_vs_torch": 1.5497207641601562e-06,
+      "c2_pkg_seconds": 11.5,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.0003387928009033203,
+      "c2_pkg_vs_torch": 0.00033855438232421875,
+      "ort_pkg_vs_onnx": 0.0
+    }
+  ],
+  "wp_on_parity_groups": {
+    "torch": 0.7126713170852665,
+    "onnx": 0.7126713512933568,
+    "c2_pkg": 0.7126700058293055,
+    "ort_pkg": 0.7126713512933568
+  },
+  "max_onnx_vs_torch": 1.5497207641601562e-06,
+  "pass_1e-5": true
+}

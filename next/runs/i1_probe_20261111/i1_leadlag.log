@@ -1,0 +1,24 @@
+  read 64/256
+  read 128/256
+  read 192/256
+  read 256/256
+STAGE 1 lead-lag: corr(d mid i0 (t), d mid i1 (t-k)), all H rows after warm-up (k>0 = i1 leads)
+   k-8:-0.000 k-7:-0.001 k-6:-0.000 k-5:+0.000 k-4:+0.000 k-3:-0.001 k-2:+0.000 k-1:-0.000 k+0:-0.001 k+1:+0.005 k+2:-0.001 k+3:-0.000 k+4:+0.002 k+5:+0.001 k+6:-0.001 k+7:+0.000 k+8:+0.002
+
+H scored rows 482,543; LB-best ft e2: all 0.68034 | non-fine 0.60570 | coarse 0.44350
+in-sample |weighted corr| of single i1/cross features with the model's error (top 8):
+   x_i1_since_i0_move 0.113, i1_act 0.090, i1_imb5 0.030, i1_since_move 0.020, i1_imb1 0.020, x_rel256 0.010, i1_ret256 0.009, x_corr_lead1 0.007
+
+A: i0-only features (11 features)
+   + 0.25 x correction: all +0.00066 | non-fine -0.00092 | coarse -0.00218
+   + 0.50 x correction: all -0.00197 | non-fine -0.00684 | coarse -0.01383
+   + 1.00 x correction: all -0.01783 | non-fine -0.03331 | coarse -0.05876
+   most used: i0_spread, i0_act, i0_imb5, i0_since_move, i0_imb1, i0_tvol_osc, i0_ret64, i0_ret256
+
+B: i0 + i1 + cross (37 features)
+   + 0.25 x correction: all -0.00046 | non-fine -0.00415 | coarse -0.00886
+   + 0.50 x correction: all -0.00438 | non-fine -0.01333 | coarse -0.02682
+   + 1.00 x correction: all -0.02358 | non-fine -0.04658 | coarse -0.08342
+   most used: i0_spread, x_corr_lead4, x_corr0, x_corr_lead1, i0_act, x_i1_since_i0_move, i0_since_move, i0_imb5
+
+VERDICT: best non-fine delta A -0.00092, B -0.00415, i1 value (B - A) -0.00324; gate B - A >= +0.002 and B >= +0.002 -> NO-GO

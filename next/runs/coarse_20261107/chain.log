@@ -1,0 +1,22 @@
+[2026-11-07 04:32:38] STEP1 start
+[2026-11-07 04:32:38] START 1c
+[2026-11-07 04:34:22] END 1c exit=0
+[2026-11-07 04:34:22] START 1a_pre
+[2026-11-07 04:46:02] END 1a_pre exit=0
+[2026-11-07 04:46:03] START 1a_ft
+[2026-11-07 04:47:51] END 1a_ft exit=0
+[2026-11-07 04:47:51] START 1b_pre
+[2026-11-07 04:59:02] END 1b_pre exit=0
+[2026-11-07 04:59:02] START 1b_ft
+[2026-11-07 05:00:47] END 1b_ft exit=0
+[2026-11-07 05:00:53] report exit=0
+coarse H: 96 seqs (58 unchained). Control D1 (all-class pretrain + all-R fine-tune) e6: coarse 0.4353, unchained coarse 0.4626
+pre-registered comparison: fine-tune epoch 6 (D1's protocol); epoch 3 shown for reference; gate +0.011 coarse, CI > 0
+
+1c  D1 pretrain -> coarse-only fine-tune                   e3: coarse 0.4314 (-0.0039 [-0.0132,+0.0054]) | unchained 0.4605 (-0.0017 [-0.0142,+0.0111])
+1c  D1 pretrain -> coarse-only fine-tune                   e6: coarse 0.4292 (-0.0062 [-0.0125,+0.0004]) | unchained 0.4576 (-0.0049 [-0.0140,+0.0045])
+1a  coarse-only pretrain + joint head -> coarse fine-tune  e3: coarse 0.4328 (-0.0022 [-0.0161,+0.0096]) | unchained 0.4595 (-0.0023 [-0.0225,+0.0153])
+1a  coarse-only pretrain + joint head -> coarse fine-tune  e6: coarse 0.4302 (-0.0049 [-0.0166,+0.0068]) | unchained 0.4557 (-0.0066 [-0.0233,+0.0108])
+1b  coarse-only pretrain, plain head -> coarse fine-tune   e3: coarse 0.4279 (-0.0072 [-0.0198,+0.0041]) | unchained 0.4566 (-0.0054 [-0.0225,+0.0110])
+1b  coarse-only pretrain, plain head -> coarse fine-tune   e6: coarse 0.4248 (-0.0104 [-0.0205,-0.0004]) | unchained 0.4537 (-0.0085 [-0.0229,+0.0065])
+[2026-11-07 05:00:53] COARSE_DONE

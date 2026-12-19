@@ -1,0 +1,27 @@
+[2026-11-09 22:27:59] start: building label files
+[2026-11-09 22:28:43] labels built: 848560128 labels/trainTX_cls.npy 848560128 labels/trainTX_sgn.npy 
+[2026-11-09 22:28:44] waiting for AC power
+[2026-11-09 22:30:45] waiting for AC power
+[2026-11-09 22:32:45] waiting for AC power
+[2026-11-09 22:34:46] on AC power, starting the GPU arms
+[2026-11-09 22:34:46] smoke: A3 label file, 2 train seqs
+[2026-11-09 22:35:03] smoke OK
+[2026-11-09 22:35:03] START C0
+[2026-11-09 22:37:39] chain shell replaced: A1/A2 dropped (already tested by the user, negative); waiting for C0 (PID 16408) to finish
+[2026-11-09 22:41:11] END C0 
+[2026-11-09 22:41:11] START A3
+[2026-11-09 23:03:38] END A3 exit=0 e1 0.657895 e2 0.661766 e3 0.661762 
+[2026-11-09 23:03:43] report written
+[2026-11-09 23:03:43] TX_DONE
+[2026-11-09 23:03:48] START C0 (restart)
+[2026-11-09 23:19:34] END C0 exit=0 e1 0.668466 e2 0.671763 e3 0.672015 
+[2026-11-09 23:19:37] report written
+[2026-11-09 23:19:37] TX2_DONE
+[2026-11-09 23:19:52] START A4
+[2026-11-09 23:23:08] END A4 exit=1 
+[2026-11-09 23:23:12] report written
+[2026-11-09 23:23:12] TX3_DONE
+[2026-11-09 23:27:49] START A4
+[2026-11-09 23:45:02] END A4 exit=0 e1 0.665779 e2 0.670109 e3 0.670518 
+[2026-11-09 23:45:13] report written
+[2026-11-09 23:45:13] TX3_DONE

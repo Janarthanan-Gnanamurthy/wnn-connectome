@@ -1,0 +1,159 @@
+{
+ "ckpt": "D:\\wnn_connectome_starterpack\\next\\runs\\D_LATCHdet_s42_20261106_072028\\checkpoints\\epoch007.pt",
+ "md5": "faf118492483",
+ "results": [
+  {
+   "gamma": 1.0,
+   "epoch": 7,
+   "wp": 0.6374628501067436,
+   "t0": 0.6219639902818139,
+   "t1": 0.6529617099316734,
+   "look": {
+    "0": {
+     "flat": 0.860720166251334,
+     "target_flat": 0.8598032810792542,
+     "jumps_per_1k": 139.27983374866605,
+     "offmarker_jumps_per_1k": 12.014595274765014,
+     "peak_exact": 0.019796673466578468,
+     "small_exact": 0.12100003982542215
+    },
+    "1": {
+     "flat": 0.904936596478885,
+     "target_flat": 0.9100394492185537,
+     "jumps_per_1k": 95.06340352111496,
+     "offmarker_jumps_per_1k": 9.864398545990586,
+     "peak_exact": 0.015506044339488472,
+     "small_exact": 0.22179719463741976
+    },
+    "2": {
+     "flat": 0.946637486520041,
+     "target_flat": 0.9605511933625465,
+     "jumps_per_1k": 53.36251347995904,
+     "offmarker_jumps_per_1k": 15.542423665741502,
+     "peak_exact": 0.025538552165131158,
+     "small_exact": 0.37934330580196096
+    },
+    "3": {
+     "flat": 0.8822676914250297,
+     "target_flat": 0.8862393106018728,
+     "jumps_per_1k": 117.73230857497026,
+     "offmarker_jumps_per_1k": 6.661766922960953,
+     "peak_exact": 0.006469317396076545,
+     "small_exact": 0.7804242909102139
+    },
+    "all": {
+     "flat": 0.8975635553294136,
+     "target_flat": 0.903142412150108,
+     "jumps_per_1k": 102.43644467058647,
+     "offmarker_jumps_per_1k": 10.444738114980652,
+     "peak_exact": 0.017177756693753234,
+     "small_exact": 0.46138312053378044
+    }
+   },
+   "file": "D:\\wnn_connectome_starterpack\\next\\runs\\D_LATCHdet_s42_20261106_072028\\oof\\stair_g1_epoch07_pred.npy",
+   "seconds": 18.8
+  },
+  {
+   "gamma": 2.0,
+   "epoch": 7,
+   "wp": 0.6480637692956503,
+   "t0": 0.6375274439942942,
+   "t1": 0.6586000945970065,
+   "look": {
+    "0": {
+     "flat": 0.8466387610373562,
+     "target_flat": 0.8598032810792542,
+     "jumps_per_1k": 153.3612389626437,
+     "offmarker_jumps_per_1k": 20.174922574688452,
+     "peak_exact": 0.03963490053888117,
+     "small_exact": 0.10544970266844214
+    },
+    "1": {
+     "flat": 0.8941430264502404,
+     "target_flat": 0.9100394492185537,
+     "jumps_per_1k": 105.85697354975962,
+     "offmarker_jumps_per_1k": 17.123452602308323,
+     "peak_exact": 0.031681286627275006,
+     "small_exact": 0.21431297867170732
+    },
+    "2": {
+     "flat": 0.931138725976015,
+     "target_flat": 0.9605511933625465,
+     "jumps_per_1k": 68.86127402398506,
+     "offmarker_jumps_per_1k": 27.178233686675085,
+     "peak_exact": 0.04796977179013373,
+     "small_exact": 0.3124248646679564
+    },
+    "3": {
+     "flat": 0.873499715228571,
+     "target_flat": 0.8862393106018728,
+     "jumps_per_1k": 126.50028477142905,
+     "offmarker_jumps_per_1k": 12.349343350587132,
+     "peak_exact": 0.024934721488979517,
+     "small_exact": 0.6306103385467722
+    },
+    "all": {
+     "flat": 0.8857534258945173,
+     "target_flat": 0.903142412150108,
+     "jumps_per_1k": 114.2465741054827,
+     "offmarker_jumps_per_1k": 18.33693747173225,
+     "peak_exact": 0.03693231686788053,
+     "small_exact": 0.38277273934324824
+    }
+   },
+   "file": "D:\\wnn_connectome_starterpack\\next\\runs\\D_LATCHdet_s42_20261106_072028\\oof\\stair_g2_epoch07_pred.npy",
+   "seconds": 18.2
+  },
+  {
+   "gamma": 3.0,
+   "epoch": 7,
+   "wp": 0.6503269415382658,
+   "t0": 0.6395455145367677,
+   "t1": 0.661108368539764,
+   "look": {
+    "0": {
+     "flat": 0.8290100300635859,
+     "target_flat": 0.8598032810792542,
+     "jumps_per_1k": 170.98996993641418,
+     "offmarker_jumps_per_1k": 34.245488737733396,
+     "peak_exact": 0.0708364772937125,
+     "small_exact": 0.08422643323868108
+    },
+    "1": {
+     "flat": 0.8777435423890648,
+     "target_flat": 0.9100394492185537,
+     "jumps_per_1k": 122.25645761093523,
+     "offmarker_jumps_per_1k": 30.51503844414292,
+     "peak_exact": 0.052967885434509865,
+     "small_exact": 0.19548375842536686
+    },
+    "2": {
+     "flat": 0.9077946086754504,
+     "target_flat": 0.9605511933625465,
+     "jumps_per_1k": 92.20539132454964,
+     "offmarker_jumps_per_1k": 48.22385835353783,
+     "peak_exact": 0.06267187293349173,
+     "small_exact": 0.26620893855099087
+    },
+    "3": {
+     "flat": 0.8667115286362799,
+     "target_flat": 0.8862393106018728,
+     "jumps_per_1k": 133.2884713637201,
+     "offmarker_jumps_per_1k": 18.753559642863124,
+     "peak_exact": 0.08262876164452623,
+     "small_exact": 0.5701754639988654
+    },
+    "all": {
+     "flat": 0.8710585134617318,
+     "target_flat": 0.903142412150108,
+     "jumps_per_1k": 128.94148653826826,
+     "offmarker_jumps_per_1k": 31.06733928212473,
+     "peak_exact": 0.06864189108977833,
+     "small_exact": 0.34121087239692655
+    }
+   },
+   "file": "D:\\wnn_connectome_starterpack\\next\\runs\\D_LATCHdet_s42_20261106_072028\\oof\\stair_g3_epoch07_pred.npy",
+   "seconds": 18.1
+  }
+ ]
+}

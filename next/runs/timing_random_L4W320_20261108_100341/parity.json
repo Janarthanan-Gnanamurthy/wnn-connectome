@@ -1,0 +1,99 @@
+{
+  "export": {
+    "nodes": 165,
+    "op_counts": {
+      "Add": 28,
+      "Clip": 1,
+      "Concat": 4,
+      "Constant": 28,
+      "Div": 8,
+      "Erf": 2,
+      "GRU": 4,
+      "Identity": 11,
+      "MatMul": 9,
+      "Mul": 19,
+      "Pow": 6,
+      "ReduceMean": 12,
+      "Sigmoid": 5,
+      "Sqrt": 6,
+      "Squeeze": 4,
+      "Sub": 10,
+      "Transpose": 8
+    },
+    "opset": 14,
+    "bytes": 13761101,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1",
+      "hidden_2",
+      "hidden_3"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1",
+      "next_hidden_2",
+      "next_hidden_3"
+    ]
+  },
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\timing_random_L4W320_20261108_100341\\candidate_ort.zip",
+  "c_package": null,
+  "c2_package": {
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\timing_random_L4W320_20261108_100341\\candidate_c2.zip",
+    "zip_bytes": 13919696,
+    "fp16": true,
+    "md5": {
+      "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+      "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+      "weights.npz": "bf4f3a0510a756d4004c10bfb7cfb055",
+      "model_fallback.onnx": "3a61c4dd389cdc138e1a30a5ee2efb92"
+    },
+    "packager": "engine2 (next/engine2/e2_package.py)"
+  },
+  "groups": [
+    1
+  ],
+  "steps": 20000,
+  "alpha": [
+    1.0,
+    1.0
+  ],
+  "beta": [
+    0.0,
+    0.0
+  ],
+  "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 320,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 4,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+  },
+  "cache": null,
+  "per_group": [
+    {
+      "group": 1,
+      "onnx_seconds": 9.9,
+      "onnx_vs_torch": 6.183981895446777e-07,
+      "c2_pkg_seconds": 5.9,
+      "c2_engine": "c",
+      "c2_pkg_vs_onnx": 0.0004945471882820129,
+      "c2_pkg_vs_torch": 0.0004944503307342529,
+      "ort_pkg_vs_onnx": 0.0
+    }
+  ],
+  "wp_on_parity_groups": {
+    "torch": -0.11484846960743526,
+    "onnx": -0.11484844432643307,
+    "c2_pkg": -0.11487646261224788,
+    "ort_pkg": -0.11484844432643307
+  },
+  "max_onnx_vs_torch": 6.183981895446777e-07,
+  "pass_1e-5": true
+}

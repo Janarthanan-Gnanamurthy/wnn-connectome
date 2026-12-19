@@ -1,0 +1,33 @@
+{
+  "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\ens2_hs2_20261111\\ensemble_ENS2_BT320_HS2_20261111_134257\\candidate_c.zip",
+  "zip_bytes": 21155931,
+  "out_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\ens2_hs2_20261111\\ensemble_ENS2_BT320_HS2_20261111_134257\\candidate_c",
+  "members": 2,
+  "fp16": true,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "bank": [
+    [
+      0.1,
+      0
+    ]
+  ],
+  "fallback_members": 1,
+  "md5": {
+    "solution.py": "a5f2a8a92d8b761d3b8e91aa600d0ee9",
+    "gru_engine.c": "2b674f761d4cd4d036f398996ffa1ca7",
+    "weights.npz": "71662fb487a5307d28437e495c013a4c",
+    "model_fallback.onnx": "220d83d0033a0dc56636f9f38174a3d9"
+  },
+  "packager": "engine2 (next/engine2/e2_package.py)",
+  "calibration": "ckpt",
+  "check": [
+    {
+      "group": 1,
+      "engine": "c",
+      "max_abs_vs_torch_weighted_mean": 0.00020444393157958984
+    }
+  ]
+}

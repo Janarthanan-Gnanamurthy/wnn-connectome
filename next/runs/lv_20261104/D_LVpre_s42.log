@@ -1,0 +1,430 @@
+[16:58:20] level head added (mid 128, lambda 0.1)
+[16:58:20] run dir D:\wnn_connectome_starterpack\next\runs\D_LVpre_s42_20261104_165817 device cuda params 368,758 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.1}
+[16:58:30] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (9.9s)
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\nn\modules\module.py:1329: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:28.)
+  return t.to(
+[16:58:31] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=368,758 loaded_state=False
+[16:58:31] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[level] mean CE over the last 200 chunks: 4.2630
+[level] mean CE over the last 200 chunks: 4.1318
+[level] mean CE over the last 200 chunks: 3.6363
+[level] mean CE over the last 200 chunks: 2.9913
+[16:58:55] epoch 1/5 batch 20/332 loss 0.82663 (level 0.33007 corr 0.5366) lr 9.66e-05 1.18s/batch gpu 1.96GB rss 3.62GB
+[level] mean CE over the last 200 chunks: 2.8842
+[level] mean CE over the last 200 chunks: 2.4803
+[level] mean CE over the last 200 chunks: 2.2620
+[level] mean CE over the last 200 chunks: 2.1191
+[16:59:16] epoch 1/5 batch 40/332 loss 0.66182 (level 0.26517 corr 0.3985) lr 1.93e-04 1.12s/batch gpu 1.96GB rss 3.63GB
+[level] mean CE over the last 200 chunks: 1.9212
+[level] mean CE over the last 200 chunks: 1.8380
+[level] mean CE over the last 200 chunks: 1.8341
+[level] mean CE over the last 200 chunks: 1.7115
+[16:59:47] epoch 1/5 batch 60/332 loss 0.57101 (level 0.23184 corr 0.3379) lr 2.89e-04 1.26s/batch gpu 1.96GB rss 3.63GB
+[level] mean CE over the last 200 chunks: 1.7611
+[level] mean CE over the last 200 chunks: 1.6621
+[level] mean CE over the last 200 chunks: 1.7293
+[level] mean CE over the last 200 chunks: 1.6643
+[17:00:38] epoch 1/5 batch 80/332 loss 0.51470 (level 0.20882 corr 0.3002) lr 3.86e-04 1.58s/batch gpu 1.96GB rss 3.19GB
+[level] mean CE over the last 200 chunks: 1.8398
+[level] mean CE over the last 200 chunks: 1.6742
+[level] mean CE over the last 200 chunks: 1.8480
+[level] mean CE over the last 200 chunks: 1.6710
+[17:01:46] epoch 1/5 batch 100/332 loss 0.47888 (level 0.19278 corr 0.2720) lr 4.00e-04 1.95s/batch gpu 1.96GB rss 3.21GB
+[level] mean CE over the last 200 chunks: 1.6318
+[level] mean CE over the last 200 chunks: 1.6790
+[level] mean CE over the last 200 chunks: 1.6535
+[level] mean CE over the last 200 chunks: 1.6584
+[17:02:23] epoch 1/5 batch 120/332 loss 0.45221 (level 0.18105 corr 0.2536) lr 3.99e-04 1.93s/batch gpu 1.96GB rss 3.23GB
+[level] mean CE over the last 200 chunks: 1.6985
+[level] mean CE over the last 200 chunks: 1.6999
+[level] mean CE over the last 200 chunks: 1.6772
+[level] mean CE over the last 200 chunks: 1.6388
+[17:02:47] epoch 1/5 batch 140/332 loss 0.43351 (level 0.17279 corr 0.2395) lr 3.99e-04 1.83s/batch gpu 1.96GB rss 3.25GB
+[level] mean CE over the last 200 chunks: 1.8296
+[level] mean CE over the last 200 chunks: 1.6905
+[level] mean CE over the last 200 chunks: 1.7058
+[level] mean CE over the last 200 chunks: 1.6499
+[17:03:08] epoch 1/5 batch 160/332 loss 0.41804 (level 0.16502 corr 0.2267) lr 3.98e-04 1.73s/batch gpu 1.96GB rss 3.27GB
+[level] mean CE over the last 200 chunks: 1.6434
+[level] mean CE over the last 200 chunks: 1.6347
+[level] mean CE over the last 200 chunks: 1.6996
+[level] mean CE over the last 200 chunks: 1.6187
+[17:03:28] epoch 1/5 batch 180/332 loss 0.40458 (level 0.15834 corr 0.2171) lr 3.96e-04 1.65s/batch gpu 1.96GB rss 3.29GB
+[level] mean CE over the last 200 chunks: 1.7066
+[level] mean CE over the last 200 chunks: 1.6656
+[level] mean CE over the last 200 chunks: 1.6178
+[level] mean CE over the last 200 chunks: 1.5965
+[17:03:49] epoch 1/5 batch 200/332 loss 0.39423 (level 0.15339 corr 0.2095) lr 3.95e-04 1.59s/batch gpu 1.96GB rss 3.30GB
+[level] mean CE over the last 200 chunks: 1.6692
+[level] mean CE over the last 200 chunks: 1.6425
+[level] mean CE over the last 200 chunks: 1.6489
+[level] mean CE over the last 200 chunks: 1.6099
+[17:04:10] epoch 1/5 batch 220/332 loss 0.38509 (level 0.14885 corr 0.2026) lr 3.93e-04 1.54s/batch gpu 1.96GB rss 3.32GB
+[level] mean CE over the last 200 chunks: 1.6564
+[level] mean CE over the last 200 chunks: 1.7251
+[level] mean CE over the last 200 chunks: 1.6699
+[level] mean CE over the last 200 chunks: 1.6210
+[17:04:31] epoch 1/5 batch 240/332 loss 0.37807 (level 0.14542 corr 0.1969) lr 3.91e-04 1.50s/batch gpu 1.96GB rss 3.32GB
+[level] mean CE over the last 200 chunks: 1.6060
+[level] mean CE over the last 200 chunks: 1.5872
+[level] mean CE over the last 200 chunks: 1.5848
+[level] mean CE over the last 200 chunks: 1.6597
+[17:04:52] epoch 1/5 batch 260/332 loss 0.37179 (level 0.14259 corr 0.1925) lr 3.88e-04 1.46s/batch gpu 1.96GB rss 3.33GB
+[level] mean CE over the last 200 chunks: 1.6731
+[level] mean CE over the last 200 chunks: 1.5753
+[level] mean CE over the last 200 chunks: 1.6831
+[level] mean CE over the last 200 chunks: 1.6450
+[17:05:13] epoch 1/5 batch 280/332 loss 0.36633 (level 0.13988 corr 0.1882) lr 3.85e-04 1.44s/batch gpu 1.96GB rss 3.33GB
+[level] mean CE over the last 200 chunks: 1.5980
+[level] mean CE over the last 200 chunks: 1.5936
+[level] mean CE over the last 200 chunks: 1.5913
+[level] mean CE over the last 200 chunks: 1.5887
+[17:05:34] epoch 1/5 batch 300/332 loss 0.36144 (level 0.13768 corr 0.1850) lr 3.82e-04 1.41s/batch gpu 1.96GB rss 3.21GB
+[level] mean CE over the last 200 chunks: 1.6166
+[level] mean CE over the last 200 chunks: 1.6108
+[level] mean CE over the last 200 chunks: 1.6372
+[level] mean CE over the last 200 chunks: 1.6439
+[17:05:54] epoch 1/5 batch 320/332 loss 0.35746 (level 0.13586 corr 0.1820) lr 3.79e-04 1.38s/batch gpu 1.96GB rss 3.13GB
+[level] mean CE over the last 200 chunks: 1.6980
+[level] mean CE over the last 200 chunks: 1.6716
+[17:06:06] epoch 1/5 batch 332/332 loss 0.35532 (level 0.13473 corr 0.1801) lr 3.77e-04 1.37s/batch gpu 1.96GB rss 2.15GB
+[17:06:12] epoch 1 eval (256 seqs, EMA): WP 0.668117 (t0 0.652587 t1 0.683646)
+[level] mean CE over the last 200 chunks: 1.6088
+[level] mean CE over the last 200 chunks: 1.6859
+[level] mean CE over the last 200 chunks: 1.6875
+[level] mean CE over the last 200 chunks: 1.5748
+[17:06:33] epoch 2/5 batch 20/332 loss 0.29207 (level 0.10259 corr 0.1297) lr 3.73e-04 1.06s/batch gpu 1.97GB rss 2.97GB
+[level] mean CE over the last 200 chunks: 1.6227
+[level] mean CE over the last 200 chunks: 1.6349
+[level] mean CE over the last 200 chunks: 1.6380
+[level] mean CE over the last 200 chunks: 1.6461
+[17:06:53] epoch 2/5 batch 40/332 loss 0.29321 (level 0.10369 corr 0.1286) lr 3.69e-04 1.04s/batch gpu 1.97GB rss 2.97GB
+[level] mean CE over the last 200 chunks: 1.6233
+[level] mean CE over the last 200 chunks: 1.6045
+[level] mean CE over the last 200 chunks: 1.5834
+[level] mean CE over the last 200 chunks: 1.7318
+[17:07:14] epoch 2/5 batch 60/332 loss 0.29157 (level 0.10275 corr 0.1281) lr 3.64e-04 1.04s/batch gpu 1.97GB rss 2.96GB
+[level] mean CE over the last 200 chunks: 1.6248
+[level] mean CE over the last 200 chunks: 1.6085
+[level] mean CE over the last 200 chunks: 1.5668
+[level] mean CE over the last 200 chunks: 1.6133
+[17:07:35] epoch 2/5 batch 80/332 loss 0.29041 (level 0.10241 corr 0.1286) lr 3.60e-04 1.04s/batch gpu 1.97GB rss 2.93GB
+[level] mean CE over the last 200 chunks: 1.6445
+[level] mean CE over the last 200 chunks: 1.6252
+[level] mean CE over the last 200 chunks: 1.6146
+[level] mean CE over the last 200 chunks: 1.6302
+[17:07:55] epoch 2/5 batch 100/332 loss 0.29082 (level 0.10266 corr 0.1290) lr 3.55e-04 1.03s/batch gpu 1.97GB rss 2.86GB
+[level] mean CE over the last 200 chunks: 1.5982
+[level] mean CE over the last 200 chunks: 1.5927
+[level] mean CE over the last 200 chunks: 1.6335
+[level] mean CE over the last 200 chunks: 1.6703
+[17:08:16] epoch 2/5 batch 120/332 loss 0.29084 (level 0.10257 corr 0.1292) lr 3.50e-04 1.03s/batch gpu 1.97GB rss 2.83GB
+[level] mean CE over the last 200 chunks: 1.6545
+[level] mean CE over the last 200 chunks: 1.6467
+[level] mean CE over the last 200 chunks: 1.6513
+[level] mean CE over the last 200 chunks: 1.6582
+[17:08:36] epoch 2/5 batch 140/332 loss 0.29066 (level 0.10216 corr 0.1291) lr 3.45e-04 1.03s/batch gpu 1.97GB rss 2.80GB
+[level] mean CE over the last 200 chunks: 1.6176
+[level] mean CE over the last 200 chunks: 1.6016
+[level] mean CE over the last 200 chunks: 1.5847
+[level] mean CE over the last 200 chunks: 1.6296
+[17:08:57] epoch 2/5 batch 160/332 loss 0.28995 (level 0.10175 corr 0.1291) lr 3.39e-04 1.03s/batch gpu 1.97GB rss 2.76GB
+[level] mean CE over the last 200 chunks: 1.5596
+[level] mean CE over the last 200 chunks: 1.6167
+[level] mean CE over the last 200 chunks: 1.6399
+[level] mean CE over the last 200 chunks: 1.5989
+[17:09:18] epoch 2/5 batch 180/332 loss 0.28966 (level 0.10171 corr 0.1287) lr 3.33e-04 1.03s/batch gpu 1.97GB rss 2.74GB
+[level] mean CE over the last 200 chunks: 1.6177
+[level] mean CE over the last 200 chunks: 1.5413
+[level] mean CE over the last 200 chunks: 1.6077
+[level] mean CE over the last 200 chunks: 1.6061
+[17:09:38] epoch 2/5 batch 200/332 loss 0.28915 (level 0.10153 corr 0.1295) lr 3.27e-04 1.03s/batch gpu 1.97GB rss 2.67GB
+[level] mean CE over the last 200 chunks: 1.6935
+[level] mean CE over the last 200 chunks: 1.6676
+[level] mean CE over the last 200 chunks: 1.6801
+[level] mean CE over the last 200 chunks: 1.5895
+[17:09:59] epoch 2/5 batch 220/332 loss 0.28907 (level 0.10126 corr 0.1287) lr 3.21e-04 1.03s/batch gpu 1.97GB rss 2.67GB
+[level] mean CE over the last 200 chunks: 1.6046
+[level] mean CE over the last 200 chunks: 1.6323
+[level] mean CE over the last 200 chunks: 1.5201
+[level] mean CE over the last 200 chunks: 1.5611
+[17:10:28] epoch 2/5 batch 240/332 loss 0.28845 (level 0.10098 corr 0.1288) lr 3.15e-04 1.07s/batch gpu 1.97GB rss 2.66GB
+[level] mean CE over the last 200 chunks: 1.5779
+[level] mean CE over the last 200 chunks: 1.5948
+[level] mean CE over the last 200 chunks: 1.5499
+[level] mean CE over the last 200 chunks: 1.6225
+[17:11:36] epoch 2/5 batch 260/332 loss 0.28812 (level 0.10080 corr 0.1285) lr 3.09e-04 1.25s/batch gpu 1.97GB rss 2.57GB
+[level] mean CE over the last 200 chunks: 1.6799
+[level] mean CE over the last 200 chunks: 1.6721
+[level] mean CE over the last 200 chunks: 1.6068
+[level] mean CE over the last 200 chunks: 1.6320
+[17:12:45] epoch 2/5 batch 280/332 loss 0.28794 (level 0.10064 corr 0.1282) lr 3.02e-04 1.40s/batch gpu 1.97GB rss 2.52GB
+[level] mean CE over the last 200 chunks: 1.6168
+[level] mean CE over the last 200 chunks: 1.6799
+[level] mean CE over the last 200 chunks: 1.5935
+[level] mean CE over the last 200 chunks: 1.6043
+[17:13:53] epoch 2/5 batch 300/332 loss 0.28779 (level 0.10049 corr 0.1279) lr 2.95e-04 1.54s/batch gpu 1.97GB rss 2.41GB
+[level] mean CE over the last 200 chunks: 1.6002
+[level] mean CE over the last 200 chunks: 1.6059
+[level] mean CE over the last 200 chunks: 1.6402
+[level] mean CE over the last 200 chunks: 1.5605
+[17:15:01] epoch 2/5 batch 320/332 loss 0.28756 (level 0.10040 corr 0.1279) lr 2.88e-04 1.65s/batch gpu 1.97GB rss 2.32GB
+[level] mean CE over the last 200 chunks: 1.6091
+[level] mean CE over the last 200 chunks: 1.6372
+[17:15:41] epoch 2/5 batch 332/332 loss 0.28743 (level 0.10033 corr 0.1280) lr 2.84e-04 1.72s/batch gpu 1.97GB rss 1.27GB
+[17:15:59] epoch 2 eval (256 seqs, EMA): WP 0.671691 (t0 0.656098 t1 0.687283)
+[level] mean CE over the last 200 chunks: 1.5620
+[level] mean CE over the last 200 chunks: 1.6117
+[level] mean CE over the last 200 chunks: 1.6175
+[level] mean CE over the last 200 chunks: 1.6315
+[17:17:11] epoch 3/5 batch 20/332 loss 0.28487 (level 0.09855 corr 0.1239) lr 2.77e-04 3.59s/batch gpu 1.97GB rss 2.09GB
+[level] mean CE over the last 200 chunks: 1.6327
+[level] mean CE over the last 200 chunks: 1.6483
+[level] mean CE over the last 200 chunks: 1.6026
+[level] mean CE over the last 200 chunks: 1.6035
+[17:18:19] epoch 3/5 batch 40/332 loss 0.28366 (level 0.09772 corr 0.1231) lr 2.70e-04 3.50s/batch gpu 1.97GB rss 1.97GB
+[level] mean CE over the last 200 chunks: 1.5918
+[level] mean CE over the last 200 chunks: 1.6160
+[level] mean CE over the last 200 chunks: 1.5685
+[level] mean CE over the last 200 chunks: 1.6653
+[17:19:27] epoch 3/5 batch 60/332 loss 0.28412 (level 0.09791 corr 0.1236) lr 2.62e-04 3.46s/batch gpu 1.97GB rss 1.87GB
+[level] mean CE over the last 200 chunks: 1.6288
+[level] mean CE over the last 200 chunks: 1.5387
+[level] mean CE over the last 200 chunks: 1.6131
+[level] mean CE over the last 200 chunks: 1.5936
+[17:20:35] epoch 3/5 batch 80/332 loss 0.28272 (level 0.09710 corr 0.1237) lr 2.55e-04 3.44s/batch gpu 1.97GB rss 1.80GB
+[level] mean CE over the last 200 chunks: 1.6172
+[level] mean CE over the last 200 chunks: 1.6191
+[level] mean CE over the last 200 chunks: 1.5803
+[level] mean CE over the last 200 chunks: 1.6170
+[17:21:43] epoch 3/5 batch 100/332 loss 0.28273 (level 0.09754 corr 0.1243) lr 2.47e-04 3.44s/batch gpu 1.97GB rss 1.83GB
+[level] mean CE over the last 200 chunks: 1.5176
+[level] mean CE over the last 200 chunks: 1.6570
+[level] mean CE over the last 200 chunks: 1.5952
+[level] mean CE over the last 200 chunks: 1.5895
+[17:22:52] epoch 3/5 batch 120/332 loss 0.28202 (level 0.09700 corr 0.1236) lr 2.40e-04 3.44s/batch gpu 1.97GB rss 1.86GB
+[level] mean CE over the last 200 chunks: 1.5599
+[level] mean CE over the last 200 chunks: 1.6412
+[level] mean CE over the last 200 chunks: 1.6895
+[level] mean CE over the last 200 chunks: 1.6264
+[17:24:01] epoch 3/5 batch 140/332 loss 0.28275 (level 0.09717 corr 0.1233) lr 2.32e-04 3.44s/batch gpu 1.97GB rss 1.89GB
+[level] mean CE over the last 200 chunks: 1.6254
+[level] mean CE over the last 200 chunks: 1.5702
+[level] mean CE over the last 200 chunks: 1.5853
+[level] mean CE over the last 200 chunks: 1.5672
+[17:25:09] epoch 3/5 batch 160/332 loss 0.28213 (level 0.09709 corr 0.1237) lr 2.24e-04 3.43s/batch gpu 1.97GB rss 1.91GB
+[level] mean CE over the last 200 chunks: 1.5614
+[level] mean CE over the last 200 chunks: 1.6466
+[level] mean CE over the last 200 chunks: 1.5879
+[level] mean CE over the last 200 chunks: 1.6657
+[17:26:17] epoch 3/5 batch 180/332 loss 0.28258 (level 0.09733 corr 0.1236) lr 2.17e-04 3.43s/batch gpu 1.97GB rss 1.94GB
+[level] mean CE over the last 200 chunks: 1.6133
+[level] mean CE over the last 200 chunks: 1.6083
+[level] mean CE over the last 200 chunks: 1.5793
+[level] mean CE over the last 200 chunks: 1.6363
+[17:27:25] epoch 3/5 batch 200/332 loss 0.28258 (level 0.09726 corr 0.1236) lr 2.09e-04 3.43s/batch gpu 1.97GB rss 1.97GB
+[level] mean CE over the last 200 chunks: 1.6274
+[level] mean CE over the last 200 chunks: 1.5939
+[level] mean CE over the last 200 chunks: 1.6010
+[level] mean CE over the last 200 chunks: 1.5553
+[17:28:34] epoch 3/5 batch 220/332 loss 0.28233 (level 0.09714 corr 0.1233) lr 2.01e-04 3.43s/batch gpu 1.97GB rss 2.00GB
+[level] mean CE over the last 200 chunks: 1.6842
+[level] mean CE over the last 200 chunks: 1.6055
+[level] mean CE over the last 200 chunks: 1.5885
+[level] mean CE over the last 200 chunks: 1.5718
+[17:29:43] epoch 3/5 batch 240/332 loss 0.28215 (level 0.09697 corr 0.1233) lr 1.94e-04 3.43s/batch gpu 1.97GB rss 2.03GB
+[level] mean CE over the last 200 chunks: 1.6000
+[level] mean CE over the last 200 chunks: 1.5858
+[level] mean CE over the last 200 chunks: 1.5887
+[level] mean CE over the last 200 chunks: 1.5450
+[17:30:51] epoch 3/5 batch 260/332 loss 0.28159 (level 0.09672 corr 0.1232) lr 1.86e-04 3.43s/batch gpu 1.97GB rss 2.05GB
+[level] mean CE over the last 200 chunks: 1.6093
+[level] mean CE over the last 200 chunks: 1.6185
+[level] mean CE over the last 200 chunks: 1.5789
+[level] mean CE over the last 200 chunks: 1.6146
+[17:32:00] epoch 3/5 batch 280/332 loss 0.28179 (level 0.09687 corr 0.1232) lr 1.78e-04 3.43s/batch gpu 1.97GB rss 2.07GB
+[level] mean CE over the last 200 chunks: 1.6186
+[level] mean CE over the last 200 chunks: 1.5726
+[level] mean CE over the last 200 chunks: 1.6134
+[level] mean CE over the last 200 chunks: 1.6147
+[17:33:08] epoch 3/5 batch 300/332 loss 0.28170 (level 0.09683 corr 0.1233) lr 1.71e-04 3.43s/batch gpu 1.97GB rss 2.09GB
+[level] mean CE over the last 200 chunks: 1.6044
+[level] mean CE over the last 200 chunks: 1.6029
+[level] mean CE over the last 200 chunks: 1.6264
+[level] mean CE over the last 200 chunks: 1.5535
+[17:34:17] epoch 3/5 batch 320/332 loss 0.28176 (level 0.09693 corr 0.1234) lr 1.63e-04 3.43s/batch gpu 1.97GB rss 2.12GB
+[level] mean CE over the last 200 chunks: 1.5790
+[level] mean CE over the last 200 chunks: 1.6443
+[level] mean CE over the last 200 chunks: 1.6268
+[17:34:58] epoch 3/5 batch 332/332 loss 0.28158 (level 0.09676 corr 0.1232) lr 1.58e-04 3.43s/batch gpu 1.97GB rss 1.16GB
+[17:35:16] epoch 3 eval (256 seqs, EMA): WP 0.673067 (t0 0.657691 t1 0.688444)
+[level] mean CE over the last 200 chunks: 1.5596
+[level] mean CE over the last 200 chunks: 1.5595
+[level] mean CE over the last 200 chunks: 1.6705
+[level] mean CE over the last 200 chunks: 1.5557
+[17:36:27] epoch 4/5 batch 20/332 loss 0.27824 (level 0.09409 corr 0.1211) lr 1.51e-04 3.52s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.5732
+[level] mean CE over the last 200 chunks: 1.6104
+[level] mean CE over the last 200 chunks: 1.5815
+[level] mean CE over the last 200 chunks: 1.5010
+[17:37:36] epoch 4/5 batch 40/332 loss 0.27647 (level 0.09436 corr 0.1228) lr 1.44e-04 3.48s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.5610
+[level] mean CE over the last 200 chunks: 1.5653
+[level] mean CE over the last 200 chunks: 1.6354
+[level] mean CE over the last 200 chunks: 1.6130
+[17:38:44] epoch 4/5 batch 60/332 loss 0.27747 (level 0.09474 corr 0.1232) lr 1.36e-04 3.46s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.5391
+[level] mean CE over the last 200 chunks: 1.6386
+[level] mean CE over the last 200 chunks: 1.5672
+[level] mean CE over the last 200 chunks: 1.6856
+[17:39:53] epoch 4/5 batch 80/332 loss 0.27770 (level 0.09448 corr 0.1215) lr 1.29e-04 3.46s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.6290
+[level] mean CE over the last 200 chunks: 1.6516
+[level] mean CE over the last 200 chunks: 1.6062
+[level] mean CE over the last 200 chunks: 1.6100
+[17:41:02] epoch 4/5 batch 100/332 loss 0.27837 (level 0.09459 corr 0.1216) lr 1.22e-04 3.46s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.5668
+[level] mean CE over the last 200 chunks: 1.6545
+[level] mean CE over the last 200 chunks: 1.6597
+[level] mean CE over the last 200 chunks: 1.6017
+[17:42:11] epoch 4/5 batch 120/332 loss 0.27896 (level 0.09483 corr 0.1213) lr 1.15e-04 3.45s/batch gpu 1.97GB rss 2.14GB
+[level] mean CE over the last 200 chunks: 1.5857
+[level] mean CE over the last 200 chunks: 1.6100
+[level] mean CE over the last 200 chunks: 1.5673
+[level] mean CE over the last 200 chunks: 1.5513
+[17:42:35] epoch 4/5 batch 140/332 loss 0.27928 (level 0.09526 corr 0.1221) lr 1.09e-04 3.13s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6024
+[level] mean CE over the last 200 chunks: 1.6078
+[level] mean CE over the last 200 chunks: 1.5697
+[level] mean CE over the last 200 chunks: 1.5638
+[17:42:56] epoch 4/5 batch 160/332 loss 0.27875 (level 0.09495 corr 0.1215) lr 1.02e-04 2.87s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6545
+[level] mean CE over the last 200 chunks: 1.5331
+[level] mean CE over the last 200 chunks: 1.6002
+[level] mean CE over the last 200 chunks: 1.5455
+[17:43:16] epoch 4/5 batch 180/332 loss 0.27881 (level 0.09521 corr 0.1219) lr 9.55e-05 2.67s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5547
+[level] mean CE over the last 200 chunks: 1.6035
+[level] mean CE over the last 200 chunks: 1.5831
+[level] mean CE over the last 200 chunks: 1.5648
+[17:43:38] epoch 4/5 batch 200/332 loss 0.27809 (level 0.09467 corr 0.1214) lr 8.92e-05 2.51s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6747
+[level] mean CE over the last 200 chunks: 1.6329
+[level] mean CE over the last 200 chunks: 1.5894
+[level] mean CE over the last 200 chunks: 1.5482
+[17:44:02] epoch 4/5 batch 220/332 loss 0.27825 (level 0.09475 corr 0.1213) lr 8.32e-05 2.39s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6091
+[level] mean CE over the last 200 chunks: 1.5625
+[level] mean CE over the last 200 chunks: 1.5329
+[level] mean CE over the last 200 chunks: 1.7064
+[17:44:25] epoch 4/5 batch 240/332 loss 0.27801 (level 0.09446 corr 0.1207) lr 7.73e-05 2.29s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6869
+[level] mean CE over the last 200 chunks: 1.6272
+[level] mean CE over the last 200 chunks: 1.5633
+[level] mean CE over the last 200 chunks: 1.5021
+[17:44:49] epoch 4/5 batch 260/332 loss 0.27808 (level 0.09460 corr 0.1208) lr 7.16e-05 2.20s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5587
+[level] mean CE over the last 200 chunks: 1.6625
+[level] mean CE over the last 200 chunks: 1.5222
+[level] mean CE over the last 200 chunks: 1.6272
+[17:45:13] epoch 4/5 batch 280/332 loss 0.27821 (level 0.09470 corr 0.1211) lr 6.62e-05 2.13s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5886
+[level] mean CE over the last 200 chunks: 1.6150
+[level] mean CE over the last 200 chunks: 1.6079
+[level] mean CE over the last 200 chunks: 1.5479
+[17:45:36] epoch 4/5 batch 300/332 loss 0.27816 (level 0.09469 corr 0.1210) lr 6.09e-05 2.06s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5832
+[level] mean CE over the last 200 chunks: 1.5378
+[level] mean CE over the last 200 chunks: 1.5914
+[level] mean CE over the last 200 chunks: 1.6289
+[17:45:59] epoch 4/5 batch 320/332 loss 0.27795 (level 0.09449 corr 0.1210) lr 5.59e-05 2.01s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6537
+[level] mean CE over the last 200 chunks: 1.6006
+[17:46:13] epoch 4/5 batch 332/332 loss 0.27827 (level 0.09470 corr 0.1211) lr 5.30e-05 1.98s/batch gpu 1.97GB rss 1.17GB
+[17:46:20] epoch 4 eval (256 seqs, EMA): WP 0.673062 (t0 0.657376 t1 0.688747)
+[level] mean CE over the last 200 chunks: 1.6031
+[level] mean CE over the last 200 chunks: 1.6097
+[level] mean CE over the last 200 chunks: 1.5946
+[level] mean CE over the last 200 chunks: 1.5532
+[17:46:44] epoch 5/5 batch 20/332 loss 0.27656 (level 0.09417 corr 0.1172) lr 4.84e-05 1.22s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5768
+[level] mean CE over the last 200 chunks: 1.5911
+[level] mean CE over the last 200 chunks: 1.6131
+[level] mean CE over the last 200 chunks: 1.5535
+[17:47:07] epoch 5/5 batch 40/332 loss 0.27580 (level 0.09387 corr 0.1205) lr 4.40e-05 1.19s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5745
+[level] mean CE over the last 200 chunks: 1.6028
+[level] mean CE over the last 200 chunks: 1.5396
+[level] mean CE over the last 200 chunks: 1.6308
+[17:47:31] epoch 5/5 batch 60/332 loss 0.27589 (level 0.09356 corr 0.1196) lr 3.99e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5787
+[level] mean CE over the last 200 chunks: 1.6301
+[level] mean CE over the last 200 chunks: 1.5937
+[level] mean CE over the last 200 chunks: 1.6213
+[17:47:54] epoch 5/5 batch 80/332 loss 0.27594 (level 0.09311 corr 0.1191) lr 3.60e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6226
+[level] mean CE over the last 200 chunks: 1.6082
+[level] mean CE over the last 200 chunks: 1.5476
+[level] mean CE over the last 200 chunks: 1.5486
+[17:48:17] epoch 5/5 batch 100/332 loss 0.27639 (level 0.09365 corr 0.1198) lr 3.24e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5983
+[level] mean CE over the last 200 chunks: 1.6503
+[level] mean CE over the last 200 chunks: 1.5601
+[level] mean CE over the last 200 chunks: 1.5991
+[17:48:41] epoch 5/5 batch 120/332 loss 0.27660 (level 0.09369 corr 0.1194) lr 2.91e-05 1.17s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6123
+[level] mean CE over the last 200 chunks: 1.5937
+[level] mean CE over the last 200 chunks: 1.5852
+[level] mean CE over the last 200 chunks: 1.5575
+[17:49:04] epoch 5/5 batch 140/332 loss 0.27602 (level 0.09346 corr 0.1189) lr 2.61e-05 1.17s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5621
+[level] mean CE over the last 200 chunks: 1.6046
+[level] mean CE over the last 200 chunks: 1.6330
+[level] mean CE over the last 200 chunks: 1.5774
+[17:49:28] epoch 5/5 batch 160/332 loss 0.27599 (level 0.09329 corr 0.1185) lr 2.33e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5860
+[level] mean CE over the last 200 chunks: 1.5998
+[level] mean CE over the last 200 chunks: 1.5824
+[level] mean CE over the last 200 chunks: 1.6664
+[17:49:52] epoch 5/5 batch 180/332 loss 0.27586 (level 0.09306 corr 0.1180) lr 2.09e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5476
+[level] mean CE over the last 200 chunks: 1.5936
+[level] mean CE over the last 200 chunks: 1.5254
+[level] mean CE over the last 200 chunks: 1.6233
+[17:50:15] epoch 5/5 batch 200/332 loss 0.27589 (level 0.09316 corr 0.1181) lr 1.87e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6701
+[level] mean CE over the last 200 chunks: 1.5456
+[level] mean CE over the last 200 chunks: 1.6313
+[level] mean CE over the last 200 chunks: 1.5954
+[17:50:38] epoch 5/5 batch 220/332 loss 0.27576 (level 0.09302 corr 0.1180) lr 1.68e-05 1.17s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5976
+[level] mean CE over the last 200 chunks: 1.6342
+[level] mean CE over the last 200 chunks: 1.5052
+[level] mean CE over the last 200 chunks: 1.6612
+[17:51:02] epoch 5/5 batch 240/332 loss 0.27551 (level 0.09279 corr 0.1176) lr 1.53e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6110
+[level] mean CE over the last 200 chunks: 1.5933
+[level] mean CE over the last 200 chunks: 1.6073
+[level] mean CE over the last 200 chunks: 1.5207
+[17:51:26] epoch 5/5 batch 260/332 loss 0.27597 (level 0.09315 corr 0.1185) lr 1.40e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5445
+[level] mean CE over the last 200 chunks: 1.6231
+[level] mean CE over the last 200 chunks: 1.5364
+[level] mean CE over the last 200 chunks: 1.5536
+[17:51:49] epoch 5/5 batch 280/332 loss 0.27597 (level 0.09323 corr 0.1188) lr 1.31e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.6428
+[level] mean CE over the last 200 chunks: 1.5874
+[level] mean CE over the last 200 chunks: 1.5425
+[level] mean CE over the last 200 chunks: 1.6661
+[17:52:13] epoch 5/5 batch 300/332 loss 0.27615 (level 0.09334 corr 0.1190) lr 1.24e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5817
+[level] mean CE over the last 200 chunks: 1.5757
+[level] mean CE over the last 200 chunks: 1.6210
+[level] mean CE over the last 200 chunks: 1.5656
+[17:52:36] epoch 5/5 batch 320/332 loss 0.27631 (level 0.09349 corr 0.1192) lr 1.21e-05 1.18s/batch gpu 1.97GB rss 2.15GB
+[level] mean CE over the last 200 chunks: 1.5534
+[level] mean CE over the last 200 chunks: 1.5717
+[level] mean CE over the last 200 chunks: 1.6236
+[17:52:49] epoch 5/5 batch 332/332 loss 0.27631 (level 0.09350 corr 0.1193) lr 1.20e-05 1.17s/batch gpu 1.97GB rss 1.18GB
+[17:52:56] epoch 5 eval (256 seqs, EMA): WP 0.673246 (t0 0.657424 t1 0.689068)
+[17:52:56] done

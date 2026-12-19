@@ -1,0 +1,9 @@
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+solc_HS_HS1_ft2_e3q8.zip: engine c
+solc_HS_HS2_ft2_e3q8.zip: engine c
+timing rows: valid group 209, a6 marker rows 16.7%
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_BT_L3H320_ft2_e3i8.zip                         94.2 us/row (reps 93, 95, 94, 96, 92) | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.2 min (x1.25 margin)
+  solc_HS_HS1_ft2_e3q8.zip                            81.8 us/row (reps 82, 82, 82, 82, 82) | x0.87 vs reference | projected 36.9 min (x1.0) .. 46.2 min (x1.25 margin)
+  solc_HS_HS2_ft2_e3q8.zip                            83.6 us/row (reps 85, 84, 84, 83, 83) | x0.89 vs reference | projected 37.8 min (x1.0) .. 47.2 min (x1.25 margin)

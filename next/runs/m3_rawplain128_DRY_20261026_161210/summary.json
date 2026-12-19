@@ -1,0 +1,97 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 0.2,
+      "n_eval": 2,
+      "wp": 0.14216530516884762,
+      "t0": 0.25454464529286924,
+      "t1": 0.02978596504482599,
+      "rows": 2146,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 2,
+          "wp_a": 0.14216530516884754,
+          "wp_b": 0.6948262086447969,
+          "delta": -0.5526609034759494,
+          "t0_delta": -0.38178031366223597,
+          "t1_delta": -0.7235414932896629,
+          "boot_mean": -0.5008373568061997,
+          "boot_se": 0.10940012644619604,
+          "ci95": [
+            -0.5951139749090515,
+            -0.32183616126322845
+          ],
+          "p_gt0": 0.0
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.9903626561164856,
+        "level": 0.8686323598027229,
+        "corr": 0.8115353435277939,
+        "jump": 0.0,
+        "delta": 0.0
+      },
+      "train_seconds": 0.8,
+      "batches": 1,
+      "global_step": 0,
+      "lr": 0.0004,
+      "dry_run": true
+    }
+  ],
+  "export": {
+    "nodes": 50,
+    "op_counts": {
+      "Add": 8,
+      "Clip": 2,
+      "Constant": 16,
+      "Div": 3,
+      "Erf": 2,
+      "GRU": 2,
+      "MatMul": 5,
+      "Mul": 5,
+      "Sigmoid": 1,
+      "Slice": 1,
+      "Squeeze": 2,
+      "Sub": 1,
+      "Transpose": 2
+    },
+    "opset": 14,
+    "bytes": 924941,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1"
+    ],
+    "parity_onnx_vs_torch_max_abs": 4.470348358154297e-08,
+    "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m3_rawplain128_DRY_20261026_161210\\export\\candidate_ort.zip",
+    "c2_package": {
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m3_rawplain128_DRY_20261026_161210\\export\\candidate_c2.zip",
+      "zip_bytes": 929286,
+      "fp16": true,
+      "md5": {
+        "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+        "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+        "weights.npz": "ad96b20e6c983a2059ea801a4f2d1e6f",
+        "model_fallback.onnx": "608b704a8489173443e2931f7c18427f"
+      }
+    },
+    "c2_engine_selected": "c",
+    "parity_c2_vs_onnx_max_abs": 3.9033591747283936e-05
+  },
+  "digests": {
+    "start_digest": "78d25d6bb94b7fa8",
+    "end_digest": "78d25d6bb94b7fa8"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\m3_rawplain128_DRY_20261026_161210"
+}

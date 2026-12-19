@@ -1,0 +1,8 @@
+{
+  "max_abs_weight_err": 0.0,
+  "warmup_weight_sum": 0.0,
+  "frac_scored": 0.0,
+  "u": null,
+  "w_floor": 0.1,
+  "scored_weight_share": 0.0
+}

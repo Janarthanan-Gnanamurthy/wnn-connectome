@@ -1,0 +1,100 @@
+{
+  "history": [
+    {
+      "epoch": 5,
+      "weights": "ema",
+      "eval_seconds": 17.8,
+      "n_eval": 256,
+      "wp": 0.6681798068241396,
+      "t0": 0.6548294277464696,
+      "t1": 0.6815301859018097,
+      "rows": 482543,
+      "vs_base": {
+        "base_cache": "D:\\wnn_connectome_starterpack\\next\\cache\\ckbest.npy",
+        "all": {
+          "n_seqs": 256,
+          "wp_a": 0.6681798068241397,
+          "wp_b": 0.6740255172493086,
+          "delta": -0.005845710425168904,
+          "t0_delta": -0.0035850977184325172,
+          "t1_delta": -0.00810632313190518,
+          "boot_mean": -0.00570985184219972,
+          "boot_se": 0.003479927347854647,
+          "ci95": [
+            -0.01371514501033567,
+            -0.0005939506882681873
+          ],
+          "p_gt0": 0.006
+        }
+      },
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 1.29986294727987,
+        "level": 1.2145012920283533,
+        "corr": 0.5303591199570303,
+        "jump": 0.05902888468486201,
+        "delta": 0.05712680807483446
+      },
+      "train_seconds": 573.2,
+      "batches": 382,
+      "global_step": 38200,
+      "lr": 1.2000210085127028e-05,
+      "dry_run": false
+    }
+  ],
+  "export": {
+    "nodes": 104,
+    "op_counts": {
+      "Add": 20,
+      "Clip": 1,
+      "Concat": 2,
+      "Constant": 20,
+      "Div": 6,
+      "Erf": 2,
+      "GRU": 2,
+      "MatMul": 7,
+      "Mul": 13,
+      "Pow": 4,
+      "ReduceMean": 8,
+      "Sigmoid": 3,
+      "Sqrt": 4,
+      "Squeeze": 2,
+      "Sub": 6,
+      "Transpose": 4
+    },
+    "opset": 14,
+    "bytes": 1430568,
+    "inputs": [
+      "stream_features",
+      "hidden_0",
+      "hidden_1"
+    ],
+    "outputs": [
+      "prediction",
+      "jump_prob",
+      "next_hidden_0",
+      "next_hidden_1"
+    ],
+    "parity_onnx_vs_torch_max_abs": 7.152557373046875e-07,
+    "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m2_ms128_s11_ep5_20261026_160129\\export\\candidate_ort.zip",
+    "c2_package": {
+      "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m2_ms128_s11_ep5_20261026_160129\\export\\candidate_c2.zip",
+      "zip_bytes": 1493685,
+      "fp16": true,
+      "md5": {
+        "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+        "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+        "weights.npz": "057e3d00134ae364b7962f4acfe0a91f",
+        "model_fallback.onnx": "bb4ed1e721560b706df3ff356152d9e1"
+      }
+    },
+    "c2_engine_selected": "c",
+    "parity_c2_vs_onnx_max_abs": 0.000245511531829834
+  },
+  "digests": {
+    "start_digest": "4c3e9c9e61354bb3",
+    "end_digest": "8950a00dce2b3cb7"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\m2_ms128_s11_ep5_20261026_160129"
+}

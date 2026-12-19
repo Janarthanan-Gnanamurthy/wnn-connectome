@@ -1,0 +1,12 @@
+a6 as a function of rows since the last marker (k):
+  k=   0 n=  85500 a6 mean -5.1993 sd 0.0000 min -5.1993 max -5.1993
+  k=   1 n=  54219 a6 mean -0.9232 sd 0.3634 min -1.5039 max +0.8035
+  k=   2 n=  40393 a6 mean -0.7072 sd 0.3828 min -1.4556 max +0.8995
+  k=   3 n=  26600 a6 mean -0.6051 sd 0.4152 min -1.4318 max +1.0997
+  k=   5 n=  18411 a6 mean -0.4269 sd 0.4286 min -1.4057 max +1.3213
+  k=  10 n=  11445 a6 mean -0.1690 sd 0.4252 min -1.1401 max +1.3633
+  k=  20 n=   6487 a6 mean +0.1031 sd 0.4428 min -0.8916 max +1.6681
+  k=  50 n=   2449 a6 mean +0.4863 sd 0.5060 min -0.7225 max +2.0613
+  k= 100 n=   1026 a6 mean +0.6925 sd 0.6075 min -0.6490 max +2.3011
+  k= 300 n=    262 a6 mean +0.8863 sd 0.7285 min -0.5200 max +2.4956
+R^2 of a6 on rows-since-marker (binned): 0.932

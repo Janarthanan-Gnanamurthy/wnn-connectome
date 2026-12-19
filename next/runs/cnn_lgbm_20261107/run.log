@@ -1,0 +1,30 @@
+[     3s] CNN params 124,324; R 1617 seqs, H 256 seqs
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\optim\lr_scheduler.py:227: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+[    38s] CNN epoch 1: train loss 1.7385 | H: peak-gate AUC 0.666, CNN value head WP 0.6273
+[    72s] CNN epoch 2: train loss 1.5678 | H: peak-gate AUC 0.688, CNN value head WP 0.6436
+[   105s] CNN epoch 3: train loss 1.5280 | H: peak-gate AUC 0.695, CNN value head WP 0.6487
+[   138s] CNN epoch 4: train loss 1.5102 | H: peak-gate AUC 0.695, CNN value head WP 0.6506
+[   145s] LightGBM training rows 571,162 x 564 features from 300 R seqs
+[   202s] LightGBM S target t0 trained on 571,162 rows
+[   245s] LightGBM A target t0 trained on 439,612 rows
+[   262s] LightGBM B target t0 trained on 131,550 rows
+[   317s] LightGBM S target t1 trained on 571,162 rows
+[   358s] LightGBM A target t1 trained on 438,077 rows
+[   376s] LightGBM B target t1 trained on 133,085 rows
+
+H (256 held-out seqs; everything trained on R):
+   LB-best GRU                                      WP 0.6798  (+0.0000)
+   1D CNN alone (value head)                        WP 0.6506  (-0.0292)
+   LightGBM alone (single regressor)                WP 0.6311  (-0.0487)
+   CNN-gated LightGBM experts, soft                 WP 0.6349  (-0.0449)
+   CNN-gated LightGBM experts, hard (gate > 0.3)    WP 0.5854  (-0.0944)
+   CNN-gated LightGBM experts, hard (gate > 0.5)    WP 0.5529  (-0.1269)
+   CNN-gated LightGBM experts, hard (gate > 0.7)    WP 0.5837  (-0.0961)
+   GRU + 0.1 x (soft experts - GRU)                 WP 0.6800  (+0.0002)
+   GRU + 0.1 x (CNN - GRU)                          WP 0.6798  (+0.0000)
+   GRU + 0.25 x (soft experts - GRU)                WP 0.6793  (-0.0005)
+   GRU + 0.25 x (CNN - GRU)                         WP 0.6788  (-0.0010)
+   CNN peak gate: AUC 0.695; when > 0.5 right 59% (base 23%), flags 3% of scored rows
+   peak reach (average prediction on |y| >= 1 rows / average |y|): GRU 0.50, CNN 0.44, LightGBM 0.41, gated soft 0.31, gated hard 0.5 0.22
+[   405s] done

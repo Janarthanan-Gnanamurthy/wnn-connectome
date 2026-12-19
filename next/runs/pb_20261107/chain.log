@@ -1,0 +1,63 @@
+[2026-11-07 15:50:44] waiting for the G3 chain (ADP_DONE)
+[2026-11-07 17:14:23] G3 chain done, GPU free
+[2026-11-07 17:14:23] START PB42_pre
+[2026-11-07 17:40:50] END PB42_pre exit=0
+[2026-11-07 17:40:50] START PB42_ft
+[2026-11-07 17:45:14] END PB42_ft exit=0
+[2026-11-07 17:45:15] START PB42_ftp
+[2026-11-07 17:49:45] END PB42_ftp exit=0
+pretrain, epoch 5 (all H):
+   seed 42: batch-Pearson 0.6719 vs control 0.6723 (-0.0004)
+   seed 43: missing
+
+prediction scale on H scored rows (|y|-weighted rms; share clipped at +-2):
+   control s42    rms t0 1.038 t1 1.057 | clipped 0.015%
+   control s43    rms t0 1.037 t1 1.056 | clipped 0.016%
+   PB s42 std-ft  rms t0 1.040 t1 1.055 | clipped 0.015%
+   PB s42 PB-ft   rms t0 1.031 t1 1.042 | clipped 0.005%
+
+== PB pretrain + standard fine-tune (primary)
+seed 42: PB 0.6755 vs control 0.6767 | gain -0.0012, drop best 3 -0.0018, drop worst 3 -0.0006, seqs helped 62%
+   by class: fine +0.0002 | u.241 +0.0002 | u.469 -0.0002 | coarse -0.0045 | unchained H -0.0006
+seed 43: missing (None, D:\wnn_connectome_starterpack\next\runs\ftD2_H_20261027_035214)
+
+== PB pretrain + PB fine-tune
+seed 42: PB 0.6754 vs control 0.6767 | gain -0.0013, drop best 3 -0.0021, drop worst 3 -0.0001, seqs helped 62%
+   by class: fine -0.0000 | u.241 +0.0001 | u.469 -0.0007 | coarse -0.0042 | unchained H -0.0001
+seed 43: missing (None, D:\wnn_connectome_starterpack\next\runs\ftD2_H_20261027_035214)
+
+seed noise (control s43 vs s42): gain +0.0003, drop best 3 -0.0014, helped 47%
+[2026-11-07 17:49:50] START PB43_pre
+[2026-11-07 18:15:53] END PB43_pre exit=0
+[2026-11-07 18:15:53] START PB43_ft
+[2026-11-07 18:20:17] END PB43_ft exit=0
+[2026-11-07 18:20:17] START PB43_ftp
+[2026-11-07 18:24:47] END PB43_ftp exit=0
+pretrain, epoch 5 (all H):
+   seed 42: batch-Pearson 0.6719 vs control 0.6723 (-0.0004)
+   seed 43: missing
+
+prediction scale on H scored rows (|y|-weighted rms; share clipped at +-2):
+   control s42    rms t0 1.038 t1 1.057 | clipped 0.015%
+   control s43    rms t0 1.037 t1 1.056 | clipped 0.016%
+   PB s42 std-ft  rms t0 1.040 t1 1.055 | clipped 0.015%
+   PB s42 PB-ft   rms t0 1.031 t1 1.042 | clipped 0.005%
+   PB s43 std-ft  rms t0 1.038 t1 1.054 | clipped 0.013%
+   PB s43 PB-ft   rms t0 1.031 t1 1.042 | clipped 0.008%
+
+== PB pretrain + standard fine-tune (primary)
+seed 42: PB 0.6755 vs control 0.6767 | gain -0.0012, drop best 3 -0.0018, drop worst 3 -0.0006, seqs helped 62%
+   by class: fine +0.0002 | u.241 +0.0002 | u.469 -0.0002 | coarse -0.0045 | unchained H -0.0006
+seed 43: PB 0.6747 vs control 0.6770 | gain -0.0024, drop best 3 -0.0028, drop worst 3 -0.0003, seqs helped 71%
+   by class: fine -0.0048 | u.241 -0.0003 | u.469 +0.0006 | coarse -0.0032 | unchained H -0.0027
+mean over seeds: gain -0.0018, drop best 3 -0.0023, seqs helped 66% -> FAIL (needs gain >= +0.003, drop best 3 > 0, helped > 50%)
+
+== PB pretrain + PB fine-tune
+seed 42: PB 0.6754 vs control 0.6767 | gain -0.0013, drop best 3 -0.0021, drop worst 3 -0.0001, seqs helped 62%
+   by class: fine -0.0000 | u.241 +0.0001 | u.469 -0.0007 | coarse -0.0042 | unchained H -0.0001
+seed 43: PB 0.6751 vs control 0.6770 | gain -0.0019, drop best 3 -0.0024, drop worst 3 +0.0002, seqs helped 68%
+   by class: fine -0.0049 | u.241 -0.0003 | u.469 +0.0002 | coarse -0.0015 | unchained H -0.0019
+mean over seeds: gain -0.0016, drop best 3 -0.0023, seqs helped 65% -> FAIL (needs gain >= +0.003, drop best 3 > 0, helped > 50%)
+
+seed noise (control s43 vs s42): gain +0.0003, drop best 3 -0.0014, helped 47%
+[2026-11-07 18:24:52] PB_DONE

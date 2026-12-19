@@ -1,0 +1,26 @@
+{
+  "split": "H",
+  "n_train": 2,
+  "n_eval": 2,
+  "n_eval_in_H": 2,
+  "eval_class_counts": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "train_class_counts": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "train_groups": [
+    0,
+    2
+  ],
+  "eval_groups": [
+    1,
+    6
+  ]
+}

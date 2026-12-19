@@ -1,0 +1,6 @@
+cls 0 (0.1254): rows 2985150 scored 0.126 | AUC state 0.634, since 0.519, since+state 0.639, until 0.560, seglen 0.540, since+until 0.567, all 0.642
+cls 1 (0.2413): rows 2985150 scored 0.076 | AUC state 0.618, since 0.538, since+state 0.618, until 0.538, seglen 0.507, since+until 0.570, all 0.641
+cls 2 (0.4685): rows 2985150 scored 0.033 | AUC state 0.594, since 0.521, since+state 0.610, until 0.664, seglen 0.580, since+until 0.679, all 0.701
+cls 3 (0.6569): rows 2985150 scored 0.125 | AUC state 0.619, since 0.690, since+state 0.693, until 0.627, seglen 0.693, since+until 0.722, all 0.719
+P(scored | tick sum s=-(k0+k1)), coarse: s=1 0.133 (2.15M rows), s=2 0.094 (0.74M rows), s<=0 0.17-0.22
+(150 valid sequences per class, rows>=99, half-split lookup tables; target-derived keys: joint (k0,k1) state, log2 rows since/until target change)

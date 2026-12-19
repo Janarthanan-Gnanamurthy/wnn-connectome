@@ -1,0 +1,7 @@
+{
+  "n_trainable": 2637414,
+  "loaded_optimizer_state": false,
+  "total_steps": 23240,
+  "batches_per_epoch": 166,
+  "chunks_per_seq": 20
+}

@@ -1,0 +1,33 @@
+class 3 fold 0: kappa [0.5, 0.75]
+class 2 fold 0: kappa [0.5, 0.5]
+class 3 fold 1: kappa [3.0, 1.5]
+class 2 fold 1: kappa [0.75, 1.0]
+class 1 fold 1: kappa [0.5, 0.75]
+class 1 fold 0: kappa [0.75, 0.75]
+class 0 fold 0: kappa [1.5, 1.5]
+class 0 fold 1: kappa [2.0, 1.5]
+-- u 0.125 (fine)
+   target                           flat 86.0%  jumps/1000  140  unwanted   0.0  peaks exact 1.000  peak precision 1.000  small exact 1.000  hist gap 0.00
+   LVpre + settling window          flat 86.7%  jumps/1000  133  unwanted  17.9  peaks exact 0.114  peak precision 0.068  small exact 0.190  hist gap 1.40
+   LVs + filter                     flat 86.0%  jumps/1000  140  unwanted  20.0  peaks exact 0.164  peak precision 0.050  small exact 0.162  hist gap 4.27
+   LVs + settling window            flat 86.3%  jumps/1000  137  unwanted  16.9  peaks exact 0.159  peak precision 0.049  small exact 0.164  hist gap 4.19
+-- u 0.241
+   target                           flat 91.0%  jumps/1000   90  unwanted   0.0  peaks exact 1.000  peak precision 1.000  small exact 1.000  hist gap 0.00
+   LVpre + settling window          flat 91.2%  jumps/1000   88  unwanted  18.1  peaks exact 0.147  peak precision 0.111  small exact 0.303  hist gap 0.65
+   LVs + filter                     flat 90.7%  jumps/1000   93  unwanted  20.4  peaks exact 0.247  peak precision 0.064  small exact 0.235  hist gap 2.66
+   LVs + settling window            flat 90.9%  jumps/1000   91  unwanted  17.3  peaks exact 0.240  peak precision 0.064  small exact 0.242  hist gap 2.57
+-- u 0.469
+   target                           flat 96.1%  jumps/1000   39  unwanted   0.0  peaks exact 1.000  peak precision 1.000  small exact 1.000  hist gap 0.00
+   LVpre + settling window          flat 96.0%  jumps/1000   40  unwanted  10.9  peaks exact 0.268  peak precision 0.226  small exact 0.260  hist gap 0.25
+   LVs + filter                     flat 95.6%  jumps/1000   44  unwanted  14.5  peaks exact 0.484  peak precision 0.160  small exact 0.120  hist gap 1.76
+   LVs + settling window            flat 95.8%  jumps/1000   42  unwanted  11.3  peaks exact 0.463  peak precision 0.156  small exact 0.127  hist gap 1.71
+-- u 0.657 (coarse)
+   target                           flat 88.6%  jumps/1000  114  unwanted   0.0  peaks exact 1.000  peak precision 1.000  small exact 1.000  hist gap 0.00
+   LVpre + settling window          flat 88.1%  jumps/1000  119  unwanted   4.8  peaks exact 0.362  peak precision 0.139  small exact 0.606  hist gap 0.55
+   LVs + filter                     flat 87.8%  jumps/1000  122  unwanted   7.4  peaks exact 0.519  peak precision 0.114  small exact 0.538  hist gap 1.02
+   LVs + settling window            flat 87.9%  jumps/1000  121  unwanted   5.3  peaks exact 0.508  peak precision 0.112  small exact 0.540  hist gap 1.01
+-- all classes
+   target                           flat 90.3%  jumps/1000   97  unwanted   0.0  peaks exact 1.000  peak precision 1.000  small exact 1.000  hist gap 0.00
+   LVpre + settling window          flat 90.3%  jumps/1000   97  unwanted  11.4  peaks exact 0.246  peak precision 0.146  small exact 0.397  hist gap 0.71
+   LVs + filter                     flat 89.8%  jumps/1000  102  unwanted  14.0  peaks exact 0.394  peak precision 0.110  small exact 0.323  hist gap 2.43
+   LVs + settling window            flat 90.0%  jumps/1000  100  unwanted  11.3  peaks exact 0.381  peak precision 0.108  small exact 0.327  hist gap 2.37

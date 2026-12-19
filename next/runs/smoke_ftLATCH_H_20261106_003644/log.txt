@@ -1,0 +1,10 @@
+[00:36:44] run dir D:\wnn_connectome_starterpack\next\runs\smoke_ftLATCH_H_20261106_003644  device cuda
+[00:36:44] init runs\smoke_D_LATCH_20261106_003557\checkpoints\epoch001.pt md5 8fe4950aee38 format next+latch weights ema epoch 1 stored best_val_wp 0.06550554986636503 arch {'raw_input_dim': 112, 'hidden_dim': 256, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[00:36:44] Lattice Latch: {'band': 4, 'gamma': 1.0, 'w_floor': 0.10000000149011612, 'tau': 0.5, 'latch_mid': 64, 'level_mid': 128} | loss stair 1.0 (floor 0.1, corr 0.15) jump-kernel 0.1 revision-rate target 0.02 (dual lr 1.0) ramp 0 | optimizer load
+[00:36:44] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[00:36:44] base cache for comparison: None
+[00:36:46] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=1,276,048 loaded_state=True
+[00:36:56] epoch 1/1 batch 2/2 loss 7.84935 (level 1.57301 corr 0.9075) lr 2.84e-05 5.01s/batch gpu 2.41GB rss 3.82GB
+[00:37:28] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.000000 (t0 0.000000 t1 0.000000) | flat 100.0% (target 90.3%) jumps/1k 0.0 off-marker 0.0 | peak exact 0.000 small exact 0.000 (17s)
+[00:37:28] epoch 1 eval (256 seqs, EMA): WP 0.177860 (t0 0.103105 t1 0.252615)
+[00:37:28] done

@@ -1,0 +1,8 @@
+[22:51:52] run dir D:\wnn_connectome_starterpack\next\runs\smoke_ftDRA384_H_20261110_225152  device cuda
+[22:51:52] init D:\wnn_connectome_starterpack\next\runs\smoke_DRA384_20261110_225108\checkpoints\epoch001.pt md5 ea41ef505b11 format next weights ema epoch 1 stored best_val_wp 0.36990001265743155 arch {'raw_input_dim': 112, 'hidden_dim': 384, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[22:51:52] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[22:51:52] base cache for comparison: None
+[22:51:55] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=3,754,470 loaded_state=True
+[22:52:07] epoch 1/1 batch 2/2 loss 1.43057 (level 1.34041 corr 0.6011) lr 3.00e-06 5.76s/batch gpu 2.61GB rss 3.10GB
+[22:52:34] epoch 1 eval (256 seqs, EMA): WP 0.534865 (t0 0.534888 t1 0.534842)
+[22:52:34] done

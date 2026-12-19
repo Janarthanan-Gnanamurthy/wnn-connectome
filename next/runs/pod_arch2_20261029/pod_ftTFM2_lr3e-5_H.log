@@ -1,0 +1,8 @@
+[04:50:08] run dir /root/wnn_connectome_starterpack/next/runs/ftTFM2_lr3e-5_H_20261029_045007  device cuda
+[04:50:08] init runs/TFM2_20261029_040924/checkpoints/epoch010.pt md5 2d95d1706e12 format tfm weights ema epoch 10 stored best_val_wp 0.6763970577426232 arch {'model': 'StreamTransformer', 'version': 1, 'input_variant': 'stream', 'use_in_norm': True, 'raw_input_dim': 112, 'dim': 256, 'n_layers': 4, 'attn_heads': 4, 'attn_head_dim': 64, 'attn_window': 128, 'ff_dim': 512, 'event_slots': 0, 'head': 'direct', 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1}
+[04:50:08] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[04:50:08] base cache for comparison: None
+[04:50:09] optimizer: AdamW lr=3e-05 wd=0.0001 betas=(0.9, 0.98) trainable=2,379,766 loaded_state=True
+/root/wnn_connectome_starterpack/next/trainloop.py:291: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)

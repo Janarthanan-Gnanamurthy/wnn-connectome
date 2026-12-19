@@ -1,0 +1,34 @@
+[2026-11-06 09:51:40] waiting for the detached pretrain (DET_DONE in runs/latch_local_chain2.log)
+[2026-11-06 10:24:13] START ft_LATCHdet (try 1)
+[2026-11-06 10:49:56] END ft_LATCHdet exit=0
+  [ft] [10:28:39] epoch 1 STAIRCASE eval (256 seqs, EMA): WP 0.650889 (t0 0.635621 t1 0.666157) | flat 89.6% (target 90.3%) jumps/1k 104.2 off-marker 11.9 | peak exact 0.017 small exact 0.469 (19s)
+  [ft] [10:28:39] epoch 1 eval (256 seqs, EMA): WP 0.677227 (t0 0.659831 t1 0.694622)
+  [ft] [10:32:54] epoch 2 STAIRCASE eval (256 seqs, EMA): WP 0.652527 (t0 0.636572 t1 0.668481) | flat 89.5% (target 90.3%) jumps/1k 104.6 off-marker 11.9 | peak exact 0.018 small exact 0.467 (19s)
+  [ft] [10:32:54] epoch 2 eval (256 seqs, EMA): WP 0.678940 (t0 0.662475 t1 0.695406)
+  [ft] [10:37:08] epoch 3 STAIRCASE eval (256 seqs, EMA): WP 0.651267 (t0 0.635208 t1 0.667326) | flat 89.5% (target 90.3%) jumps/1k 104.7 off-marker 12.0 | peak exact 0.019 small exact 0.465 (19s)
+  [ft] [10:37:08] epoch 3 eval (256 seqs, EMA): WP 0.679393 (t0 0.663761 t1 0.695024)
+  [ft] [10:41:24] epoch 4 STAIRCASE eval (256 seqs, EMA): WP 0.651010 (t0 0.636103 t1 0.665918) | flat 89.5% (target 90.3%) jumps/1k 105.0 off-marker 12.2 | peak exact 0.020 small exact 0.462 (19s)
+  [ft] [10:41:24] epoch 4 eval (256 seqs, EMA): WP 0.679098 (t0 0.663936 t1 0.694260)
+  [ft] [10:45:39] epoch 5 STAIRCASE eval (256 seqs, EMA): WP 0.651086 (t0 0.635634 t1 0.666539) | flat 89.5% (target 90.3%) jumps/1k 104.9 off-marker 12.0 | peak exact 0.020 small exact 0.463 (18s)
+  [ft] [10:45:39] epoch 5 eval (256 seqs, EMA): WP 0.679587 (t0 0.664781 t1 0.694393)
+  [ft] [10:49:54] epoch 6 STAIRCASE eval (256 seqs, EMA): WP 0.650575 (t0 0.635658 t1 0.665493) | flat 89.5% (target 90.3%) jumps/1k 105.1 off-marker 12.0 | peak exact 0.021 small exact 0.459 (19s)
+  [ft] [10:49:54] epoch 6 eval (256 seqs, EMA): WP 0.679577 (t0 0.665146 t1 0.694008)
+[2026-11-06 10:49:56] START gamma_D_LATCHdet_s42_20261106_072028_epoch007 (try 1)
+[2026-11-06 10:50:57] END gamma_D_LATCHdet_s42_20261106_072028_epoch007 exit=0
+  D_LATCHdet_s42_20261106_072028 e7 gamma 1: staircase WP 0.6375 | flat 89.8% jumps/1k 102.4 off-marker 10.4 | peak exact 0.017 small exact 0.461 (19s)
+  D_LATCHdet_s42_20261106_072028 e7 gamma 2: staircase WP 0.6481 | flat 88.6% jumps/1k 114.2 off-marker 18.3 | peak exact 0.037 small exact 0.383 (18s)
+  D_LATCHdet_s42_20261106_072028 e7 gamma 3: staircase WP 0.6503 | flat 87.1% jumps/1k 128.9 off-marker 31.1 | peak exact 0.069 small exact 0.341 (18s)
+[2026-11-06 10:50:57] START gamma_ftLATCHdet_H_20261106_102417_epoch003 (try 1)
+[2026-11-06 10:51:57] END gamma_ftLATCHdet_H_20261106_102417_epoch003 exit=0
+  ftLATCHdet_H_20261106_102417 e3 gamma 1: staircase WP 0.6513 | flat 89.5% jumps/1k 104.7 off-marker 12.0 | peak exact 0.019 small exact 0.465 (19s)
+  ftLATCHdet_H_20261106_102417 e3 gamma 2: staircase WP 0.6578 | flat 88.3% jumps/1k 117.1 off-marker 19.8 | peak exact 0.041 small exact 0.380 (18s)
+  ftLATCHdet_H_20261106_102417 e3 gamma 3: staircase WP 0.6559 | flat 86.9% jumps/1k 131.3 off-marker 32.2 | peak exact 0.077 small exact 0.336 (18s)
+[2026-11-06 10:51:57] START gamma_ftLATCHdet_H_20261106_102417_epoch006 (try 1)
+[2026-11-06 10:52:57] END gamma_ftLATCHdet_H_20261106_102417_epoch006 exit=0
+  ftLATCHdet_H_20261106_102417 e6 gamma 1: staircase WP 0.6506 | flat 89.5% jumps/1k 105.1 off-marker 12.0 | peak exact 0.021 small exact 0.459 (18s)
+  ftLATCHdet_H_20261106_102417 e6 gamma 2: staircase WP 0.6592 | flat 88.3% jumps/1k 117.4 off-marker 19.8 | peak exact 0.045 small exact 0.381 (18s)
+  ftLATCHdet_H_20261106_102417 e6 gamma 3: staircase WP 0.6570 | flat 86.8% jumps/1k 131.8 off-marker 32.4 | peak exact 0.088 small exact 0.336 (18s)
+[2026-11-06 10:53:40] report: runs/latch_local_20261106/RESULTS.md
+[2026-11-06 10:53:47] plots: prediction_plots/latch/
+[2026-11-06 10:53:53] plots: prediction_plots/latchg/
+[2026-11-06 10:53:53] POST_DONE

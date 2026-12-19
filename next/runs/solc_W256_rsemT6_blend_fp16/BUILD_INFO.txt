@@ -1,0 +1,7 @@
+engine_rsem package (engine_lbf + regime head, API 6), K=2, fp16 matrices, equal weights, fallback = member 0 (direct head of its backbone)
+member 0: ftCTRL_H_20261028_132551/epoch003.pt: model stream/highway H=256 L=2 (torch-module vs float64-ref max|d| 1.11e-15) direct head (ema)
+member 1: ftRSEM_T6_H_20261028_132929/epoch005.pt: model stream/highway H=256 L=2 (torch-module vs float64-ref max|d| 5.00e-16) + regime head (R=6, mid=192)
+md5 solution.py 4dac6c580ab1ccf908f09bd402599c33
+md5 gru_engine.c 4c11b17754ffaaf16b3abc176124b763
+md5 weights.npz 88eb5b9199d3f3252c38d2f1a1e14da1
+md5 model_fallback.onnx f2cc3db90639b1ebe59c40d7a941a81f

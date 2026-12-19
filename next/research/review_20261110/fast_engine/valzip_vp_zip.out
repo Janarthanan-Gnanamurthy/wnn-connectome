@@ -1,0 +1,7 @@
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\claude\8b04305891a6bd71\a1a52c62-22af-4dbb-9e72-79c288834909\scratchpad\p2\vp\tmp\gru2_bc8qpug4: OK err=2.40e-03 isa=47 i8_layout=1 q4=6 child=True
+zip members: solution.py 39122, gru_engine.c 56542, weights.npz 5223632, model_fallback.onnx 10388407, BUILD_INFO.txt 649
+engine: c
+rows 320000 in 104s (325.1 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 2.16e-01, mean 1.55e-02, rows > 0.01: 217122 of 318416
+WP on 16 H seqs: zip 0.550721 vs torch 0.552185 (diff -0.001464)
+VALZIP FAIL

@@ -1,0 +1,34 @@
+== probe
+0, NVIDIA GeForce RTX 5090, 32607 MiB
+cpus 32
+Mem:              91           4          19           0          68          87
+/lium-cipher    692G  738M  691G   1% /root
+torch 2.12.0+cu130 cuda True
+== dataset download (detached)
+download-running
+== installs
+pyarrow 26.0.1 numpy 2.5.2
+== upload code
+149
+upload 4 s
+== labels
+Connection closed by 47.189.62.181 port 51900
+kex_exchange_identification: read: Software caused connection abort
+banner exchange: Connection to 47.189.62.181 port 51900: Software caused connection abort
+Connection closed by 47.189.62.181 port 51900
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 47.189.62.181 port 51900
+Connection closed by 47.189.62.181 port 51900
+kex_exchange_identification: read: Connection reset by peer
+Connection reset by 47.189.62.181 port 51900
+[16:45:26]   pass 1: 26 chunks to push
+[16:47:02]   pass 2: 6 chunks to push
+[16:47:44] trainLA_LAe2e_la.npy OK md5 9a2595811d19ce664d7941a966c7d702
+[16:47:44] UPLOAD_DONE
+trainBig2_causal_mean md5 ok
+trainLA_LAe2e_la md5 ok
+labels 259 s
+== launch pod_r11.sh
+[2026-11-13 16:47:52] R11_START 3x416 heavy-reg lanes TR416 (true targets) + SR416 (soft labels); GPUs 1
+[16:43:09] DL_START
+BOOT_DONE: watcher script /d/wnn_connectome_starterpack/next/runs/pod_r11_20261113/watch.sh (status /d/wnn_connectome_starterpack/next/runs/pod_r11_20261113/status.txt; pull log /d/wnn_connectome_starterpack/next/runs/pod_r11_20261113/pull.log; pod removal after the pull: zesty-eagle-1c)

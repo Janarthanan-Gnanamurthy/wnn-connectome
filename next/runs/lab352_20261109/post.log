@@ -1,0 +1,7 @@
+[2026-11-09 13:13:58] post start
+[2026-11-09 13:16:24] fp16 packaged
+[2026-11-09 13:16:27] int8 zip: 13184498 bytes
+[2026-11-09 13:24:28] int8 full H: i8: WP 0.682179 vs torch 0.682174 (diff +0.000005) on 256 H seqs | |engine - torch| on required rows: mean 1.84e-03, p99
+[2026-11-09 13:24:38] timing: pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):;  solc_BT_L3H320_ft2_e3i8.zip                         74.6 us/row | x1.00 vs reference | projected 42.5 min (x1.0) .. 53.2 min (x1.25 margin);  solc_LAB_L3H352b128_ft2_e3i8.zip                    91.5 us/row | x1.23 vs reference | projected 52.1 min (x1.0) .. 65.2 min (x1.25 margin);
+9374b4a89754daab3cce12884cbeb823 *ready_zips/solc_LAB_L3H352b128_ft2_e3i8.zip
+[2026-11-09 13:24:38] POST_DONE

@@ -1,0 +1,76 @@
+== fine-tune SEED / MACHINE twins (same recipe) ==
+2x256 ftCTRL s43 vs s42 e2                     tot -0.0012 (se 0.0009) | NF -0.0011 (se 0.0012) | NF abs 0.6015 0.6026
+2x256 ftCTRL s43 vs s42 e3                     tot -0.0005 (se 0.0009) | NF +0.0004 (se 0.0008) | NF abs 0.6037 0.6033
+2x256 ftCTRL s43 vs s42 e4                     tot +0.0003 (se 0.0007) | NF +0.0004 (se 0.0011) | NF abs 0.6030 0.6026
+2x256 ftCTRL s43 vs s42 e6                     tot -0.0002 (se 0.0009) | NF +0.0002 (se 0.0013) | NF abs 0.6015 0.6013
+RSEM T6 s43 vs s42 e2                          tot -0.0011 (se 0.0012) | NF -0.0005 (se 0.0011) | NF abs 0.5996 0.6001
+RSEM T6E s43 vs s42 e2                         tot -0.0005 (se 0.0009) | NF -0.0005 (se 0.0013) | NF abs 0.5984 0.5990
+RSEM T6 s43 vs s42 e3                          tot -0.0005 (se 0.0009) | NF +0.0001 (se 0.0009) | NF abs 0.6022 0.6021
+RSEM T6E s43 vs s42 e3                         tot -0.0003 (se 0.0007) | NF -0.0004 (se 0.0012) | NF abs 0.5997 0.6001
+RSEM T6 s43 vs s42 e5                          tot -0.0012 (se 0.0011) | NF -0.0008 (se 0.0014) | NF abs 0.6026 0.6034
+RSEM T6E s43 vs s42 e5                         tot -0.0003 (se 0.0011) | NF -0.0005 (se 0.0018) | NF abs 0.6002 0.6007
+3x320 laptop CTRL6 vs pod DBT e1 (same seed)   tot -0.0000 (se 0.0001) | NF +0.0000 (se 0.0002) | NF abs 0.6019 0.6019
+3x320 laptop CTRL6 vs pod DBT e2 (same seed)   tot -0.0002 (se 0.0002) | NF -0.0003 (se 0.0003) | NF abs 0.6054 0.6057
+3x320 laptop CTRL6 vs pod DBT e3 (same seed)   tot -0.0001 (se 0.0003) | NF -0.0002 (se 0.0005) | NF abs 0.6040 0.6041
+3x320 laptop CTRL6 vs pod DBT e4 (same seed)   tot -0.0006 (se 0.0005) | NF -0.0008 (se 0.0008) | NF abs 0.5953 0.5961
+2x256 5090 ftCTRL vs L40S ftD256 e2            tot +0.0000 (se 0.0000) | NF +0.0000 (se 0.0000) | NF abs 0.6020 0.6020
+2x256 rsem2 ftCTRL(s42) vs L40S ftD256 e2      tot +0.0009 (se 0.0007) | NF +0.0006 (se 0.0008) | NF abs 0.6026 0.6020
+2x256 5090 ftCTRL vs L40S ftD256 e3            tot +0.0000 (se 0.0000) | NF +0.0000 (se 0.0000) | NF abs 0.6023 0.6023
+2x256 rsem2 ftCTRL(s42) vs L40S ftD256 e3      tot +0.0013 (se 0.0009) | NF +0.0010 (se 0.0010) | NF abs 0.6033 0.6023
+2x256 5090 ftCTRL vs L40S ftD256 e6            tot +0.0000 (se 0.0000) | NF +0.0000 (se 0.0000) | NF abs 0.5990 0.5990
+2x256 rsem2 ftCTRL(s42) vs L40S ftD256 e6      tot +0.0022 (se 0.0015) | NF +0.0023 (se 0.0020) | NF abs 0.6013 0.5990
+2x128 pretrain T0 s43 vs s42 e5                tot -0.0019 (se 0.0025) | NF +0.0012 (se 0.0019) | NF abs 0.5897 0.5885
+ADP43 vs ADP42 ft e3                           tot -0.0003 (se 0.0010) | NF +0.0009 (se 0.0009) | NF abs 0.5993 0.5985
+PB43 vs PB42 ft e3                             tot -0.0004 (se 0.0007) | NF -0.0008 (se 0.0010) | NF abs 0.5970 0.5979
+twin rows: rms observed tot 0.0006, rms boot se tot 0.0008 | rms observed NF 0.0005, rms boot se NF 0.0011
+
+== fine-tune epoch contrasts on the LB-best and its laptop twin (S3) ==
+ftDBT_L3H320_H e1 vs e2                        tot -0.0030 (se 0.0019) | NF -0.0038 (se 0.0030) | NF abs 0.6019 0.6057
+ftDBT_L3H320_H e3 vs e2                        tot -0.0007 (se 0.0021) | NF -0.0016 (se 0.0031) | NF abs 0.6041 0.6057
+ftDBT_L3H320_H e4 vs e2                        tot -0.0057 (se 0.0046) | NF -0.0096 (se 0.0069) | NF abs 0.5961 0.6057
+ftDBT_L3H320_H e1 vs pretrain e7               tot +0.0007 (se 0.0022) | NF +0.0008 (se 0.0036) | NF abs 0.6019 0.6011
+ftDBT_L3H320_H e2 vs pretrain e7               tot +0.0037 (se 0.0023) | NF +0.0046 (se 0.0037) | NF abs 0.6057 0.6011
+ftDBT_L3H320_H e3 vs pretrain e7               tot +0.0031 (se 0.0039) | NF +0.0030 (se 0.0061) | NF abs 0.6041 0.6011
+ftCTRL6_L3H320_H e1 vs e2                      tot -0.0028 (se 0.0019) | NF -0.0034 (se 0.0029) | NF abs 0.6019 0.6054
+ftCTRL6_L3H320_H e3 vs e2                      tot -0.0005 (se 0.0021) | NF -0.0014 (se 0.0031) | NF abs 0.6040 0.6054
+ftCTRL6_L3H320_H e4 vs e2                      tot -0.0061 (se 0.0046) | NF -0.0101 (se 0.0068) | NF abs 0.5953 0.6054
+ftCTRL6_L3H320_H e1 vs pretrain e7             tot +0.0007 (se 0.0022) | NF +0.0008 (se 0.0036) | NF abs 0.6019 0.6011
+ftCTRL6_L3H320_H e2 vs pretrain e7             tot +0.0035 (se 0.0023) | NF +0.0042 (se 0.0038) | NF abs 0.6054 0.6011
+ftCTRL6_L3H320_H e3 vs pretrain e7             tot +0.0029 (se 0.0039) | NF +0.0029 (se 0.0061) | NF abs 0.6040 0.6011
+
+== F3 analogs: soft-label fine-tunes (2x128) vs hard ==
+D1 xfit_LAe2e vs hard e1                       tot +0.0012 (se 0.0017) | NF +0.0017 (se 0.0025) | NF abs 0.5984 0.5968
+D1 xfit_LAe2e vs hard e2                       tot +0.0010 (se 0.0017) | NF +0.0015 (se 0.0025) | NF abs 0.5997 0.5982
+D1 xfit_LAe2e vs hard e3                       tot +0.0001 (se 0.0016) | NF +0.0003 (se 0.0023) | NF abs 0.5998 0.5996
+D1 xfit_LAe2e vs hard e6                       tot +0.0000 (se 0.0010) | NF +0.0002 (se 0.0015) | NF abs 0.5999 0.5997
+D1 la_LAe2e vs hard e1                         tot -0.0001 (se 0.0012) | NF -0.0000 (se 0.0019) | NF abs 0.5968 0.5968
+D1 la_LAe2e vs hard e2                         tot -0.0008 (se 0.0012) | NF -0.0007 (se 0.0018) | NF abs 0.5975 0.5982
+D1 la_LAe2e vs hard e3                         tot -0.0014 (se 0.0014) | NF -0.0017 (se 0.0022) | NF abs 0.5979 0.5996
+D1 la_LAe2e vs hard e6                         tot -0.0016 (se 0.0022) | NF -0.0017 (se 0.0033) | NF abs 0.5981 0.5997
+T0 xfit_LAe2e vs hard(lr1e4) e1                tot +0.0010 (se 0.0014) | NF +0.0013 (se 0.0020) | NF abs 0.5932 0.5920
+T0 xfit_LAe2e vs hard(lr1e4) e2                tot +0.0002 (se 0.0014) | NF +0.0001 (se 0.0021) | NF abs 0.5941 0.5940
+T0 xfit_LAe2e vs hard(lr1e4) e3                tot -0.0005 (se 0.0014) | NF -0.0009 (se 0.0021) | NF abs 0.5943 0.5953
+T0 xfit_LAe2e vs hard(lr1e4) e6                tot -0.0004 (se 0.0012) | NF -0.0010 (se 0.0018) | NF abs 0.5938 0.5948
+
+== other fine-tune-form pairs on the 3x320 (typical SE for a ft-variant delta) ==
+U1 vs CTRL6 e2                                 tot -0.0012 (se 0.0012) | NF -0.0007 (se 0.0018) | NF abs 0.6047 0.6054
+CROP8k vs CTRL6 e2                             tot -0.0012 (se 0.0011) | NF -0.0019 (se 0.0017) | NF abs 0.6035 0.6054
+CWA vs CW_CTRL e2                              tot -0.0003 (se 0.0002) | NF -0.0004 (se 0.0003) | NF abs 0.6050 0.6054
+proto vs DBT e2                                tot -0.0004 (se 0.0007) | NF -0.0011 (se 0.0010) | NF abs 0.6046 0.6057
+U1 vs CTRL6 e3                                 tot -0.0003 (se 0.0018) | NF +0.0007 (se 0.0027) | NF abs 0.6047 0.6040
+CROP8k vs CTRL6 e3                             tot -0.0000 (se 0.0023) | NF +0.0003 (se 0.0037) | NF abs 0.6042 0.6040
+CWA vs CW_CTRL e3                              tot -0.0005 (se 0.0003) | NF -0.0006 (se 0.0005) | NF abs 0.6034 0.6040
+proto vs DBT e3                                tot +0.0006 (se 0.0019) | NF -0.0012 (se 0.0022) | NF abs 0.6029 0.6041
+MTP_A vs ftD256 e3                             tot +0.0000 (se 0.0003) | NF -0.0001 (se 0.0004) | NF abs 0.6022 0.6023
+
+== dropout-0.2 pretrain (confounded: low-rank gate) ==
+LGD2 (do 0.2) vs LG384 pretrain e7             tot +0.0018 (se 0.0013) | NF +0.0009 (se 0.0009) | NF abs 0.5994 0.5985
+ft LGD2 vs ft LG384 e2                         tot +0.0008 (se 0.0018) | NF -0.0014 (se 0.0015) | NF abs 0.6021 0.6036
+ft LGD2 vs ft LG384 e3                         tot -0.0002 (se 0.0023) | NF -0.0036 (se 0.0026) | NF abs 0.5977 0.6012
+ft LGD2 vs ft LG384 e4                         tot -0.0023 (se 0.0033) | NF -0.0073 (se 0.0042) | NF abs 0.5823 0.5896
+
+== batch 128 vs 64 at 2x256 (P2 analog) ==
+ftD256b128 vs ftD256 e2                        tot -0.0011 (se 0.0008) | NF -0.0006 (se 0.0010) | NF abs 0.6014 0.6020
+ftD256b128 vs ftD256 e3                        tot -0.0011 (se 0.0010) | NF -0.0004 (se 0.0011) | NF abs 0.6019 0.6023
+
+== all-valid fine-tune vs R fine-tune can not be scored on H (in-sample) ==

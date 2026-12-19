@@ -1,0 +1,6 @@
+[2026-11-13 18:12:23] ILVP_START lanes ILV6 + ILV20 (LB-best recipe + --interleave K), then the LB-best ft
+[2026-11-13 18:30:04] PRE_ILV6_FAILED (runs/labi_pre_ILV6_try1.log)
+[2026-11-13 18:30:04] LANE_ILV6_DONE
+[2026-11-13 18:30:14] ILV6 STOPPED by rule at e3 (H e1 0.670158 / e2 0.673866 / e3 0.674822 vs ref 0.672993 / 0.67547 / 0.67603 = -0.0012 at e3, rule: >= 0.001 below -> stop, no ft)
+[2026-11-13 18:33:04] PRE_ILV20_FAILED (runs/labi_pre_ILV20_try1.log)
+[2026-11-13 18:33:04] LANE_ILV20_DONE

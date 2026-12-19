@@ -1,0 +1,12 @@
+[2026-11-04 21:58:46] LV256 chain start: GPUS=0 python=3.12.3 2.12.0+cu130
+[2026-11-04 22:11:47] inputs ready
+[2026-11-04 22:11:47] START pre_LV256 (gpu 0, try 1)
+[2026-11-04 22:26:06] END pre_LV256 exit=0
+[2026-11-04 22:26:06] START ft_LV256 (gpu 0, try 1)
+[2026-11-04 22:29:16] END ft_LV256 exit=0
+[2026-11-04 22:29:16] START post_LV256e3 (gpu 0, try 1)
+[2026-11-04 22:29:24] END post_LV256e3 exit=0
+[2026-11-04 22:29:24] START post_LV256e6 (gpu 0, try 1)
+[2026-11-04 22:29:31] END post_LV256e6 exit=0
+[2026-11-04 22:29:31] summary: 4 steps ok, 0 failed tries
+[2026-11-04 22:29:31] LVY_DONE

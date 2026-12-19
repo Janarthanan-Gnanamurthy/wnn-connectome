@@ -1,0 +1,27 @@
+id,date,zip,arch,params,mac,wfmt,labels,pre_ep,pre_batch,ft,H,Hnf,Hc,AVnf,fit,LB,mins,note
+base_cal,,calibrated baseline (name missing),starter baseline,,,onnx,hard,,,none,,,,,,0.6504,,only the score is recorded (M 11-10)
+e5_ort,<=10-26 (not recorded),resgru_auxiliary epoch5 (ORT),2x128 joint train+R,,,fp32 ORT,hard,5,16,none (joint),0.67195,,,,,0.65662,58.7,H in-sample for R part; 57-62 min; mean of 6 scored aux runs 58.7
+ckbest,<=10-26 (not recorded),checkpoint_best EMA e7 (ORT),2x128 joint,,,fp32 ORT,hard,7,16,none (joint),0.67403,,,,,0.65605,,
+e5_c,10-26,solc_epoch5.zip,2x128 joint,,,fp32 C legacy,hard,5,16,none (joint),0.67197,,,,,0.65662,16.85,same weights as e5_ort: identical score
+T0ft,10-26,solc_ftT0_lr1e4_fp32.zip,2x128 highway,333670,0.313344,fp32 C legacy,hard,5,32,R lr1e-4 e6/6,0.67357,,0.4289,,,0.65765,17.77,
+D1,10-27,solc_D1distill_ftH_fp32.zip,2x128 highway,333670,0.313344,fp32 C legacy,C4+LAe2e,5,32,R lr1e-4 e6/6,0.67671,0.6,0.4353,,0.53765,0.6598,16.78,Hnf 0.600 is 3-dp from M
+W256,10-27,solc_W256distill_ft3_fp16.zip,2x256 highway,1190374,1.150976,fp16 C legacy,C4+LAe2e,7,64,R lr1e-4 e3/6,0.67979,,0.4382,0.60153,,0.66235,27.2,pretrain metrics.jsonl missing
+W256_av3,10-27,solc_W256distill_final6e3_fp16.zip,2x256 highway,1190374,1.150976,fp16 C legacy,C4+LAe2e,7,64,ALL valid lr1e-4 e3/6,,,,0.60153,,0.66156,30.27,H in-sample
+blend,10-28,solc_W256_rsemT6_blend_fp16.zip,2x256 CTRL(5090) + RSEM T6,,,fp16 engine_rsem,C4+LAe2e,7,64,R lr1e-4 e3 + e5,0.68187,,,,,0.6622,60.35,2 members
+W256_av6,10-28,solc_W256distill_final6_lr5e5_fp16.zip,2x256 highway,1190374,1.150976,fp16 C legacy,C4+LAe2e,7,64,ALL valid lr5e-5 e6/6,,,,0.60153,,0.66135,28.18,H in-sample
+proto13,11-05,solc_H128proto_e13_fp16.zip,2x128 highway (+proto head in ft),333670,0.313344,fp16 C legacy,C4+LAe2e,5,32,R 10 ep lr1e-4 + 3 ep warm restart,0.68249,,0.4429,,0.53765,0.65554,,run time not recorded
+g256p,11-05,g256p_ft_ep3.zip (user's own pipeline),"2x256 highway, own features",1160000.0,,own C engine,hard (unless --soft),,,own R' lr1.4e-4 bs128 e3,,,,,,0.65475,,H 0.6901 mostly in-sample; -0.0138 on 36 doubly held-out seqs
+CH2000,11-06,solc_W256distill_chunk2000_ft6_fp16.zip,2x256 highway,1190374,1.150976,fp16 C legacy,C4+LAe2e,7,64,R lr1e-4 chunk2000 e6/6,0.68055,,0.4416,0.60153,,0.6595,,LB given as ~0.6595 by the user; run time not recorded
+L3,11-07,solc_W256L3_ft2_fp16.zip,3x256 highway,1716966,1.675264,fp16 engine2,C4+LAe2e,7,64,R lr1e-4 e2/6,0.67979,,0.4383,0.60264,0.51599,0.66366,38.78,
+L4,11-07,solc_W256L4_ft2_fp16.zip,4x256 highway,2243558,2.199552,fp16 engine2,C4+LAe2e,7,64,R lr1e-4 e2/6,0.67968,,0.4388,0.60224,0.51378,0.66435,54.18,Hc derived (3x320 0.4435 - 0.0047)
+L3e12,11-07,solc_W256L3e12_ft2_fp16.zip,3x256 highway,1716966,1.675264,fp16 engine2,C4+LAe2e,12,64,R lr1e-4 e2/6,0.67956,,,0.60272,0.49806,0.66194,37.35,
+L3H320,11-08,solc_BT_L3H320_ft2_e3i8.zip,3x320 highway,2637414,2.5856,int8 engine3,Big2+LAe2e,7,64,R lr1e-4 e2/6,0.68034,0.6057,0.4435,0.60432,0.50379,0.66505,42.52,"LB-best, auto-picked"
+L4_i8,11-08,solc_W256L4_ft2_e3i8.zip,4x256 highway,2243558,2.199552,int8 engine3,C4+LAe2e,7,64,R lr1e-4 e2/6,0.67969,,0.4388,0.60224,0.51378,0.66431,41.7,same weights as L4
+L4_big2,11-08,solc_BT_L4H256_ft2_e3i8.zip,4x256 highway,2243558,2.199552,int8 engine3,Big2+LAe2e,7,64,R lr1e-4 e2/6,0.68011,0.6052,0.4424,0.60391,0.50599,0.66439,40.1,Hnf = 0.6057 - 0.0005 (M)
+TD97,11-08,solc_TD_TD97_L3H320_ft2_e3i8.zip,3x320 highway,2637414,2.5856,int8 engine3,Big2+TD97,7,64,R lr1e-4 e2/6,0.68125,0.6053,0.4435,0.6027,0.50766,0.66453,46.27,Hnf = 0.6057 - 0.0004 (M)
+RSI1,11-08,solc_BLK_RSI1_ft2_e3i8.zip,3x384 resscale(init 1),2869734,2.807808,int8 engine3,Big2+LAe2e,7,64,R lr1e-4 e2/6,0.67895,0.6027,0.4375,0.60308,0.50579,0.66425,47.62,Hnf = 0.6057 - 0.0030 (M)
+HS2,11-09,solc_HS_HS2_ft2_e3q8.zip,two-speed fast 3x256 + slow 3x384,5568486,2.33,int8 (q8) engine3 API5,Big2+LAe2e,7,64,R lr1e-4 e2/6,0.68168,0.6051,0.4424,0.60393,0.50203,0.66419,40.18,MACs/row ~0.90 x 2.59M (slow lane on 16.8% rows); Hnf = 0.6057 - 0.0006 (M)
+LAB352,11-09,solc_LAB_L3H352b128_ft2_e3i8.zip,3x352 highway,3171366,3.114496,int8 engine3,Big2+LAe2e,7,128,R lr1e-4 e2/6(stop 3),0.68217,0.6041,0.4407,0.60392,0.50506,0.66453,52.6,"batch 128 = 11,620 optimizer steps vs 23,240; lr unchanged"
+PRE7,11-09,solc_BT_L3H320_pre7_e3i8.zip,3x320 highway,2637414,2.5856,int8 engine3,Big2+LAe2e,7,64,NONE,0.67662,0.60112,,0.60432,0.50379,0.66195,45.52,L3H320 minus its fine-tune
+TXC0,11-09,solc_TXC0_h128_ft3_fp16.zip,2x128 highway,333670,0.313344,fp16 engine2,Big2+LAe2e,3,32,R lr1e-4 e3/6(stop 3),0.67557,0.59749,0.4304,,0.53954,0.66066,12.43,
+L3H320_q4,11-10,solc_BT_L3H320_ft2_e3q4wr.zip,3x320 highway,2637414,2.5856,int4 Wx/Rh + int8 rest,Big2+LAe2e,7,64,R lr1e-4 e2/6,0.680087,0.60528,0.4427,0.60432,0.50379,0.66499,34.78,same weights as L3H320

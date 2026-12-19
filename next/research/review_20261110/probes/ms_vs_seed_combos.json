@@ -1,0 +1,4 @@
+[["T0_s42_stream","T0_s43_stream(seed twin)"],
+ ["T0_s42_stream","Tms_s11_multiscale"],
+ ["T0_s42_stream","T0_s43_stream(seed twin)","Tms_s11_multiscale"],
+ ["T0_s42_stream","T0_s43_stream(seed twin)","Tms_s11_multiscale","Traw_s12_raw_plain"]]

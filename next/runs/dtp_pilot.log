@@ -1,0 +1,9 @@
+[19:36:01] START DTP_ctrl
+[19:46:24] END DTP_ctrl exit=0
+[19:46:24] START DTP_dt2
+[20:03:35] END DTP_dt2 exit=0
+[19:41:19] epoch 1 eval (256 seqs, EMA): WP 0.668485 (t0 0.653064 t1 0.683905)
+[19:46:23] epoch 2 eval (256 seqs, EMA): WP 0.670679 (t0 0.654922 t1 0.686435)
+[19:55:05] epoch 1 eval (256 seqs, EMA): WP 0.667559 (t0 0.651763 t1 0.683355)
+[20:03:34] epoch 2 eval (256 seqs, EMA): WP 0.668977 (t0 0.652422 t1 0.685532)
+[20:03:35] DTP_DONE

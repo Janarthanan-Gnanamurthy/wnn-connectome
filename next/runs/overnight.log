@@ -1,0 +1,23 @@
+[04:51:12] OVERNIGHT_START
+[04:51:12] START labels_trainLA50
+[04:55:57] END labels_trainLA50 exit=0
+[04:55:57] START D4
+[04:57:05] overnight v2: controller replaced; lanes A (D4 running -> ftD4) and B (LA100 -> labels -> D5 -> ftD5) in parallel
+[04:57:05] START LA100
+[05:30:50] D4 FAILED (Traceback)
+[05:32:03] overnight v3: sequential, one GPU job at a time
+[05:32:03] START W256LA50
+[05:35:26] overnight v4: controller replaced (adds session b1's LBF fine-tune after the W256LA50 fine-tunes)
+[05:43:47] overnight v5: controller replaced (W256LA50 fine-tunes -> session b1 LBF job -> done; LA100 track dropped)
+[07:33:19] overnight v6: controller replaced (W256LA50 fine-tunes -> session b1 LBF job -> ftD256LA25_final -> done)
+[07:33:54] overnight v7: controller replaced (W256LA50 fine-tunes -> session b1 LBF job -> ftD256LA25_final -> done)
+[09:53:01] END W256LA50 (summary.json present)
+[09:53:31] START ftW256LA50_H
+[10:27:27] END ftW256LA50_H exit=0
+[10:27:27] START ftW256LA50_final
+[10:28:07] overnight v8: ftW256LA50_final dropped (LA50 wide ft H 0.6784 < 0.6798); next: b1 LBF job -> ftD256LA25_final6
+[10:28:07] START LBF1_ft_T0 (session b1 job)
+[10:49:06] END LBF1_ft_T0 exit=0
+[10:49:06] START ftD256LA25_final6
+[11:11:33] END ftD256LA25_final6 exit=0
+[11:11:33] OVERNIGHT_DONE

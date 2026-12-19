@@ -1,0 +1,18 @@
+[09:23:04] ckpt runs\DBT_L3H320_s42_20261108_004503\checkpoints\epoch007.pt md5 78ae53b8213d weights ema alpha [1.0, 1.0] beta [0.0, 0.0]
+D:\wnn_connectome_starterpack\venv\Lib\site-packages\torch\onnx\symbolic_opset9.py:4277: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can caus
+[09:23:21] engine2 package: D:\wnn_connectome_starterpack\next\runs\exp_solc_BT_L3H320_pre7_fp16_20261108_092304\candidate_c2.zip (10980089 bytes)
+[09:24:50] WP on parity groups: {'torch': 0.7113306785857119, 'onnx': 0.7113306675100606, 'c2_pkg': 0.7113293033619125, 'ort_pkg': 0.7113306675100606}
+[09:24:50] parity pass (<=1e-5): True  -> D:\wnn_connectome_starterpack\next\runs\exp_solc_BT_L3H320_pre7_fp16_20261108_092304
+PARITY_OK
+wrote ready_zips\solc_BT_L3H320_pre7_e3i8.zip (10982385 bytes) from candidate_c2.zip
+a022c66e7c2478cfb8312b2216db2e31 *ready_zips/solc_BT_L3H320_pre7_e3i8.zip
+[solution] engine=c native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_5ga2mzym: OK err=3.76e-04 isa=15 child=True
+zip members: solution.py 27852, gru_engine.c 26058, weights.npz 5223632, model_fallback.onnx 10388407, BUILD_INFO.txt 555
+engine: c
+rows 320000 in 34s (105.1 us/row incl. harness) | warm-up rows not None: 0 | non-finite required rows: 0
+zip vs torch on required rows: max |diff| 2.65e-02, mean 2.11e-03, rows > 0.01: 1542 of 318416
+WP on 16 H seqs: zip 0.555575 vs torch 0.555521 (diff +0.000054)
+VALZIP PASS
+engine c variant native-i8 wfmt 2 self-test err 3.76e-04 (build 2s) | native-i8/gcc.EXE@C:\Users\janag\AppData\Local\Temp\gru2_wwb32hdw: OK err=3.76e-04 isa=15 child=True
+i8: WP 0.676633 vs torch 0.676624 (diff +0.000010) on 256 H seqs | |engine - torch| on required rows: mean 1.97e-03, p99 8.07e-03, max 2.80e-01, rows > 0.05: 180
+PKG_DONE

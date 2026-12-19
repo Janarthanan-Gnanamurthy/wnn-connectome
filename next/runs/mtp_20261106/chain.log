@@ -1,0 +1,66 @@
+[2026-11-06 16:54:42] START (control: LB-best fine-tune, H 0.6798 at epoch 3)
+[2026-11-06 16:54:42] arm A start
+[2026-11-06 17:01:52] ABORTED: input-change loss was 32x its intended weight (mean not over the batch); fixed, test 2c added; relaunching A and B
+[2026-11-06 17:01:53] START (control: LB-best fine-tune, H 0.6798 at epoch 3)
+[2026-11-06 17:01:53] arm A start
+[2026-11-06 17:20:33] arm A exit=0
+  [A] [17:05:09] epoch 1 eval (256 seqs, EMA): WP 0.676934 (t0 0.658747 t1 0.695120)
+  [A] [17:08:12] epoch 2 eval (256 seqs, EMA): WP 0.679385 (t0 0.662657 t1 0.696113)
+  [A] [17:11:17] epoch 3 eval (256 seqs, EMA): WP 0.679799 (t0 0.663898 t1 0.695699)
+  [A] [17:14:22] epoch 4 eval (256 seqs, EMA): WP 0.679202 (t0 0.663564 t1 0.694840)
+  [A] [17:17:27] epoch 5 eval (256 seqs, EMA): WP 0.679285 (t0 0.664027 t1 0.694544)
+  [A] [17:20:32] epoch 6 eval (256 seqs, EMA): WP 0.678029 (t0 0.663114 t1 0.692943)
+[2026-11-06 17:20:33] arm B start
+[2026-11-06 17:39:11] arm B exit=0
+  [B] [17:23:46] epoch 1 eval (256 seqs, EMA): WP 0.676949 (t0 0.658764 t1 0.695134)
+  [B] [17:26:50] epoch 2 eval (256 seqs, EMA): WP 0.679416 (t0 0.662735 t1 0.696097)
+  [B] [17:29:55] epoch 3 eval (256 seqs, EMA): WP 0.679836 (t0 0.663987 t1 0.695685)
+  [B] [17:33:00] epoch 4 eval (256 seqs, EMA): WP 0.679262 (t0 0.663696 t1 0.694828)
+  [B] [17:36:04] epoch 5 eval (256 seqs, EMA): WP 0.679360 (t0 0.664184 t1 0.694536)
+  [B] [17:39:10] epoch 6 eval (256 seqs, EMA): WP 0.678104 (t0 0.663275 t1 0.692933)
+[2026-11-06 17:39:11] MTP_DONE
+[2026-11-06 17:40:25] eval A exit=0
+  [eval A] model output on H: WP 0.6798
+  [eval A] 
+  [eval A] 1) forecast skill (WP against the target k rows later, on rows scored at t+k)
+  [eval A]    +8   : forecast head 0.6126 | current prediction carried forward 0.6035 | +0.0091
+  [eval A]    +32  : forecast head 0.4793 | current prediction carried forward 0.4557 | +0.0236
+  [eval A]    +128 : forecast head 0.3530 | current prediction carried forward 0.2900 | +0.0630
+  [eval A] 
+  [eval A] 2) temporal ensemble with the forecasts made k rows earlier
+  [eval A]    lam 0.05: -0.0002  lam 0.1: -0.0006  lam 0.2: -0.0023  lam 0.3: -0.0055  lam 0.5: -0.0185
+  [eval A]    cross-fit -0.0002
+  [eval A] 
+  [eval A] 3) self-correction (W 100 rows, 2 steps per update, pull 0.01)
+  [eval A]    eta 0.0  : +0.0000   (input-forecast loss at sampled updates nan; final |delta| 0.000 = 0.0% of |h|)
+  [eval A]    eta 0.1  : +0.0000   (input-forecast loss at sampled updates 0.2571; final |delta| 0.033 = 0.3% of |h|)
+  [eval A]    eta 1.0  : +0.0003   (input-forecast loss at sampled updates 0.2565; final |delta| 0.203 = 1.8% of |h|)
+  [eval A]    eta 3.0  : +0.0007   (input-forecast loss at sampled updates 0.2558; final |delta| 0.393 = 3.5% of |h|)
+  [eval A]    eta 10.0 : +0.0012   (input-forecast loss at sampled updates 0.2544; final |delta| 0.722 = 6.4% of |h|)
+  [eval A]    eta 30.0 : +0.0015   (input-forecast loss at sampled updates 0.2520; final |delta| 1.193 = 10.6% of |h|)
+  [eval A]    eta 100.0: +0.0016   (input-forecast loss at sampled updates 0.2575; final |delta| 2.688 = 23.8% of |h|)
+  [eval A]    cross-fit: pick on A eta 10.0 -> B +0.0020; pick on B eta 100.0 -> A -0.0001; mean +0.0009
+  [eval A] [    51s] done
+[2026-11-06 17:41:22] eval B exit=0
+  [eval B] model output on H: WP 0.6798
+  [eval B] 
+  [eval B] 1) forecast skill (WP against the target k rows later, on rows scored at t+k)
+  [eval B]    +8   : forecast head 0.6126 | current prediction carried forward 0.6036 | +0.0090
+  [eval B]    +32  : forecast head 0.4793 | current prediction carried forward 0.4559 | +0.0235
+  [eval B]    +128 : forecast head 0.3530 | current prediction carried forward 0.2902 | +0.0628
+  [eval B] 
+  [eval B] 2) temporal ensemble with the forecasts made k rows earlier
+  [eval B]    lam 0.05: -0.0002  lam 0.1: -0.0006  lam 0.2: -0.0023  lam 0.3: -0.0055  lam 0.5: -0.0185
+  [eval B]    cross-fit -0.0002
+  [eval B] 
+  [eval B] 3) self-correction (W 100 rows, 2 steps per update, pull 0.01)
+  [eval B]    eta 0.0  : +0.0000   (input-forecast loss at sampled updates nan; final |delta| 0.000 = 0.0% of |h|)
+  [eval B]    eta 0.1  : +0.0000   (input-forecast loss at sampled updates 0.2571; final |delta| 0.033 = 0.3% of |h|)
+  [eval B]    eta 1.0  : +0.0003   (input-forecast loss at sampled updates 0.2565; final |delta| 0.203 = 1.8% of |h|)
+  [eval B]    eta 3.0  : +0.0007   (input-forecast loss at sampled updates 0.2558; final |delta| 0.392 = 3.5% of |h|)
+  [eval B]    eta 10.0 : +0.0011   (input-forecast loss at sampled updates 0.2544; final |delta| 0.722 = 6.4% of |h|)
+  [eval B]    eta 30.0 : +0.0015   (input-forecast loss at sampled updates 0.2520; final |delta| 1.193 = 10.6% of |h|)
+  [eval B]    eta 100.0: +0.0015   (input-forecast loss at sampled updates 0.2576; final |delta| 2.703 = 23.9% of |h|)
+  [eval B]    cross-fit: pick on A eta 10.0 -> B +0.0020; pick on B eta 100.0 -> A -0.0002; mean +0.0009
+  [eval B] [    54s] done
+[2026-11-06 17:41:22] EVAL_DONE

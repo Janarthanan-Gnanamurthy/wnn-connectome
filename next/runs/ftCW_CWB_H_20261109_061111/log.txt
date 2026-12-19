@@ -1,0 +1,20 @@
+[06:11:11] run dir D:\wnn_connectome_starterpack\next\runs\ftCW_CWB_H_20261109_061111  device cuda
+[06:11:11] init runs\DBT_L3H320_s42_20261108_004503\checkpoints\epoch007.pt md5 78ae53b8213d format next weights ema epoch 7 stored best_val_wp 0.6766235264427907 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[06:11:11] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[06:11:11] base cache for comparison: None
+[06:11:11] class-weighted fine-tune: row weights x [0.5, 1.0, 1.0, 2.0] for tick classes [fine, u.241, u.469, coarse]
+[06:11:14] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=2,637,414 loaded_state=True
+[06:12:51] epoch 1/6 batch 20/51 loss 1.14727 (level 1.08195 corr 0.4355) lr 9.99e-05 4.81s/batch gpu 2.37GB rss 3.52GB
+[06:14:26] epoch 1/6 batch 40/51 loss 1.16834 (level 1.10173 corr 0.4441) lr 9.83e-05 4.78s/batch gpu 2.37GB rss 3.52GB
+[06:15:18] epoch 1/6 batch 51/51 loss 1.15656 (level 1.09045 corr 0.4408) lr 9.65e-05 4.78s/batch gpu 2.37GB rss 2.58GB
+[06:15:44] epoch 1 eval (256 seqs, EMA): WP 0.676546 (t0 0.656179 t1 0.696913)
+[06:17:19] epoch 2/6 batch 20/51 loss 1.11963 (level 1.05546 corr 0.4278) lr 9.15e-05 4.78s/batch gpu 2.37GB rss 3.58GB
+[06:18:53] epoch 2/6 batch 40/51 loss 1.13055 (level 1.06592 corr 0.4308) lr 8.47e-05 4.74s/batch gpu 2.37GB rss 3.59GB
+[06:19:45] epoch 2/6 batch 51/51 loss 1.13746 (level 1.07288 corr 0.4305) lr 8.03e-05 4.74s/batch gpu 2.37GB rss 2.64GB
+[06:20:12] epoch 2 eval (256 seqs, EMA): WP 0.678895 (t0 0.659874 t1 0.697917)
+[06:21:44] epoch 3/6 batch 20/51 loss 1.10657 (level 1.04456 corr 0.4134) lr 7.12e-05 4.64s/batch gpu 2.37GB rss 3.61GB
+[06:23:19] epoch 3/6 batch 40/51 loss 1.10364 (level 1.04201 corr 0.4108) lr 6.13e-05 4.68s/batch gpu 2.37GB rss 3.61GB
+[06:24:10] epoch 3/6 batch 51/51 loss 1.09319 (level 1.03148 corr 0.4114) lr 5.56e-05 4.68s/batch gpu 2.37GB rss 2.67GB
+[06:24:36] epoch 3 eval (256 seqs, EMA): WP 0.678158 (t0 0.658999 t1 0.697317)
+[06:24:36] stop after epoch 3 (--stop-after; schedule length 6 epochs)
+[06:24:36] done

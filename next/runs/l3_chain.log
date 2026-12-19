@@ -1,0 +1,18 @@
+[20:09:02] START L3_pretrain
+[22:05:26] END L3_pretrain exit=0
+[22:05:26] START L3_ft from runs/D256L3_s42_20261027_200905/checkpoints/epoch007.pt
+[22:30:04] END L3_ft exit=0
+[20:25:05] epoch 1 eval (256 seqs, EMA): WP 0.671265 (t0 0.655267 t1 0.687263)
+[20:40:55] epoch 2 eval (256 seqs, EMA): WP 0.673924 (t0 0.658113 t1 0.689735)
+[20:56:45] epoch 3 eval (256 seqs, EMA): WP 0.674597 (t0 0.658606 t1 0.690587)
+[21:17:52] epoch 4 eval (256 seqs, EMA): WP 0.675450 (t0 0.659709 t1 0.691192)
+[21:33:40] epoch 5 eval (256 seqs, EMA): WP 0.676126 (t0 0.660582 t1 0.691669)
+[21:49:30] epoch 6 eval (256 seqs, EMA): WP 0.676495 (t0 0.661092 t1 0.691899)
+[22:05:23] epoch 7 eval (256 seqs, EMA): WP 0.676786 (t0 0.661533 t1 0.692039)
+[22:09:40] epoch 1 eval (256 seqs, EMA): WP 0.677250 (t0 0.659112 t1 0.695388)
+[22:13:44] epoch 2 eval (256 seqs, EMA): WP 0.679792 (t0 0.663454 t1 0.696131)
+[22:17:49] epoch 3 eval (256 seqs, EMA): WP 0.679781 (t0 0.664575 t1 0.694987)
+[22:21:53] epoch 4 eval (256 seqs, EMA): WP 0.677770 (t0 0.663506 t1 0.692034)
+[22:25:58] epoch 5 eval (256 seqs, EMA): WP 0.675961 (t0 0.662191 t1 0.689730)
+[22:30:03] epoch 6 eval (256 seqs, EMA): WP 0.672460 (t0 0.658994 t1 0.685926)
+[22:30:04] L3_DONE

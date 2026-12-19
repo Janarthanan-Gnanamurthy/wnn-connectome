@@ -1,0 +1,4 @@
+[2026-11-11 21:04:18] FINISH_START (waiting for PULL_DONE)
+[2026-11-11 22:06:24] POD_KEPT: S320 / S416 not both pulled (see pull.log)
+[2026-11-11 22:06:24] FINISH_DONE
+[2026-11-11 22:07:17] POD_REMOVED manually after per-file md5 check (80/80 identical; the combined-md5 check was a false alarm: Windows md5sum prints '*')

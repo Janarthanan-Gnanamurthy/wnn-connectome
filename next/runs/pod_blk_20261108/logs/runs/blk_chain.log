@@ -1,0 +1,25 @@
+[2026-11-08 12:34:40] blk chain start (lanes: RS384:resscale LG384:lrgate): python 3.12.3 2.12.0+cu130 NVIDIA GeForce RTX 5090
+[2026-11-08 12:47:10] installing pyarrow psutil
+[2026-11-08 12:47:12] inputs ready
+[2026-11-08 12:47:12] START smoke_pre_RS384 (try 1)
+[2026-11-08 12:47:23] END smoke_pre_RS384 exit=0
+[2026-11-08 12:47:23] START smoke_ft_RS384 (try 1)
+[2026-11-08 12:47:34] END smoke_ft_RS384 exit=0
+[2026-11-08 12:47:34] SMOKE_OK_RS384
+[2026-11-08 12:47:34] START smoke_pre_LG384 (try 1)
+[2026-11-08 12:47:45] END smoke_pre_LG384 exit=0
+[2026-11-08 12:47:45] START smoke_ft_LG384 (try 1)
+[2026-11-08 12:47:56] END smoke_ft_LG384 exit=0
+[2026-11-08 12:47:56] SMOKE_OK_LG384
+[2026-11-08 12:47:56] START pre_RS384 (try 1)
+[2026-11-08 12:48:56] START pre_LG384 (try 1)
+[2026-11-08 13:30:03] END pre_RS384 exit=0
+[2026-11-08 13:30:03] START ft_RS384 (try 1)
+[2026-11-08 13:32:34] END pre_LG384 exit=0
+[2026-11-08 13:32:35] START ft_LG384 (try 1)
+[2026-11-08 13:38:56] END ft_RS384 exit=0
+[2026-11-08 13:38:56] LANE_RS384_DONE
+[2026-11-08 13:40:22] END ft_LG384 exit=0
+[2026-11-08 13:40:22] LANE_LG384_DONE
+[2026-11-08 13:40:22] summary: 8 steps ok, 0 failed tries
+[2026-11-08 13:40:22] BLK_DONE

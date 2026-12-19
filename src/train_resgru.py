@@ -627,6 +627,8 @@ def train_resgru(
     submission_zip: str = "submission_resgru.zip",
     device_str: str = "cuda",
     smoke_test: bool = False,
+    resume_from: Optional[str | Path] = None,
+    start_epoch: Optional[int] = None,
 ):
     save_path = Path(save_dir)
     save_path.mkdir(parents=True, exist_ok=True)
@@ -685,25 +687,68 @@ def train_resgru(
     batches_per_epoch = len(dataset) // batch_size
     total_steps = epochs * batches_per_epoch * chunks_per_seq
 
-    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=total_steps, eta_min=1e-5)
-    scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda"))
+    global_step = 0
+    best_val_wp = -1.0
+    best_cal_wp = -1.0
+    start_epoch_num = 1
+
+    if resume_from is not None:
+        resume_path = Path(resume_from)
+        if not resume_path.exists():
+            raise FileNotFoundError(f"Checkpoint not found at: {resume_path}")
+        print(f"Loading resume checkpoint from: {resume_path}")
+        ckpt = torch.load(resume_path, map_location=device, weights_only=False)
+        if isinstance(ckpt, dict) and "model" in ckpt:
+            model.load_state_dict(ckpt["model"], strict=False)
+        elif isinstance(ckpt, dict) and "model_state" in ckpt:
+            model.load_state_dict(ckpt["model_state"], strict=False)
+        elif isinstance(ckpt, dict) and any("weight" in k for k in ckpt.keys()):
+            model.load_state_dict(ckpt, strict=False)
+
+        if isinstance(ckpt, dict) and "raw_wp" in ckpt:
+            best_val_wp = float(ckpt["raw_wp"])
+        if isinstance(ckpt, dict) and "cal_wp" in ckpt:
+            best_cal_wp = float(ckpt["cal_wp"])
+
+        if start_epoch is not None:
+            start_epoch_num = int(start_epoch)
+        elif isinstance(ckpt, dict) and "epoch" in ckpt:
+            start_epoch_num = int(ckpt["epoch"]) + 1
+        print(f"Successfully resumed! Starting from epoch {start_epoch_num}/{epochs} (Best Cal WP: {best_cal_wp:.6f})")
+
     ema = ModelEMA(model, decay=0.999)
+    if resume_from is not None and isinstance(ckpt, dict) and "ema" in ckpt:
+        ema.model.load_state_dict(ckpt["ema"], strict=False)
+
+    if start_epoch_num > 1:
+        global_step = (start_epoch_num - 1) * batches_per_epoch * chunks_per_seq
+
+    for group in optimizer.param_groups:
+        group.setdefault("initial_lr", group["lr"])
+
+    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(
+        optimizer, T_max=total_steps, eta_min=1e-5, last_epoch=global_step - 1
+    )
+    scaler = torch.amp.GradScaler("cuda", enabled=(device.type == "cuda"))
 
     print(f"\nTraining schedule:")
     print(f"  Batches / epoch: {batches_per_epoch} (batch_size={batch_size})")
     print(f"  TBPTT chunks / seq: {chunks_per_seq} (chunk_len={chunk_len})")
     print(f"  Total optimizer steps: {total_steps:,}")
 
-    # Evaluate initial random model
-    raw_res, _, _ = evaluate_model(model, val_feats, val_targs, val_masks, batch_size=8, device=device)
-    print(f"Initial untrained score: WP = {raw_res['weighted_pearson']:.6f} (t0: {raw_res['t0']:.6f}, t1: {raw_res['t1']:.6f})")
+    # Evaluate initial model only when starting fresh
+    if resume_from is None:
+        raw_res, _, _ = evaluate_model(model, val_feats, val_targs, val_masks, batch_size=8, device=device)
+        print(f"Initial untrained score: WP = {raw_res['weighted_pearson']:.6f} (t0: {raw_res['t0']:.6f}, t1: {raw_res['t1']:.6f})")
 
-    global_step = 0
-    best_val_wp = -1.0
-    best_cal_wp = -1.0
+    cal_net = None
+    if resume_from is not None and isinstance(ckpt, dict) and "cal_model" in ckpt:
+        cal_net = copy.deepcopy(model)
+        cal_net.load_state_dict(ckpt["cal_model"], strict=False)
+
     need_mask = (torch.arange(SEQUENCE_LENGTH) >= WARMUP).to(device)
 
-    for epoch in range(1, epochs + 1):
+    for epoch in range(start_epoch_num, epochs + 1):
         sampler = EpochSampler(len(dataset), seed=42, epoch=epoch)
         loader = DataLoader(
             dataset,
@@ -822,7 +867,7 @@ def train_resgru(
 
     # Verification of final best model
     step_onnx = save_path / "resgru_step.onnx"
-    if step_onnx.exists():
+    if step_onnx.exists() and cal_net is not None:
         diff, us = verify_onnx_parity_and_latency(cal_net, step_onnx)
         print(f"\nFinal ONNX Verification:")
         print(f"  PyTorch vs ONNX max diff: {diff:.2e}")
@@ -861,6 +906,8 @@ if __name__ == "__main__":
     parser.add_argument("--zip", type=str, default="submission_resgru.zip", help="Output zip filename")
     parser.add_argument("--device", type=str, default="cuda", help="Device (cuda or cpu)")
     parser.add_argument("--smoke", action="store_true", help="Run a quick smoke test on 16 sequences")
+    parser.add_argument("--resume", type=str, default=None, help="Path to checkpoint (.pt) to resume from")
+    parser.add_argument("--start-epoch", type=int, default=None, help="Epoch to start from (defaults to ckpt['epoch'] + 1)")
 
     args = parser.parse_args()
 
@@ -868,7 +915,7 @@ if __name__ == "__main__":
         train_path=args.train,
         valid_path=args.valid,
         include_valid=args.include_valid,
-        epochs=1 if args.smoke else args.epochs,
+        epochs=1 if (args.smoke and args.resume is None) else args.epochs,
         batch_size=8 if args.smoke else args.batch_size,
         chunk_len=args.chunk,
         lr=args.lr,
@@ -884,4 +931,6 @@ if __name__ == "__main__":
         submission_zip=args.zip,
         device_str=args.device,
         smoke_test=args.smoke,
+        resume_from=args.resume,
+        start_epoch=args.start_epoch,
     )

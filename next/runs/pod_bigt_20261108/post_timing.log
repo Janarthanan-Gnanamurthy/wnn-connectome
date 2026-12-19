@@ -1,0 +1,10 @@
+solc_W256L4_ft2_fp16.zip: engine c
+solc_W256L4_ft2_e3i8.zip: engine c
+solc_BT_L4H256_ft2_e3i8.zip: engine c
+solc_BT_L3H320_ft2_e3i8.zip: engine c
+
+pinned to logical CPU 2, 4000 rows x 5 interleaved reps (median us/row):
+  solc_W256L4_ft2_fp16.zip                           358.3 us/row (reps 359, 358, 358, 365, 355) | x1.00 vs reference | projected 54.2 min (x1.0) .. 67.7 min (x1.25 margin)
+  solc_W256L4_ft2_e3i8.zip                           202.1 us/row (reps 202, 200, 202, 205, 204) | x0.56 vs reference | projected 30.6 min (x1.0) .. 38.2 min (x1.25 margin)
+  solc_BT_L4H256_ft2_e3i8.zip                        201.8 us/row (reps 195, 189, 206, 202, 204) | x0.56 vs reference | projected 30.5 min (x1.0) .. 38.2 min (x1.25 margin)
+  solc_BT_L3H320_ft2_e3i8.zip                        260.0 us/row (reps 251, 260, 260, 264, 266) | x0.73 vs reference | projected 39.3 min (x1.0) .. 49.1 min (x1.25 margin)

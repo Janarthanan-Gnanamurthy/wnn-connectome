@@ -1,0 +1,6 @@
+class 3: 96 H seqs, 251794 scored rows, 280 sign features, read 13s
+raw model WP 0.44350
+residual GBM 40 trees x 7 leaves: [p0,p1] only -0.00822; + sign features -0.00256; sign-feature gain +0.00565 [-0.00132,+0.01358] P>0 0.94; vs raw model CI [-0.01251,+0.00658] P>0 0.31  (58s)
+residual GBM 120 trees x 15 leaves: [p0,p1] only -0.01689; + sign features -0.01375; sign-feature gain +0.00314 [-0.00891,+0.01607] P>0 0.68; vs raw model CI [-0.02756,+0.00139] P>0 0.03  (60s)
+weighted ridge residual on sign features, lambda 1000: -0.04459 [-0.05398,-0.03376] P>0 0.00
+weighted ridge residual on sign features, lambda 10000: -0.03160 [-0.04026,-0.02131] P>0 0.00

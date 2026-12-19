@@ -1,0 +1,41 @@
+keys ['best_score', 'best_submission_time', 'challenge_id', 'entry_id', 'is_team', 'last_submission_time', 'member_ids', 'member_names', 'n_submissions', 'name', 'public_lb_rank', 'reg_time', 'user_id']
+entries above us 105
+time key best_submission_time
+  best set on 2026-09-30:   1  (cum 1)
+  best set on 2026-10-04:   1  (cum 2)
+  best set on 2026-10-07:   1  (cum 3)
+  best set on 2026-10-12:   1  (cum 4)
+  best set on 2026-10-13:   1  (cum 5)
+  best set on 2026-10-15:   1  (cum 6)
+  best set on 2026-10-16:   4  (cum 10)
+  best set on 2026-10-17:   2  (cum 12)
+  best set on 2026-10-18:   2  (cum 14)
+  best set on 2026-10-19:   2  (cum 16)
+  best set on 2026-10-22:   1  (cum 17)
+  best set on 2026-10-24:   1  (cum 18)
+  best set on 2026-10-25:   2  (cum 20)
+  best set on 2026-10-26:   2  (cum 22)
+  best set on 2026-10-29:   1  (cum 23)
+  best set on 2026-10-30:   1  (cum 24)
+  best set on 2026-11-01:   3  (cum 27)
+  best set on 2026-11-02:   3  (cum 30)
+  best set on 2026-11-03:   1  (cum 31)
+  best set on 2026-11-04:   2  (cum 33)
+  best set on 2026-11-05:   2  (cum 35)
+  best set on 2026-11-06:   3  (cum 38)
+  best set on 2026-11-07:   3  (cum 41)
+  best set on 2026-11-08:   8  (cum 49)
+  best set on 2026-11-09:  21  (cum 70)
+  best set on 2026-11-10:  35  (cum 105)
+above us with best older than 2026-11-08 03:00: 43 -> our rank on Nov 8 was between 44 and 106
+above us with best older than 2026-11-09T00: 49
+above us with best older than 2026-11-10T00: 70
+  band [0.6646,0.6651]: 7 entries, 0 set their best in the last 48 h
+  band [0.6641,0.6651]: 18 entries, 2 set their best in the last 48 h
+  band [0.6631,0.6651]: 43 entries, 7 set their best in the last 48 h
+  band [0.6621,0.6651]: 82 entries, 15 set their best in the last 48 h
+  if entries active in the last 48 h gain +0.0000: #10 0.67342 #50 0.66804 #100 0.66526; rank of 0.66505 = 106; of 0.6660 = 88; of 0.6670 = 70
+  if entries active in the last 48 h gain +0.0005: #10 0.67342 #50 0.66840 #100 0.66532; rank of 0.66505 = 106; of 0.6660 = 93; of 0.6670 = 73
+  if entries active in the last 48 h gain +0.0010: #10 0.67342 #50 0.66852 #100 0.66539; rank of 0.66505 = 108; of 0.6660 = 96; of 0.6670 = 76
+  if entries active in the last 48 h gain +0.0015: #10 0.67366 #50 0.66872 #100 0.66553; rank of 0.66505 = 108; of 0.6660 = 97; of 0.6670 = 81
+n_subs of entries above us: median 63 share with >= 100: 0.2857142857142857 share with <= 20: 0.10476190476190476

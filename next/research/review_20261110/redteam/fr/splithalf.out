@@ -1,0 +1,54 @@
+models 20 moments shape (20, 1873, 2, 6)
+per-seq moment layout (2 targets x k): (2, 6)
+
+full all-valid WP (scored rows):
+  L3H384_lrgate_do2      1.59762  d vs ref +0.06218
+  L3H352_lab_b128        1.54538  d vs ref +0.00994
+  L4H256_big2            1.54197  d vs ref +0.00652
+  L3H320_big2            1.53544  d vs ref +0.00000
+  L3H384_lrgate          1.53531  d vs ref -0.00014
+  L3H384_plain_TD97      1.52020  d vs ref -0.01524
+  HS2_twospeed           1.51969  d vs ref -0.01575
+  L3H320_TDMIX           1.51842  d vs ref -0.01702
+  HS1_twospeed           1.50884  d vs ref -0.02660
+  L3H384_resscale1       1.50557  d vs ref -0.02987
+  L4H256_old             1.50373  d vs ref -0.03172
+  L3H320_TD97            1.50258  d vs ref -0.03286
+  L3H256_old             1.49952  d vs ref -0.03592
+  L2H256_LA50            1.49619  d vs ref -0.03925
+  L3H256_e12             1.49414  d vs ref -0.04130
+  L2H320_LA50            1.49403  d vs ref -0.04141
+  L2H256_old             1.48832  d vs ref -0.04712
+  L2H256_ctrl_l40s       1.48832  d vs ref -0.04712
+  L3H384_resscale01      1.48475  d vs ref -0.05069
+  L2H256_LA100           1.47571  d vs ref -0.05974
+
+level of ONE model between two random halves (936 seqs each): sd of (A - B) = 0.05624  -> common-mode shift, same for every model
+
+model-vs-reference delta: sd of (delta_A - delta_B) over splits; per-sample noise sd at 936 seqs = that / sqrt(2); at 1,970 seqs = x sqrt(936/1970)
+model                     d full  sd(dA-dB)   sd @936  sd @1970  P(sign flips between halves)
+L3H384_lrgate_do2       +0.06218    0.00825   0.00584   0.00402  0.00
+L3H352_lab_b128         +0.00994    0.00156   0.00110   0.00076  0.00
+L4H256_big2             +0.00652    0.00125   0.00089   0.00061  0.00
+L3H384_lrgate           -0.00014    0.00096   0.00068   0.00047  0.79
+L3H384_plain_TD97       -0.01524    0.00149   0.00106   0.00073  0.00
+HS2_twospeed            -0.01575    0.00222   0.00157   0.00108  0.00
+L3H320_TDMIX            -0.01702    0.00150   0.00106   0.00073  0.00
+HS1_twospeed            -0.02660    0.00369   0.00261   0.00180  0.00
+L3H384_resscale1        -0.02987    0.00362   0.00256   0.00177  0.00
+L4H256_old              -0.03172    0.00374   0.00265   0.00182  0.00
+L3H320_TD97             -0.03286    0.00269   0.00190   0.00131  0.00
+L3H256_old              -0.03592    0.00440   0.00311   0.00215  0.00
+L2H256_LA50             -0.03925    0.00449   0.00318   0.00219  0.00
+L3H256_e12              -0.04130    0.00499   0.00353   0.00243  0.00
+L2H320_LA50             -0.04141    0.00484   0.00342   0.00236  0.00
+L2H256_old              -0.04712    0.00539   0.00381   0.00263  0.00
+L2H256_ctrl_l40s        -0.04712    0.00539   0.00381   0.00263  0.00
+L3H384_resscale01       -0.05069    0.00601   0.00425   0.00293  0.00
+L2H256_LA100            -0.05974    0.00752   0.00532   0.00367  0.00
+
+cluster within 0.001 of the reference: ['L3H320_big2', 'L3H384_lrgate']
+inside the cluster: Spearman(rank on A, rank on B) mean -0.58 (sd 0.81); P(best on A is best on B) 0.21 (chance 0.50)
+  'private' score of the 'public' winner minus the cluster mean on 'private': -0.00017 ; regret vs the true 'private' best: 0.00036
+  best-of-3 (top 3 on A, max on B) minus best-of-1: +0.00036
+all 20 models (spread 0.0034): Spearman(A, B) mean 1.00

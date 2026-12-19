@@ -1,0 +1,24 @@
+TRAIN FIT vs H (final pretrain epoch; train fit = training loss vs TRUE targets, lower = better fit)
+   model                              train fit (corr)   H pre  H ft e2   verdict by the rule
+   3x320 highway (LB-best)                     0.50379  0.6766   0.6803   reference
+      train fit by epoch: 0.5647 0.5337 0.5258 0.5198 0.5139 0.5081 0.5038 | H 0.6730 0.6755 0.6760 0.6764 0.6764 0.6765 0.6766
+   round 1: 3x384 lrgate                       0.50158  0.6749   0.6787   fits better but H drops -> overfit
+      train fit by epoch: 0.5648 0.5340 0.5260 0.5197 0.5131 0.5065 0.5016 | H 0.6725 0.6748 0.6751 0.6754 0.6750 0.6752 0.6749
+   round 2: 3x384 lrgate dropout 0.2           0.50568  0.6767   0.6795   fits no better -> no LB gain expected
+      train fit by epoch: 0.5688 0.5361 0.5280 0.5221 0.5160 0.5101 0.5057 | H 0.6725 0.6741 0.6749 0.6758 0.6767 0.6767 0.6767
+   round 1: 3x384 resscale init 0.1            0.50847  0.6758   0.6773   fits no better -> no LB gain expected
+      train fit by epoch: 0.5716 0.5366 0.5289 0.5234 0.5178 0.5125 0.5085 | H 0.6697 0.6732 0.6748 0.6755 0.6756 0.6758 0.6758
+   round 2: 3x384 resscale init 1.0            0.50579  0.6765   0.6790   fits no better -> no LB gain expected
+      train fit by epoch: 0.5664 0.5354 0.5277 0.5218 0.5159 0.5101 0.5058 | H 0.6723 0.6743 0.6761 0.6761 0.6761 0.6764 0.6765
+
+== LGD2 vs the LB-best 3x320 highway
+   pretrain e7        : 0.67675 vs 0.67662 | gain +0.0001, unchained +0.0006, drop best 3 -0.0018, helped 51% | fine +0.0040 u.241 +0.0002 u.469 +0.0003 coarse -0.0039
+   fine-tune e2 (packaged): 0.67948 vs 0.68034 | gain -0.0009, unchained -0.0008, drop best 3 -0.0031, helped 54% | fine +0.0043 u.241 -0.0013 u.469 +0.0029 coarse -0.0079
+   fine-tune e3           : 0.67734 vs 0.67969 | gain -0.0023, unchained -0.0027, drop best 3 -0.0055, helped 61% | fine +0.0053 u.241 -0.0014 u.469 +0.0034 coarse -0.0135
+
+== RSI1 vs the LB-best 3x320 highway
+   pretrain e7        : 0.67645 vs 0.67662 | gain -0.0002, unchained +0.0001, drop best 3 -0.0014, helped 50% | fine +0.0010 u.241 +0.0002 u.469 -0.0002 coarse -0.0022
+   fine-tune e2 (packaged): 0.67895 vs 0.68034 | gain -0.0014, unchained -0.0015, drop best 3 -0.0028, helped 56% | fine +0.0013 u.241 -0.0014 u.469 +0.0013 coarse -0.0060
+   fine-tune e3           : 0.67853 vs 0.67969 | gain -0.0012, unchained -0.0012, drop best 3 -0.0031, helped 53% | fine +0.0008 u.241 -0.0019 u.469 +0.0022 coarse -0.0050
+
+Reminder: H alone has been flat (~0.677) across every size; the LB tracked train fit with H holding.

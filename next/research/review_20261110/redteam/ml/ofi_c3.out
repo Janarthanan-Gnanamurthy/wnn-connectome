@@ -1,0 +1,16 @@
+class 3: read 48 H seqs in 8s
+1. |dx| census over nonzero changes (first 12 seqs; median across seqs): group  p1  p10  p25  p50  p75 | share of rows*cols changed | share of nonzero |dx| < 1e-3, < 1e-2
+   i0_p   0.00131 0.01458 0.05493 0.0966 0.1896 | 0.2830 | 0.005 0.076
+   i0_v   0.00007 0.00067 0.00266 0.0171 0.1194 | 0.6298 | 0.137 0.436
+   i0_dp  0.03039 0.09536 0.57675 0.8787 1.3860 | 0.3301 | 0.000 0.000
+   i0_dv  0.01720 0.16676 1.50457 1.8518 3.1401 | 0.0720 | 0.001 0.005
+   i1_p   0.00046 0.00556 0.03890 0.0897 0.1842 | 0.0957 | 0.023 0.131
+   i1_v   0.00010 0.00111 0.00632 0.0409 0.1598 | 0.1879 | 0.092 0.298
+   i1_dp  0.00495 0.24831 0.58648 1.1837 2.0916 | 0.1491 | 0.001 0.013
+   i1_dv  0.00838 0.12572 0.39496 1.7638 3.4105 | 0.1440 | 0.002 0.012
+   a      0.00000 0.00012 0.01127 0.1018 0.8020 | 0.9429 | 0.132 0.241
+rows (132602, 340) mem MB 171
+2. raw model WP on these rows 0.42763; stacker [p0,p1] only (cross-fit) 0.36599  (5s)
+   stacker [p0,p1] + sign(dx) + EMAs of sign(dx) (342 feats, cross-fit) 0.31840  (64s)
+   gain of the sign features over the p-only stacker: -0.04759  bootstrap 95% CI [-0.07182, -0.02282]  P>0 0.00
+   and vs the raw model: -0.10923

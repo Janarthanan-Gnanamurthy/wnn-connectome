@@ -1,0 +1,22 @@
+# Python environment / bytecode
+venv/
+__pycache__/
+*.pyc
+
+# macOS resource forks
+._*
+.DS_Store
+
+# Large binaries: checkpoints, exported models, arrays, archives
+# (the important ones are backed up to Google Drive)
+*.pt
+*.onnx
+*.npy
+*.npz
+*.mmap
+*.zip
+*.lgb
+*.pdf
+
+# Excerpts of competition data (validation targets)
+prediction_plots/seq_0000_*.csv

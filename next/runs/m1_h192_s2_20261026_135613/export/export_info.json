@@ -1,0 +1,45 @@
+{
+  "nodes": 104,
+  "op_counts": {
+    "Add": 20,
+    "Clip": 1,
+    "Concat": 2,
+    "Constant": 20,
+    "Div": 6,
+    "Erf": 2,
+    "GRU": 2,
+    "MatMul": 7,
+    "Mul": 13,
+    "Pow": 4,
+    "ReduceMean": 8,
+    "Sigmoid": 3,
+    "Sqrt": 4,
+    "Squeeze": 2,
+    "Sub": 6,
+    "Transpose": 4
+  },
+  "opset": 14,
+  "bytes": 2748969,
+  "inputs": [
+    "stream_features",
+    "hidden_0",
+    "hidden_1"
+  ],
+  "outputs": [
+    "prediction",
+    "jump_prob",
+    "next_hidden_0",
+    "next_hidden_1"
+  ],
+  "parity_onnx_vs_torch_max_abs": 7.450580596923828e-07,
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m1_h192_s2_20261026_135613\\export\\candidate_ort.zip",
+  "c_package": {
+    "packager": "nextlib.package_c_engine_from_weights (engine_pkg/ engine + template)",
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\m1_h192_s2_20261026_135613\\export\\candidate_c.zip",
+    "zip_bytes": 5038645,
+    "members": 1,
+    "fp16": true
+  },
+  "c_engine_selected": "c",
+  "parity_c_vs_onnx_max_abs": 0.00019285082817077637
+}

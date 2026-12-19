@@ -1,0 +1,24 @@
+[    17s] rows 620,422 (482,543 scored); GPU done
+[    46s] fold 0 model S trained on 600,154 rows
+[    77s] fold 0 model G trained on 600,154 rows
+[    99s] fold 0 model A trained on 473,144 rows
+[   111s] fold 0 model B trained on 127,010 rows
+[   138s] fold 1 model S trained on 640,690 rows
+[   170s] fold 1 model G trained on 640,690 rows
+[   193s] fold 1 model A trained on 492,957 rows
+[   205s] fold 1 model B trained on 147,733 rows
+
+H scored rows, cross-fitted (each half predicted by models trained on the other half):
+   GRU output (LB-best)                       WP 0.6798  (+0.0000)
+   single LightGBM regressor                  WP 0.6679  (-0.0119)
+   soft mixture g*B + (1-g)*A                 WP 0.6642  (-0.0156)
+   hard switch (B if gate > 0.3)              WP 0.6067  (-0.0731)
+   hard switch (B if gate > 0.5)              WP 0.5843  (-0.0955)
+   hard switch (B if gate > 0.7)              WP 0.6020  (-0.0778)
+   GRU + 0.25 x (soft mixture - GRU)          WP 0.6799  (+0.0001)
+   GRU + 0.5 x (soft mixture - GRU)           WP 0.6781  (-0.0017)
+   peak reach (GRU            ): average prediction on |y|>=1 rows = 0.50 of the target
+   peak reach (soft mixture   ): average prediction on |y|>=1 rows = 0.37 of the target
+   peak reach (hard switch 0.5): average prediction on |y|>=1 rows = 0.32 of the target
+   gate: AUC 0.698 for 'this row is a peak'; when it says > 0.5 it is right 56% (base rate 23%), and it flags 8% of scored rows
+[   206s] done

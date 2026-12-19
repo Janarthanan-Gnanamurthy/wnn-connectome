@@ -1,0 +1,133 @@
+{
+ "format": "softlabels-manifest-v1",
+ "kind": "train",
+ "n": 10607,
+ "tag": "trainBig",
+ "out_dir": "D:\\wnn_connectome_starterpack\\next\\labels",
+ "created": "2026-11-07T23:09:50",
+ "outputs": {
+  "causal_mean": "trainBig_causal_mean.npy"
+ },
+ "series": [
+  "causal0",
+  "causal1",
+  "causal2",
+  "causal_mean"
+ ],
+ "teachers": [
+  {
+   "role": "causal",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\D256L3_s42_20261027_200905\\checkpoints\\epoch007.pt",
+   "md5": "fc2b3263fedb",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 3,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 7,
+   "trained_on_valid": [],
+   "id": "causal0",
+   "key": "causal:fc2b3263fedb:ema"
+  },
+  {
+   "role": "causal",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\D256L3e12_s42_20261107_212814\\checkpoints\\epoch012.pt",
+   "md5": "16e42b179135",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 3,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 12,
+   "trained_on_valid": null,
+   "id": "causal1",
+   "key": "causal:16e42b179135:ema"
+  },
+  {
+   "role": "causal",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\D256L4_s42_20261107_212944\\checkpoints\\epoch007.pt",
+   "md5": "893da7947364",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 4,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 7,
+   "trained_on_valid": null,
+   "id": "causal2",
+   "key": "causal:893da7947364:ema"
+  }
+ ],
+ "combine": "causal_mean = (sum of causal teacher float32 predictions in teacher order) / count, stored fp16; la = look-ahead teacher output (student raw z) stored fp16",
+ "done_file": "trainBig_done.npy",
+ "moments_file": null,
+ "passes": [
+  {
+   "time": "2026-11-07T23:47:49",
+   "argv": [
+    "write_labels.py",
+    "--kind",
+    "train",
+    "--groups",
+    "all",
+    "--out-dir",
+    "labels",
+    "--tag",
+    "trainBig",
+    "--batch",
+    "32",
+    "--causal",
+    "runs/D256L3_s42_20261027_200905/checkpoints/epoch007.pt",
+    "runs/D256L3e12_s42_20261107_212814/checkpoints/epoch012.pt",
+    "runs/D256L4_s42_20261107_212944/checkpoints/epoch007.pt"
+   ],
+   "n_requested": 10607,
+   "n_skipped_done": 0,
+   "n_written": 10607,
+   "groups": [
+    [
+     0,
+     10606
+    ]
+   ],
+   "batch": 32,
+   "chunk": 1000,
+   "seconds": 2279.5,
+   "rss_gb": 1.7804794311523438
+  }
+ ],
+ "covered": 10607,
+ "covered_ranges": [
+  [
+   0,
+   10606
+  ]
+ ],
+ "file_md5": {
+  "causal_mean": "78b55ec6b494"
+ }
+}

@@ -1,0 +1,13 @@
+  decoded 32/256 seqs x 4 settings (4s)
+  decoded 64/256 seqs x 4 settings (7s)
+  decoded 96/256 seqs x 4 settings (9s)
+  decoded 128/256 seqs x 4 settings (12s)
+  decoded 160/256 seqs x 4 settings (15s)
+  decoded 192/256 seqs x 4 settings (18s)
+  decoded 224/256 seqs x 4 settings (20s)
+  decoded 256/256 seqs x 4 settings (23s)
+| g2 | 2 | - | - | - | 0.6510 | 89.1% | 109 | 14.9 | 0.018 | 0.038 | 0.460 | 0.00% |
+| g2_t0.2_k0.1 | 2 | - | 0.2 | 0.1 | 0.6477 | 89.1% | 109 | 15.1 | 0.136 | 0.164 | 0.445 | 2.89% |
+| g2_t0.3_k0.15 | 2 | - | 0.3 | 0.15 | 0.6484 | 89.0% | 110 | 15.4 | 0.109 | 0.148 | 0.449 | 2.33% |
+| g2_learned | 2 | - | learned 0.16/0.21/0.41/0.43 | - | 0.6476 | 89.1% | 109 | 15.2 | 0.073 | 0.118 | 0.456 | 1.11% |
+done in 28s -> D:\wnn_connectome_starterpack\next\runs\latch_local_20261106\CONF.md

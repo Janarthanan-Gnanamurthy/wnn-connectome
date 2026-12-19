@@ -1,0 +1,9 @@
+check 1 PASS: scalar_scan == sequential (max err < 1e-12), gradcheck ok
+check 2 PASS: compose_prefix == sequential map application (300 rows, exact)
+check 3 PASS: 1920 transitions match the float64 per-row rule (near-ties 0); kinds {'forced': 10, 'marker': 388, 'gate_revise': 1188, 'gate_hold': 334}
+check 4 PASS: straight-through forward == staircase exactly, all values on the class lattice (flat 0.22)
+check 5 PASS: one 240-row chunk == two 120-row chunks with the carried state (identical staircase)
+check 6 PASS: latch loss +2.0911 over the base loss; gradients finite and non-zero for 7 parameter groups; price 0.00 -> 0.76
+check 7 PASS: soft-label loss includes the latch term; 'mean' eval = head_direct with the state passed through; 'stair' eval on the lattice; chunked eval == one call; latch_from_level keeps the weights
+check 8 PASS: checkpoint round trip (raw + EMA, latch config kept) and strip_to_base -> NL.load_checkpoint gives the identical mean output (next)
+ALL CHECKS PASS

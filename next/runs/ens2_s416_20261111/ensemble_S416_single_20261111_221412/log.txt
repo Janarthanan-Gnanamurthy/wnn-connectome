@@ -1,0 +1,13 @@
+[22:14:12] member runs/ftISW_S416_H_20261111_214628/checkpoints/epoch002.pt: md5 81f4998bd5fb weights ema arch {'raw_input_dim': 112, 'hidden_dim': 416, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} cal [1.0, 1.0] [0.0, 0.0]
+[22:14:29] engine2 package
+members:
+  m0 w=1 stream/highway H=416 L=3 in_norm=True out_norm=True alphas=[0.1]: epoch002.pt model stream/highway H=416 L=3 (torch-module vs float64-ref max|d| 1.33e-15)
+bank=[[0.1, 0]]
+fp16=True probe_copies=0 signature=False fallback_members=1
+md5 solution.py a5f2a8a92d8b761d3b8e91aa600d0ee9
+md5 gru_engine.c 2b674f761d4cd4d036f398996ffa1ca7
+md5 weights.npz 485f652eda62e98775c72f95fbc2a921
+md5 model_fallback.onnx f3825aef54a1fd68ad7da3cc20c98c0a
+[22:14:29] wrote D:\wnn_connectome_starterpack\next\runs\ens2_s416_20261111\ensemble_S416_single_20261111_221412\candidate_c.zip (18310485 bytes)
+[22:14:29] package {'zip': 'D:\\wnn_connectome_starterpack\\next\\runs\\ens2_s416_20261111\\ensemble_S416_single_20261111_221412\\candidate_c.zip', 'zip_bytes': 18310485, 'out_dir': 'D:\\wnn_connectome_starterpack\\next\\runs\\ens2_s416_20261111\\ensemble_S416_single_20261111_221412\\candidate_c', 'members': 1, 'fp16': True, 'weights': [1.0], 'bank': [[0.1, 0]], 'fallback_members': 1, 'md5': {'solution.py': 'a5f2a8a92d8b761d3b8e91aa600d0ee9', 'gru_engine.c': '2b674f761d4cd4d036f398996ffa1ca7', 'weights.npz': '485f652eda62e98775c72f95fbc2a921', 'model_fallback.onnx': 'f3825aef54a1fd68ad7da3cc20c98c0a'}, 'packager': 'engine2 (next/engine2/e2_package.py)', 'calibration': 'ckpt'}
+[22:15:34] group 1: engine c max|C ensemble - torch weighted member mean| = 2.99e-04

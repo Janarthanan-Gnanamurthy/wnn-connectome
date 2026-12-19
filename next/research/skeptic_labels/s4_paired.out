@@ -1,0 +1,3 @@
+cklatest-ckbest: dH -0.0024 (se 0.0019)  d_optimism +0.0061 (se 0.0020)
+epoch5-ckbest: dH -0.0021 (se 0.0016)  d_optimism +0.0019 (se 0.0017)
+cklatest-epoch5: dH -0.0003 (se 0.0023)  d_optimism +0.0041 (se 0.0025)

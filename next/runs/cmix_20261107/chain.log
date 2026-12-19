@@ -1,0 +1,40 @@
+[2026-11-07 11:57:56] START M1_ft
+[2026-11-07 12:03:54] END M1_ft exit=0
+[2026-11-07 12:03:54] START M2_pre
+[2026-11-07 12:53:21] END M2_pre exit=0
+[2026-11-07 12:53:22] START M2_ft
+[2026-11-07 12:58:20] END M2_ft exit=0
+[2026-11-07 12:58:28] report exit=0
+
+fine-tune epoch 3
+   D1 control: all H 0.6763 | coarse 0.4348 | other classes 0.7779 | unchained H 0.7066 | unchained coarse 0.4651
+   M1 D1 pretrain -> fine-tune with mixed heads:
+      all H 0.6752 (-0.0010 [-0.0043,+0.0032])
+      coarse 0.4264 (-0.0084 [-0.0153,-0.0020])
+      other classes 0.7804 (+0.0025 [-0.0005,+0.0081])
+      unchained H 0.7058 (-0.0008 [-0.0049,+0.0044])
+      unchained coarse 0.4540 (-0.0111 [-0.0190,-0.0033])
+   M2 mixed-head pretrain -> fine-tune:
+      all H 0.6763 (-0.0000 [-0.0028,+0.0036])
+      coarse 0.4317 (-0.0031 [-0.0088,+0.0028])
+      other classes 0.7794 (+0.0015 [-0.0016,+0.0068])
+      unchained H 0.7065 (-0.0002 [-0.0033,+0.0041])
+      unchained coarse 0.4595 (-0.0057 [-0.0114,+0.0007])
+
+fine-tune epoch 6  (pre-registered)
+   D1 control: all H 0.6767 | coarse 0.4353 | other classes 0.7783 | unchained H 0.7065 | unchained coarse 0.4626
+   M1 D1 pretrain -> fine-tune with mixed heads:
+      all H 0.6757 (-0.0010 [-0.0047,+0.0037])
+      coarse 0.4260 (-0.0093 [-0.0156,-0.0030])
+      other classes 0.7815 (+0.0032 [-0.0004,+0.0096])
+      unchained H 0.7064 (-0.0002 [-0.0047,+0.0059])
+      unchained coarse 0.4532 (-0.0094 [-0.0175,-0.0014])
+   M2 mixed-head pretrain -> fine-tune:
+      all H 0.6771 (+0.0004 [-0.0038,+0.0066])
+      coarse 0.4312 (-0.0041 [-0.0107,+0.0027])
+      other classes 0.7815 (+0.0032 [-0.0019,+0.0118])
+      unchained H 0.7071 (+0.0006 [-0.0044,+0.0079])
+      unchained coarse 0.4562 (-0.0064 [-0.0139,+0.0016])
+
+pretrain H by epoch: mixed 0.6685 0.6719 0.6726 0.6731 0.6734 | D1 0.6684 0.6718 0.6719 0.6724 0.6723
+[2026-11-07 12:58:29] CMIX_DONE

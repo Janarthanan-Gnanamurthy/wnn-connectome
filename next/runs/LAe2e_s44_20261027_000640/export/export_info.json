@@ -1,0 +1,58 @@
+{
+  "nodes": 104,
+  "op_counts": {
+    "Add": 20,
+    "Clip": 1,
+    "Concat": 2,
+    "Constant": 20,
+    "Div": 6,
+    "Erf": 2,
+    "GRU": 2,
+    "MatMul": 7,
+    "Mul": 13,
+    "Pow": 4,
+    "ReduceMean": 8,
+    "Sigmoid": 3,
+    "Sqrt": 4,
+    "Squeeze": 2,
+    "Sub": 6,
+    "Transpose": 4
+  },
+  "opset": 14,
+  "bytes": 1314088,
+  "inputs": [
+    "stream_features",
+    "hidden_0",
+    "hidden_1"
+  ],
+  "outputs": [
+    "prediction",
+    "jump_prob",
+    "next_hidden_0",
+    "next_hidden_1"
+  ],
+  "parity_onnx_vs_torch_max_abs": 7.748603820800781e-07,
+  "ort_zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_ort.zip",
+  "c2_package": {
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_c2.zip",
+    "zip_bytes": 1367864,
+    "fp16": true,
+    "md5": {
+      "solution.py": "09ca4f603e96bdb3fc96d5aa3072e3a1",
+      "gru_engine.c": "22641ad175d98a178181bed87dcc8f3a",
+      "weights.npz": "2cd7577954dc39de18d9173a1dc72374",
+      "model_fallback.onnx": "1ab630c181b27decdd415b59fa36623b"
+    }
+  },
+  "c2_engine_selected": "c",
+  "parity_c2_vs_onnx_max_abs": 0.00027222931385040283,
+  "c_package": {
+    "packager": "nextlib.package_c_engine_from_weights (engine_pkg/ engine + template)",
+    "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\export\\candidate_c.zip",
+    "zip_bytes": 2393686,
+    "members": 1,
+    "fp16": true
+  },
+  "c_engine_selected": "c",
+  "parity_c_vs_onnx_max_abs": 0.00027222931385040283
+}

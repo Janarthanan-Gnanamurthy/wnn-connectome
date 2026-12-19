@@ -1,0 +1,49 @@
+y (1873, 20000, 2) float32 mask (1873, 20000) bool
+scored rows 482543 setup s 0.3
+50 files 6.4 s D256L3_s42_20261027_200905/oof/ema_epoch07_pred.npy
+100 files 12.9 s D_LVy_s42_20261104_204808/oof/ema_epoch01_pred.npy
+150 files 19.8 s PB42_20261107_171427/oof/ema_epoch05_pred.npy
+200 files 26.8 s W256LA50_s42_20261027_053206/oof/ema_epoch02_pred.npy
+250 files 39.6 s ftCO_1a_H_20261107_044605/oof/ema_epoch04_pred.npy
+300 files 56.0 s ftD1_H_la_LAe2e_20261027_014711/oof/ema_epoch03_pred.npy
+350 files 74.0 s ftD256_H_chunk5000_20261027_185228/oof/ema_epoch02_pred.npy
+400 files 93.0 s ftDBT_L3H320_H_20261108_012924/oof/ema_epoch05_pred.npy
+450 files 111.3 s ftD_TD99_H_20261104_135309/oof/ema_epoch01_pred.npy
+500 files 127.9 s ftLV1_H_20261104_162650/oof/ema_epoch02_pred.npy
+550 files 148.4 s ftLVseq2_H_20261104_185405/oof/ema_epoch01_pred.npy
+600 files 168.0 s ftPB43p_H_20261107_182020/oof/ema_epoch03_pred.npy
+650 files 188.2 s ftW256LA100_H_20261027_121030/oof/ema_epoch03_pred.npy
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch01_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch02_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch03_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch04_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch05_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f0_20261027_004458\oof\ema_epoch06_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch01_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch02_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch03_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch04_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch05_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f1_20261027_005016\oof\ema_epoch06_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch01_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch02_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch03_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch04_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch05_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f2_20261027_005532\oof\ema_epoch06_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch01_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch02_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch03_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch04_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch05_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f3_20261027_010050\oof\ema_epoch06_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch01_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch02_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch03_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch04_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch05_pred.npy 0
+skip fewH D:\wnn_connectome_starterpack\next\runs\ftcola_LAe2e_f4_20261027_010606\oof\ema_epoch06_pred.npy 0
+700 files 208.7 s pod_arch_20261028/MGU256L4_20261028_222146/oof/ema_epoch05_pred.npy
+750 files 229.0 s pod_arch_20261028/ftCTRL_H_20261028_230916/oof/ema_epoch05_pred.npy
+800 files 248.7 s pod_rsem2_20261028/ftRSEM_T6_H_s43_20261028_133756/oof/ema_epoch01_pred.npy
+DONE files 845 elapsed s 267.8 stopped False

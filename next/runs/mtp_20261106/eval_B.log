@@ -1,0 +1,31 @@
+[     8s]   32/256 seqs
+[    14s]   64/256 seqs
+[    20s]   96/256 seqs
+[    26s]   128/256 seqs
+[    32s]   160/256 seqs
+[    38s]   192/256 seqs
+[    44s]   224/256 seqs
+[    50s]   256/256 seqs
+
+B runs/ftMTP_B_H_20261106_172035/checkpoints/epoch003.pt
+model output on H: WP 0.6798
+
+1) forecast skill (WP against the target k rows later, on rows scored at t+k)
+   +8   : forecast head 0.6126 | current prediction carried forward 0.6036 | +0.0090
+   +32  : forecast head 0.4793 | current prediction carried forward 0.4559 | +0.0235
+   +128 : forecast head 0.3530 | current prediction carried forward 0.2902 | +0.0628
+
+2) temporal ensemble with the forecasts made k rows earlier
+   lam 0.05: -0.0002  lam 0.1: -0.0006  lam 0.2: -0.0023  lam 0.3: -0.0055  lam 0.5: -0.0185
+   cross-fit -0.0002
+
+3) self-correction (W 100 rows, 2 steps per update, pull 0.01)
+   eta 0.0  : +0.0000   (input-forecast loss at sampled updates nan; final |delta| 0.000 = 0.0% of |h|)
+   eta 0.1  : +0.0000   (input-forecast loss at sampled updates 0.2571; final |delta| 0.033 = 0.3% of |h|)
+   eta 1.0  : +0.0003   (input-forecast loss at sampled updates 0.2565; final |delta| 0.203 = 1.8% of |h|)
+   eta 3.0  : +0.0007   (input-forecast loss at sampled updates 0.2558; final |delta| 0.392 = 3.5% of |h|)
+   eta 10.0 : +0.0011   (input-forecast loss at sampled updates 0.2544; final |delta| 0.722 = 6.4% of |h|)
+   eta 30.0 : +0.0015   (input-forecast loss at sampled updates 0.2520; final |delta| 1.193 = 10.6% of |h|)
+   eta 100.0: +0.0015   (input-forecast loss at sampled updates 0.2576; final |delta| 2.703 = 23.9% of |h|)
+   cross-fit: pick on A eta 10.0 -> B +0.0020; pick on B eta 100.0 -> A -0.0002; mean +0.0009
+[    54s] done

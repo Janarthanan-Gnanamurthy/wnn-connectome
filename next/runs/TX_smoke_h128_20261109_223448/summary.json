@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "weights": "ema",
+      "eval_seconds": 5.9,
+      "n_eval": 256,
+      "wp": 0.24328377380310795,
+      "t0": 0.15742442881307617,
+      "t1": 0.32914311879313973,
+      "rows": 482543,
+      "eval_set": "H",
+      "eval_in_sample": false,
+      "train_loss": {
+        "total": 0.768119478225708,
+        "level": 0.6049515753984451,
+        "corr": 0.8049092411994934,
+        "jump": 0.5513202235102653,
+        "delta": 0.29731049090623857,
+        "hard_total": 2.0859815180301666,
+        "hard_level": 1.9119739830493927,
+        "hard_corr": 0.8771732151508331
+      },
+      "train_seconds": 2.0,
+      "batches": 1,
+      "global_step": 20,
+      "lr": 1.2e-05,
+      "dry_run": false,
+      "soft_targets": {
+        "alpha": 0.0,
+        "labels": "train: 1*trainTX_sgn.npy"
+      }
+    }
+  ],
+  "export": null,
+  "digests": {
+    "start_digest": "9164a65714ffe79c",
+    "end_digest": "49bc9f0450c4aaeb"
+  },
+  "run_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\TX_smoke_h128_20261109_223448"
+}

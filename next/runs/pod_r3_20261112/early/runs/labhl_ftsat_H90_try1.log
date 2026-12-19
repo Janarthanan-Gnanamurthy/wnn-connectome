@@ -1,0 +1,15 @@
+[20:37:01] run dir /root/wnn_connectome_starterpack/next/runs/ftHLsat_H90_H_20261112_203700  device cuda
+[20:37:02] init /root/wnn_connectome_starterpack/next/runs/HL_H90_s42_20261112_194440/checkpoints/epoch007.pt md5 0b795d54d8ce format next weights ema epoch 7 stored best_val_wp 0.6751045649503906 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'hl_bins': 90, 'hl_vmin': -2.25, 'hl_vmax': 2.25}
+[20:37:02] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[20:37:02] base cache for comparison: None
+[20:37:03] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=2,648,984 loaded_state=True
+[20:37:03] SELF-ADAPTIVE TARGET: yt = (1-b)*clip(y) + b*clip(p_ema); b = 0 for 1 epoch(s), then ramps to 0.8 over 1 epoch(s) (p_ema = EMA-weight model, synced every batch)
+/root/wnn_connectome_starterpack/next/trainloop.py:429: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[20:38:09] epoch 1/6 batch 20/51 loss 5.71947 (level 5.65560 corr 0.4258) lr 9.99e-05 self_b 0.000 3.28s/batch gpu 2.46GB rss 4.33GB
+[20:39:12] epoch 1/6 batch 40/51 loss 4.55059 (level 4.48499 corr 0.4374) lr 9.83e-05 self_b 0.000 3.23s/batch gpu 2.46GB rss 4.33GB
+[20:39:55] epoch 1/6 batch 51/51 loss 4.27206 (level 4.20689 corr 0.4345) lr 9.65e-05 self_b 0.000 3.36s/batch gpu 2.46GB rss 3.37GB
+[20:40:22] epoch 1 eval (256 seqs, EMA): WP 0.665120 (t0 0.640189 t1 0.690050)
+[20:42:11] epoch 2/6 batch 20/51 loss 3.49786 (level 3.44656 corr 0.3420) lr 9.15e-05 self_b 0.314 5.45s/batch gpu 2.46GB rss 4.36GB
+[20:44:00] epoch 2/6 batch 40/51 loss 3.41161 (level 3.37238 corr 0.2616) lr 8.47e-05 self_b 0.627 5.43s/batch gpu 2.46GB rss 4.36GB

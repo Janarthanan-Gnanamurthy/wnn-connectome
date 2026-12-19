@@ -1,0 +1,32 @@
+ema {'hidden_dim': 128, 'n_layers': 2, 'input_variant': 'stream', 'head_dim': 64, 'use_in_norm': True, 'dropout': 0.1}
+D 961
+rows (482543, 961) 31s
+lam 0.001: refit base 0.66077
+  loc64_h_by_h_b10   dWP -0.00260 CI [-0.00515,-0.00008] no1652 -0.00325 coarse -0.00380
+  loc64_h_uniform    dWP -0.00843 CI [-0.01427,-0.00304] no1652 -0.00944 coarse -0.01386
+  ev16_h_by_h_b10    dWP -0.02136 CI [-0.03501,-0.00925] no1652 -0.01632 coarse -0.03262
+  ev16_h_uniform     dWP -0.01469 CI [-0.02333,-0.00617] no1652 -0.01203 coarse -0.00570
+  loc64_x_by_x_b10   dWP -0.00160 CI [-0.00696,+0.00615] no1652 -0.00517 coarse -0.00777
+  ev16_x_by_h_b10    dWP -0.00176 CI [-0.00756,+0.00560] no1652 -0.00506 coarse -0.00371
+lam 0.03: refit base 0.66340
+  loc64_h_by_h_b10   dWP -0.00174 CI [-0.00369,+0.00008] no1652 -0.00213 coarse -0.00310
+  loc64_h_uniform    dWP -0.00623 CI [-0.01134,-0.00159] no1652 -0.00697 coarse -0.01095
+  ev16_h_by_h_b10    dWP -0.01608 CI [-0.02633,-0.00680] no1652 -0.01280 coarse -0.02799
+  ev16_h_uniform     dWP -0.00976 CI [-0.01636,-0.00313] no1652 -0.00883 coarse -0.00548
+  loc64_x_by_x_b10   dWP -0.00139 CI [-0.00587,+0.00477] no1652 -0.00416 coarse -0.00716
+  ev16_x_by_h_b10    dWP -0.00235 CI [-0.00683,+0.00265] no1652 -0.00436 coarse -0.00399
+lam 0.3: refit base 0.66762
+  loc64_h_by_h_b10   dWP -0.00141 CI [-0.00294,-0.00004] no1652 -0.00179 coarse -0.00332
+  loc64_h_uniform    dWP -0.00253 CI [-0.00557,+0.00020] no1652 -0.00301 coarse -0.00562
+  ev16_h_by_h_b10    dWP -0.00632 CI [-0.01114,-0.00179] no1652 -0.00540 coarse -0.01259
+  ev16_h_uniform     dWP -0.00245 CI [-0.00684,+0.00147] no1652 -0.00313 coarse -0.00219
+  loc64_x_by_x_b10   dWP -0.00196 CI [-0.00388,+0.00000] no1652 -0.00241 coarse -0.00629
+  ev16_x_by_h_b10    dWP -0.00266 CI [-0.00507,-0.00047] no1652 -0.00264 coarse -0.00440
+lam 1.0: refit base 0.66946
+  loc64_h_by_h_b10   dWP -0.00111 CI [-0.00235,+0.00018] no1652 -0.00154 coarse -0.00359
+  loc64_h_uniform    dWP -0.00165 CI [-0.00360,+0.00016] no1652 -0.00216 coarse -0.00496
+  ev16_h_by_h_b10    dWP -0.00295 CI [-0.00596,-0.00028] no1652 -0.00266 coarse -0.00550
+  ev16_h_uniform     dWP -0.00062 CI [-0.00371,+0.00213] no1652 -0.00135 coarse -0.00083
+  loc64_x_by_x_b10   dWP -0.00197 CI [-0.00328,-0.00061] no1652 -0.00176 coarse -0.00557
+  ev16_x_by_h_b10    dWP -0.00213 CI [-0.00375,-0.00042] no1652 -0.00197 coarse -0.00483
+done 169s

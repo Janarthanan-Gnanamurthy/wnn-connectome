@@ -1,0 +1,44 @@
+[01:21:00] END TFM2EVSP exit=1
+[01:27:16] END TFM2EV exit=143
+[01:32:53] ROUND 4b start (blocked event attention)
+[01:33:33] END TFM2EVSP exit=1
+[01:37:44] ROUND 4b start (blocked event attention)
+[01:44:05] END TFM2 exit=1
+[01:48:46] ROUND 4c: will resume TFM2 from runs/TFM2_20261029_012015/checkpoints/epoch004.pt once both event pretrains are done
+[01:48:53] END TFM2 exit=1 (resumed)
+[01:52:20] ROUND 4c: will resume TFM2 from runs/TFM2_20261029_012015/checkpoints/epoch004.pt once GPU memory frees (event pretrains done; now 24114 MiB used)
+[04:08:31] END TFM2EV exit=0
+[04:08:43] END TFM2EVSP exit=0
+[04:09:23] GPU used 7 MiB -> resuming TFM2
+[04:25:46] END ftTFM2EV_lr3e-5_H exit=0
+[04:25:57] END ftTFM2EVSP_lr3e-5_H exit=0
+[04:42:27] END ftTFM2EV_lr5e-5_H exit=0
+[04:42:36] END ftTFM2EVSP_lr5e-5_H exit=0
+[04:49:40] END TFM2 exit=0 (resumed)
+ARCH2_ALL_DONE
+ftTFM2EVSP_lr3e-5_H: epoch 1 eval (256 seqs, EMA): WP 0.670285 (t0 0.653430 t1 0.687139)
+ftTFM2EVSP_lr3e-5_H: epoch 2 eval (256 seqs, EMA): WP 0.671284 (t0 0.654943 t1 0.687625)
+ftTFM2EVSP_lr3e-5_H: epoch 3 eval (256 seqs, EMA): WP 0.669438 (t0 0.652862 t1 0.686014)
+ftTFM2EVSP_lr3e-5_H: epoch 4 eval (256 seqs, EMA): WP 0.667676 (t0 0.651615 t1 0.683737)
+ftTFM2EVSP_lr5e-5_H: epoch 1 eval (256 seqs, EMA): WP 0.670321 (t0 0.653483 t1 0.687159)
+ftTFM2EVSP_lr5e-5_H: epoch 2 eval (256 seqs, EMA): WP 0.670874 (t0 0.654639 t1 0.687110)
+ftTFM2EVSP_lr5e-5_H: epoch 3 eval (256 seqs, EMA): WP 0.667660 (t0 0.650744 t1 0.684577)
+ftTFM2EVSP_lr5e-5_H: epoch 4 eval (256 seqs, EMA): WP 0.663526 (t0 0.647181 t1 0.679871)
+ftTFM2EV_lr3e-5_H: epoch 1 eval (256 seqs, EMA): WP 0.677590 (t0 0.659688 t1 0.695492)
+ftTFM2EV_lr3e-5_H: epoch 2 eval (256 seqs, EMA): WP 0.679152 (t0 0.662725 t1 0.695578)
+ftTFM2EV_lr3e-5_H: epoch 3 eval (256 seqs, EMA): WP 0.678410 (t0 0.662026 t1 0.694794)
+ftTFM2EV_lr3e-5_H: epoch 4 eval (256 seqs, EMA): WP 0.677470 (t0 0.661402 t1 0.693539)
+ftTFM2EV_lr5e-5_H: epoch 1 eval (256 seqs, EMA): WP 0.677325 (t0 0.659051 t1 0.695599)
+ftTFM2EV_lr5e-5_H: epoch 2 eval (256 seqs, EMA): WP 0.678851 (t0 0.662665 t1 0.695037)
+ftTFM2EV_lr5e-5_H: epoch 3 eval (256 seqs, EMA): WP 0.676907 (t0 0.660486 t1 0.693328)
+ftTFM2EV_lr5e-5_H: epoch 4 eval (256 seqs, EMA): WP 0.674026 (t0 0.657873 t1 0.690178)
+TFM2EV: epoch 5 eval (256 seqs, EMA): WP 0.675019 (t0 0.659530 t1 0.690508)
+TFM2EV: epoch 7 eval (256 seqs, EMA): WP 0.675677 (t0 0.660210 t1 0.691143)
+TFM2EV: epoch 10 eval (256 seqs, EMA): WP 0.676739 (t0 0.662082 t1 0.691396)
+TFM2EVSP: epoch 5 eval (256 seqs, EMA): WP 0.667380 (t0 0.650880 t1 0.683880)
+TFM2EVSP: epoch 7 eval (256 seqs, EMA): WP 0.667696 (t0 0.651204 t1 0.684188)
+TFM2EVSP: epoch 10 eval (256 seqs, EMA): WP 0.669080 (t0 0.653858 t1 0.684303)
+TFM2_resume: epoch 5 eval (256 seqs, EMA): WP 0.674153 (t0 0.658610 t1 0.689697)
+TFM2_resume: epoch 7 eval (256 seqs, EMA): WP 0.675529 (t0 0.660321 t1 0.690736)
+TFM2_resume: epoch 10 eval (256 seqs, EMA): WP 0.676397 (t0 0.661608 t1 0.691186)
+[01:48:53] finisher start (pod golden-orbit-c0, port 40099, lanes tfm tfmev tfmevsp)

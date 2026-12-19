@@ -1,0 +1,130 @@
+[12:04:01] coarse MIX: all-class model, output = P(coarse) x joint readout + (1 - P(coarse)) x head_direct; tick-class head lambda 0.1
+[12:04:01] coarse joint state head: 81 (t0, t1) tick-pair states, mid 128, lambda_joint 0.3; output = score-optimal readout
+[12:04:01] run dir D:\wnn_connectome_starterpack\next\runs\CMIX_s42_20261107_120357 device cuda params 369,147 arch {'raw_input_dim': 112, 'hidden_dim': 128, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 2, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0}
+[12:04:10] label check OK: 10607 sequences, 10607 label rows scanned finite, eval-leak free (9.2s)
+[12:04:17] optimizer: AdamW lr=0.0004 wd=0.01 betas=(0.9, 0.98) trainable=369,147 loaded_state=False
+[12:04:17] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainC_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+[12:04:44] epoch 1/5 batch 20/332 loss 1.64576 (level 0.33922 corr 0.5478) lr 9.66e-05 1.32s/batch gpu 1.95GB rss 3.53GB
+[12:05:05] epoch 1/5 batch 40/332 loss 1.29668 (level 0.27217 corr 0.4080) lr 1.93e-04 1.19s/batch gpu 1.95GB rss 3.53GB
+[12:05:15]   coarse mix (last 1000 chunks): joint CE 2.694, joint state accuracy 21.1% (coarse rows) | tick-class accuracy 78.7%, mean P(coarse) 0.36
+[12:05:26] epoch 1/5 batch 60/332 loss 1.12782 (level 0.23799 corr 0.3457) lr 2.89e-04 1.14s/batch gpu 1.95GB rss 3.53GB
+[12:06:30] epoch 1/5 batch 80/332 loss 1.03123 (level 0.21450 corr 0.3075) lr 3.86e-04 1.66s/batch gpu 1.95GB rss 3.53GB
+[12:07:36]   coarse mix (last 1000 chunks): joint CE 1.882, joint state accuracy 32.5% (coarse rows) | tick-class accuracy 99.1%, mean P(coarse) 0.43
+[12:07:36] epoch 1/5 batch 100/332 loss 0.97114 (level 0.19805 corr 0.2787) lr 4.00e-04 1.99s/batch gpu 1.95GB rss 2.04GB
+[12:08:41] epoch 1/5 batch 120/332 loss 0.92775 (level 0.18577 corr 0.2596) lr 3.99e-04 2.20s/batch gpu 1.95GB rss 2.08GB
+[12:09:48] epoch 1/5 batch 140/332 loss 0.89778 (level 0.17716 corr 0.2451) lr 3.99e-04 2.36s/batch gpu 1.95GB rss 2.12GB
+[12:10:21]   coarse mix (last 1000 chunks): joint CE 1.861, joint state accuracy 33.2% (coarse rows) | tick-class accuracy 99.6%, mean P(coarse) 0.42
+[12:10:55] epoch 1/5 batch 160/332 loss 0.87375 (level 0.16925 corr 0.2320) lr 3.98e-04 2.48s/batch gpu 1.95GB rss 2.15GB
+[12:12:01] epoch 1/5 batch 180/332 loss 0.85181 (level 0.16227 corr 0.2220) lr 3.96e-04 2.57s/batch gpu 1.95GB rss 2.14GB
+[12:13:06]   coarse mix (last 1000 chunks): joint CE 1.830, joint state accuracy 34.1% (coarse rows) | tick-class accuracy 99.7%, mean P(coarse) 0.44
+[12:13:06] epoch 1/5 batch 200/332 loss 0.83559 (level 0.15713 corr 0.2142) lr 3.95e-04 2.64s/batch gpu 1.95GB rss 2.17GB
+[12:14:12] epoch 1/5 batch 220/332 loss 0.82192 (level 0.15240 corr 0.2070) lr 3.93e-04 2.70s/batch gpu 1.95GB rss 2.20GB
+[12:15:19] epoch 1/5 batch 240/332 loss 0.81124 (level 0.14882 corr 0.2011) lr 3.91e-04 2.76s/batch gpu 1.95GB rss 2.21GB
+[12:15:52]   coarse mix (last 1000 chunks): joint CE 1.844, joint state accuracy 34.1% (coarse rows) | tick-class accuracy 99.8%, mean P(coarse) 0.43
+[12:24:00] epoch 1/5 batch 260/332 loss 0.80177 (level 0.14584 corr 0.1964) lr 3.88e-04 4.55s/batch gpu 1.95GB rss 2.17GB
+[12:25:06] epoch 1/5 batch 280/332 loss 0.79406 (level 0.14303 corr 0.1921) lr 3.85e-04 4.46s/batch gpu 1.95GB rss 2.21GB
+[12:26:00]   coarse mix (last 1000 chunks): joint CE 1.842, joint state accuracy 33.8% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.46
+[12:26:00] epoch 1/5 batch 300/332 loss 0.78643 (level 0.14070 corr 0.1887) lr 3.82e-04 4.34s/batch gpu 1.95GB rss 2.24GB
+[12:26:55] epoch 1/5 batch 320/332 loss 0.78087 (level 0.13879 corr 0.1856) lr 3.79e-04 4.24s/batch gpu 1.95GB rss 2.28GB
+[12:27:33] epoch 1/5 batch 332/332 loss 0.77697 (level 0.13760 corr 0.1836) lr 3.77e-04 4.20s/batch gpu 1.95GB rss 1.29GB
+[12:27:54] epoch 1 eval (256 seqs, EMA): WP 0.668458 (t0 0.652884 t1 0.684032) | vs base d=-0.00557 CI [-0.008718709054637966, -0.002445539422664118]
+[12:28:44]   coarse mix (last 1000 chunks): joint CE 1.842, joint state accuracy 33.8% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.41
+[12:28:47] epoch 2/5 batch 20/332 loss 0.68521 (level 0.10536 corr 0.1327) lr 3.73e-04 2.62s/batch gpu 1.95GB rss 2.31GB
+[12:29:32] epoch 2/5 batch 40/332 loss 0.68159 (level 0.10585 corr 0.1309) lr 3.69e-04 2.44s/batch gpu 1.95GB rss 2.29GB
+[12:30:37] epoch 2/5 batch 60/332 loss 0.67799 (level 0.10459 corr 0.1302) lr 3.64e-04 2.71s/batch gpu 1.95GB rss 2.24GB
+[12:31:00]   coarse mix (last 1000 chunks): joint CE 1.825, joint state accuracy 34.5% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.43
+[12:31:12] epoch 2/5 batch 80/332 loss 0.67703 (level 0.10418 corr 0.1306) lr 3.60e-04 2.48s/batch gpu 1.95GB rss 2.15GB
+[12:31:33] epoch 2/5 batch 100/332 loss 0.67887 (level 0.10447 corr 0.1310) lr 3.55e-04 2.18s/batch gpu 1.95GB rss 2.16GB
+[12:31:51]   coarse mix (last 1000 chunks): joint CE 1.832, joint state accuracy 34.3% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.43
+[12:31:53] epoch 2/5 batch 120/332 loss 0.67953 (level 0.10431 corr 0.1312) lr 3.50e-04 1.99s/batch gpu 1.95GB rss 2.15GB
+[12:32:13] epoch 2/5 batch 140/332 loss 0.68006 (level 0.10392 corr 0.1311) lr 3.45e-04 1.85s/batch gpu 1.95GB rss 2.15GB
+[12:32:34] epoch 2/5 batch 160/332 loss 0.67905 (level 0.10349 corr 0.1311) lr 3.39e-04 1.75s/batch gpu 1.95GB rss 2.14GB
+[12:32:42]   coarse mix (last 1000 chunks): joint CE 1.824, joint state accuracy 34.7% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.42
+[12:32:54] epoch 2/5 batch 180/332 loss 0.67803 (level 0.10339 corr 0.1307) lr 3.33e-04 1.67s/batch gpu 1.95GB rss 2.14GB
+[12:33:14] epoch 2/5 batch 200/332 loss 0.67842 (level 0.10321 corr 0.1314) lr 3.27e-04 1.60s/batch gpu 1.95GB rss 2.15GB
+[12:33:32]   coarse mix (last 1000 chunks): joint CE 1.849, joint state accuracy 33.7% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.44
+[12:33:35] epoch 2/5 batch 220/332 loss 0.67873 (level 0.10294 corr 0.1307) lr 3.21e-04 1.55s/batch gpu 1.95GB rss 2.15GB
+[12:33:55] epoch 2/5 batch 240/332 loss 0.67739 (level 0.10264 corr 0.1307) lr 3.15e-04 1.50s/batch gpu 1.95GB rss 2.15GB
+[12:34:16] epoch 2/5 batch 260/332 loss 0.67670 (level 0.10246 corr 0.1304) lr 3.09e-04 1.47s/batch gpu 1.95GB rss 2.16GB
+[12:34:24]   coarse mix (last 1000 chunks): joint CE 1.807, joint state accuracy 34.8% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.43
+[12:34:37] epoch 2/5 batch 280/332 loss 0.67675 (level 0.10221 corr 0.1301) lr 3.02e-04 1.44s/batch gpu 1.95GB rss 2.15GB
+[12:34:57] epoch 2/5 batch 300/332 loss 0.67657 (level 0.10203 corr 0.1297) lr 2.95e-04 1.41s/batch gpu 1.95GB rss 2.16GB
+[12:35:16]   coarse mix (last 1000 chunks): joint CE 1.841, joint state accuracy 34.0% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.43
+[12:35:18] epoch 2/5 batch 320/332 loss 0.67669 (level 0.10193 corr 0.1297) lr 2.88e-04 1.39s/batch gpu 1.95GB rss 2.17GB
+[12:35:30] epoch 2/5 batch 332/332 loss 0.67720 (level 0.10187 corr 0.1299) lr 2.84e-04 1.37s/batch gpu 1.95GB rss 1.19GB
+[12:35:35] epoch 2 eval (256 seqs, EMA): WP 0.671885 (t0 0.655829 t1 0.687941) | vs base d=-0.00214 CI [-0.005141449232724482, 0.0006333469940479574]
+[12:35:56] epoch 3/5 batch 20/332 loss 0.67129 (level 0.09981 corr 0.1253) lr 2.77e-04 1.04s/batch gpu 1.95GB rss 2.16GB
+[12:36:12]   coarse mix (last 1000 chunks): joint CE 1.838, joint state accuracy 33.9% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:36:17] epoch 3/5 batch 40/332 loss 0.67055 (level 0.09893 corr 0.1244) lr 2.70e-04 1.03s/batch gpu 1.95GB rss 2.16GB
+[12:36:37] epoch 3/5 batch 60/332 loss 0.67488 (level 0.09911 corr 0.1250) lr 2.62e-04 1.03s/batch gpu 1.95GB rss 2.12GB
+[12:36:57] epoch 3/5 batch 80/332 loss 0.67227 (level 0.09834 corr 0.1252) lr 2.55e-04 1.03s/batch gpu 1.95GB rss 2.12GB
+[12:37:04]   coarse mix (last 1000 chunks): joint CE 1.837, joint state accuracy 34.0% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:37:18] epoch 3/5 batch 100/332 loss 0.67154 (level 0.09880 corr 0.1258) lr 2.47e-04 1.02s/batch gpu 1.95GB rss 2.12GB
+[12:37:38] epoch 3/5 batch 120/332 loss 0.67088 (level 0.09827 corr 0.1251) lr 2.40e-04 1.02s/batch gpu 1.95GB rss 2.12GB
+[12:38:23]   coarse mix (last 1000 chunks): joint CE 1.821, joint state accuracy 34.6% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:38:27] epoch 3/5 batch 140/332 loss 0.67229 (level 0.09844 corr 0.1248) lr 2.32e-04 1.23s/batch gpu 1.95GB rss 2.09GB
+[12:38:48] epoch 3/5 batch 160/332 loss 0.67162 (level 0.09833 corr 0.1253) lr 2.24e-04 1.20s/batch gpu 1.95GB rss 2.08GB
+[12:39:08] epoch 3/5 batch 180/332 loss 0.67247 (level 0.09858 corr 0.1251) lr 2.17e-04 1.18s/batch gpu 1.95GB rss 2.07GB
+[12:39:14]   coarse mix (last 1000 chunks): joint CE 1.831, joint state accuracy 34.3% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.44
+[12:39:28] epoch 3/5 batch 200/332 loss 0.67207 (level 0.09851 corr 0.1251) lr 2.09e-04 1.16s/batch gpu 1.95GB rss 2.08GB
+[12:39:48] epoch 3/5 batch 220/332 loss 0.67120 (level 0.09836 corr 0.1248) lr 2.01e-04 1.15s/batch gpu 1.95GB rss 2.08GB
+[12:40:05]   coarse mix (last 1000 chunks): joint CE 1.812, joint state accuracy 35.2% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:40:09] epoch 3/5 batch 240/332 loss 0.67066 (level 0.09819 corr 0.1248) lr 1.94e-04 1.14s/batch gpu 1.95GB rss 2.09GB
+[12:40:30] epoch 3/5 batch 260/332 loss 0.66962 (level 0.09790 corr 0.1247) lr 1.86e-04 1.13s/batch gpu 1.95GB rss 2.09GB
+[12:40:50] epoch 3/5 batch 280/332 loss 0.67053 (level 0.09803 corr 0.1246) lr 1.78e-04 1.12s/batch gpu 1.95GB rss 2.10GB
+[12:40:56]   coarse mix (last 1000 chunks): joint CE 1.825, joint state accuracy 34.6% (coarse rows) | tick-class accuracy 99.9%, mean P(coarse) 0.44
+[12:41:11] epoch 3/5 batch 300/332 loss 0.67098 (level 0.09799 corr 0.1247) lr 1.71e-04 1.12s/batch gpu 1.95GB rss 2.10GB
+[12:41:31] epoch 3/5 batch 320/332 loss 0.67115 (level 0.09807 corr 0.1248) lr 1.63e-04 1.11s/batch gpu 1.95GB rss 2.10GB
+[12:41:43] epoch 3/5 batch 332/332 loss 0.67031 (level 0.09792 corr 0.1247) lr 1.59e-04 1.11s/batch gpu 1.95GB rss 1.13GB
+[12:41:49] epoch 3 eval (256 seqs, EMA): WP 0.672634 (t0 0.656353 t1 0.688916) | vs base d=-0.00139 CI [-0.0046423450532253555, 0.001383554863275049]
+[12:41:54]   coarse mix (last 1000 chunks): joint CE 1.821, joint state accuracy 34.7% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.41
+[12:42:10] epoch 4/5 batch 20/332 loss 0.65898 (level 0.09516 corr 0.1224) lr 1.51e-04 1.07s/batch gpu 1.95GB rss 2.10GB
+[12:42:31] epoch 4/5 batch 40/332 loss 0.65969 (level 0.09525 corr 0.1239) lr 1.44e-04 1.05s/batch gpu 1.95GB rss 2.10GB
+[12:42:45]   coarse mix (last 1000 chunks): joint CE 1.822, joint state accuracy 34.6% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.44
+[12:42:51] epoch 4/5 batch 60/332 loss 0.66669 (level 0.09565 corr 0.1243) lr 1.36e-04 1.04s/batch gpu 1.95GB rss 2.10GB
+[12:43:12] epoch 4/5 batch 80/332 loss 0.66394 (level 0.09539 corr 0.1226) lr 1.29e-04 1.04s/batch gpu 1.95GB rss 2.10GB
+[12:43:32] epoch 4/5 batch 100/332 loss 0.66446 (level 0.09550 corr 0.1227) lr 1.22e-04 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:43:36]   coarse mix (last 1000 chunks): joint CE 1.810, joint state accuracy 35.0% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.42
+[12:43:52] epoch 4/5 batch 120/332 loss 0.66562 (level 0.09572 corr 0.1224) lr 1.15e-04 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:44:13] epoch 4/5 batch 140/332 loss 0.66680 (level 0.09614 corr 0.1232) lr 1.09e-04 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:44:27]   coarse mix (last 1000 chunks): joint CE 1.833, joint state accuracy 34.3% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.44
+[12:44:33] epoch 4/5 batch 160/332 loss 0.66559 (level 0.09582 corr 0.1226) lr 1.02e-04 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:44:53] epoch 4/5 batch 180/332 loss 0.66599 (level 0.09604 corr 0.1229) lr 9.55e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:45:13] epoch 4/5 batch 200/332 loss 0.66448 (level 0.09551 corr 0.1224) lr 8.93e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:45:17]   coarse mix (last 1000 chunks): joint CE 1.807, joint state accuracy 35.0% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:45:34] epoch 4/5 batch 220/332 loss 0.66528 (level 0.09560 corr 0.1224) lr 8.32e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:45:54] epoch 4/5 batch 240/332 loss 0.66412 (level 0.09531 corr 0.1217) lr 7.73e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:46:09]   coarse mix (last 1000 chunks): joint CE 1.809, joint state accuracy 35.0% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:46:15] epoch 4/5 batch 260/332 loss 0.66411 (level 0.09544 corr 0.1218) lr 7.17e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:46:35] epoch 4/5 batch 280/332 loss 0.66488 (level 0.09554 corr 0.1221) lr 6.62e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:46:56] epoch 4/5 batch 300/332 loss 0.66468 (level 0.09552 corr 0.1220) lr 6.09e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:47:00]   coarse mix (last 1000 chunks): joint CE 1.818, joint state accuracy 34.5% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:47:16] epoch 4/5 batch 320/332 loss 0.66459 (level 0.09532 corr 0.1220) lr 5.59e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:47:28] epoch 4/5 batch 332/332 loss 0.66506 (level 0.09553 corr 0.1221) lr 5.30e-05 1.02s/batch gpu 1.95GB rss 1.12GB
+[12:47:34] epoch 4 eval (256 seqs, EMA): WP 0.673142 (t0 0.656565 t1 0.689720) | vs base d=-0.00088 CI [-0.004493933507297163, 0.002130974164645058]
+[12:47:55] epoch 5/5 batch 20/332 loss 0.65772 (level 0.09495 corr 0.1181) lr 4.84e-05 1.04s/batch gpu 1.95GB rss 2.10GB
+[12:47:57]   coarse mix (last 1000 chunks): joint CE 1.816, joint state accuracy 34.8% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:48:15] epoch 5/5 batch 40/332 loss 0.66315 (level 0.09460 corr 0.1215) lr 4.40e-05 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:48:36] epoch 5/5 batch 60/332 loss 0.66187 (level 0.09430 corr 0.1205) lr 3.99e-05 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:48:48]   coarse mix (last 1000 chunks): joint CE 1.830, joint state accuracy 34.3% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.44
+[12:48:56] epoch 5/5 batch 80/332 loss 0.66366 (level 0.09386 corr 0.1201) lr 3.60e-05 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:49:17] epoch 5/5 batch 100/332 loss 0.66507 (level 0.09439 corr 0.1207) lr 3.24e-05 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:49:37] epoch 5/5 batch 120/332 loss 0.66348 (level 0.09443 corr 0.1203) lr 2.91e-05 1.03s/batch gpu 1.95GB rss 2.10GB
+[12:49:39]   coarse mix (last 1000 chunks): joint CE 1.809, joint state accuracy 35.3% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.42
+[12:49:57] epoch 5/5 batch 140/332 loss 0.66203 (level 0.09418 corr 0.1198) lr 2.61e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:50:18] epoch 5/5 batch 160/332 loss 0.66105 (level 0.09400 corr 0.1194) lr 2.34e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:50:30]   coarse mix (last 1000 chunks): joint CE 1.797, joint state accuracy 35.7% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.42
+[12:50:38] epoch 5/5 batch 180/332 loss 0.65956 (level 0.09376 corr 0.1189) lr 2.09e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:50:58] epoch 5/5 batch 200/332 loss 0.66063 (level 0.09388 corr 0.1190) lr 1.87e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:51:19] epoch 5/5 batch 220/332 loss 0.66008 (level 0.09374 corr 0.1189) lr 1.69e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:51:21]   coarse mix (last 1000 chunks): joint CE 1.805, joint state accuracy 35.2% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.42
+[12:51:39] epoch 5/5 batch 240/332 loss 0.65932 (level 0.09350 corr 0.1186) lr 1.53e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:51:59] epoch 5/5 batch 260/332 loss 0.66105 (level 0.09387 corr 0.1194) lr 1.40e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:52:12]   coarse mix (last 1000 chunks): joint CE 1.818, joint state accuracy 34.8% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.43
+[12:52:20] epoch 5/5 batch 280/332 loss 0.66122 (level 0.09394 corr 0.1197) lr 1.31e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:52:41] epoch 5/5 batch 300/332 loss 0.66149 (level 0.09405 corr 0.1199) lr 1.24e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:53:01] epoch 5/5 batch 320/332 loss 0.66218 (level 0.09419 corr 0.1201) lr 1.21e-05 1.02s/batch gpu 1.95GB rss 2.10GB
+[12:53:03]   coarse mix (last 1000 chunks): joint CE 1.829, joint state accuracy 34.0% (coarse rows) | tick-class accuracy 100.0%, mean P(coarse) 0.44
+[12:53:14] epoch 5/5 batch 332/332 loss 0.66240 (level 0.09420 corr 0.1202) lr 1.20e-05 1.02s/batch gpu 1.95GB rss 1.12GB
+[12:53:19] epoch 5 eval (256 seqs, EMA): WP 0.673406 (t0 0.656895 t1 0.689917) | vs base d=-0.00062 CI [-0.0042035671418868634, 0.0025212458411170893]
+[12:53:19] done

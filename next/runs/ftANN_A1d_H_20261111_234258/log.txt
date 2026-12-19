@@ -1,0 +1,19 @@
+[23:42:59] run dir /root/wnn_connectome_starterpack/next/runs/ftANN_A1d_H_20261111_234258  device cuda
+[23:42:59] init runs/ANN_A1d_s42_20261111_232204/checkpoints/epoch007.pt md5 3a5f9d212cda format next weights ema epoch 7 stored best_val_wp 0.6649670967006432 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0}
+[23:42:59] split H: train 1617 valid seqs, eval 256 (256 in H); eval classes [51, 48, 61, 96]
+[23:42:59] base cache for comparison: None
+[23:43:00] optimizer: AdamW lr=0.0001 wd=0.0001 betas=(0.9, 0.98) trainable=2,637,414 loaded_state=True
+[23:43:15] epoch 1/6 batch 20/51 loss 1.07577 (level 1.01737 corr 0.3894) lr 9.99e-05 0.78s/batch gpu 2.37GB rss 4.34GB
+[23:43:39] epoch 1/6 batch 40/51 loss 1.08589 (level 1.02671 corr 0.3945) lr 9.83e-05 0.98s/batch gpu 2.37GB rss 4.35GB
+[23:43:54] epoch 1/6 batch 51/51 loss 1.07608 (level 1.01741 corr 0.3911) lr 9.64e-05 1.07s/batch gpu 2.37GB rss 3.42GB
+[23:44:05] epoch 1 eval (256 seqs, EMA): WP 0.675723 (t0 0.656285 t1 0.695162)
+[23:44:34] epoch 2/6 batch 20/51 loss 1.03017 (level 0.97406 corr 0.3741) lr 9.15e-05 1.43s/batch gpu 2.37GB rss 4.41GB
+[23:45:02] epoch 2/6 batch 40/51 loss 1.03391 (level 0.97789 corr 0.3735) lr 8.47e-05 1.43s/batch gpu 2.37GB rss 4.41GB
+[23:45:18] epoch 2/6 batch 51/51 loss 1.03471 (level 0.97873 corr 0.3732) lr 8.03e-05 1.42s/batch gpu 2.37GB rss 3.48GB
+[23:45:28] epoch 2 eval (256 seqs, EMA): WP 0.676520 (t0 0.660292 t1 0.692748)
+[23:45:57] epoch 3/6 batch 20/51 loss 0.98043 (level 0.92850 corr 0.3462) lr 7.12e-05 1.44s/batch gpu 2.37GB rss 4.41GB
+[23:46:26] epoch 3/6 batch 40/51 loss 0.97447 (level 0.92253 corr 0.3462) lr 6.13e-05 1.43s/batch gpu 2.37GB rss 4.41GB
+[23:46:41] epoch 3/6 batch 51/51 loss 0.97050 (level 0.91824 corr 0.3484) lr 5.56e-05 1.43s/batch gpu 2.37GB rss 3.48GB
+[23:46:52] epoch 3 eval (256 seqs, EMA): WP 0.668946 (t0 0.653146 t1 0.684746)
+[23:46:52] stop after epoch 3 (--stop-after; schedule length 6 epochs)
+[23:46:52] done

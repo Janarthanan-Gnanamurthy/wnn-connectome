@@ -1,0 +1,11 @@
+[19:44:11] run dir /root/wnn_connectome_starterpack/next/runs/smoke_HL_20261112_194410 device cuda params 2,648,984 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0, 'hl_bins': 90, 'hl_vmin': -2.25, 'hl_vmax': 2.25} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'hl_weight': 1.0, 'hl_sigma': 0.75, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0, 'lambda_move_seq': 0.0, 'lambda_dir': 0.0, 'dir_tau': 0.35, 'dir_min_move': 1.2}
+[19:44:11] label check: WARNING 2 (sequence, producer) pairs with unknown provenance (train labels)
+[19:44:11] label check OK: 2 sequences, 2 label rows scanned finite, eval-leak free (0.0s)
+[19:44:13] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=2,648,984 loaded_state=False
+[19:44:13] soft targets: yt = 0.75*clip(y) + 0.25*clip(L), L = train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy (weights / aux / eval on the hard label)
+/root/wnn_connectome_starterpack/next/softlabels.py:898: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[19:44:16] epoch 1/1 batch 1/1 loss 4.67224 (level 4.49519 corr 0.8978) lr 3.80e-04 2.24s/batch gpu 0.25GB rss 3.09GB
+[19:44:23] epoch 1 eval (256 seqs, EMA): WP 0.340524 (t0 0.338138 t1 0.342911)
+[19:44:24] done

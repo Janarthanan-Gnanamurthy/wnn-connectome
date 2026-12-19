@@ -1,0 +1,9 @@
+{
+ "zip": "runs\\pkgtest_LBF_SMOKE.zip",
+ "engine": "c",
+ "group": 1,
+ "rows": 1500,
+ "max_abs_pkg_vs_torch": 1.1920928955078125e-06,
+ "zip_md5": "54059cd7cff873bd8c94e39210bc974c",
+ "zip_bytes": 2505695
+}

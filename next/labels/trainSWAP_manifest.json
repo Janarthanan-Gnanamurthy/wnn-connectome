@@ -1,0 +1,143 @@
+{
+ "format": "softlabels-manifest-v1",
+ "kind": "train",
+ "n": 10607,
+ "tag": "trainSWAP",
+ "out_dir": "D:\\wnn_connectome_starterpack\\next\\labels",
+ "created": "2026-11-11T18:48:07",
+ "outputs": {
+  "causal_mean": "trainSWAP_causal_mean.npy",
+  "la": "trainSWAP_la.npy"
+ },
+ "series": [
+  "causal0",
+  "causal1",
+  "causal_mean",
+  "la"
+ ],
+ "teachers": [
+  {
+   "role": "causal",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\D256L3_s42_20261027_200905\\checkpoints\\epoch007.pt",
+   "md5": "fc2b3263fedb",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 3,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 7,
+   "trained_on_valid": [],
+   "id": "causal0",
+   "key": "causal:fc2b3263fedb:ema"
+  },
+  {
+   "role": "causal",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\D256L4_s42_20261107_212944\\checkpoints\\epoch007.pt",
+   "md5": "893da7947364",
+   "weights": "ema",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 256,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 4,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 7,
+   "trained_on_valid": null,
+   "id": "causal1",
+   "key": "causal:893da7947364:ema"
+  },
+  {
+   "role": "la",
+   "path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\epoch005.pt",
+   "md5": "5db7fa472bfd",
+   "weights": "raw",
+   "arch": {
+    "raw_input_dim": 112,
+    "hidden_dim": 128,
+    "head_dim": 64,
+    "output_dim": 2,
+    "dropout": 0.1,
+    "n_layers": 2,
+    "input_variant": "stream",
+    "use_in_norm": true,
+    "clamp_value": 8.0
+   },
+   "format": "next",
+   "epoch": 5,
+   "teacher_path": "D:\\wnn_connectome_starterpack\\next\\runs\\LAe2e_s44_20261027_000640\\checkpoints\\teacher_epoch005.pt",
+   "teacher_md5": "6df067dd17c4",
+   "teacher_arch": {
+    "hidden": 128,
+    "in_dim": 224,
+    "C": 64,
+    "K": 25,
+    "head_dim": 64,
+    "dilations": [
+     1,
+     2,
+     4,
+     8,
+     9
+    ],
+    "gamma": 1.0,
+    "reader_off": false
+   },
+   "teacher_epoch": 5,
+   "trained_on_valid": [],
+   "id": "la",
+   "key": "la:5db7fa472bfd:raw:6df067dd17c4"
+  }
+ ],
+ "combine": "causal_mean = (sum of causal teacher float32 predictions in teacher order) / count, stored fp16; la = look-ahead teacher output (student raw z) stored fp16",
+ "done_file": "trainSWAP_done.npy",
+ "moments_file": null,
+ "passes": [
+  {
+   "time": "2026-11-11T19:15:20",
+   "argv": [
+    "write_labels_swap.py",
+    "--groups",
+    "all",
+    "--resume"
+   ],
+   "n_requested": 10607,
+   "n_skipped_done": 0,
+   "n_written": 10607,
+   "groups": [
+    [
+     0,
+     10606
+    ]
+   ],
+   "batch": 32,
+   "chunk": 1000,
+   "seconds": 1632.1,
+   "rss_gb": 2.5681686401367188
+  }
+ ],
+ "covered": 10607,
+ "covered_ranges": [
+  [
+   0,
+   10606
+  ]
+ ],
+ "file_md5": {
+  "causal_mean": "288014c2210b",
+  "la": "65f221d953fa"
+ }
+}

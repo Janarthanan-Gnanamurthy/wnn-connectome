@@ -1,0 +1,33 @@
+[00:51:40] run dir /root/wnn_connectome_starterpack/next/runs/ftRSEM_R6_H_20261028_005140 device cuda argv ['train_rsem.py', '--name', 'ftRSEM_R6_H', '--split', 'H', '--init', 'runs/RSEM_R6_20261028_000410/checkpoints/epoch007.pt', '--lr', '1e-4', '--epochs', '6', '--batch', '32']
+[00:51:40] init from runs/RSEM_R6_20261028_000410/checkpoints/epoch007.pt (arch {'hidden': 256, 'n_layers': 2, 'regimes': 6, 'head_mid': 192, 'block': 50, 'dropout': 0.1})
+[00:51:43] items 1617 batches/epoch 51 total steps 6120 trainable 1,281,654 lambdas {'ce': 0.1, 'chg': 0.05, 'haz': 0.05, 'jmp': 0.05, 'ent': 0.01, 'sw': 0.01, 'bal': 0.05}
+/root/wnn_connectome_starterpack/next/train_rsem.py:232: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss); bl["read"] += float(read); bl["corr"] += float(parts["corr"])
+[00:52:13] epoch 1/6 batch 20/51 total 1.3390 read 1.0592 corr 0.3824 ce 2.2347 chg 0.1616 haz 0.3295 jmp 0.5271 ent 0.0093 sw 0.0073 bal 0.1041 kappa [0.5170000195503235, 0.5099999904632568] lr 9.99e-05 1.53s/batch gpu 1.56GB rss 4.65GB
+[00:52:32] epoch 1/6 batch 40/51 total 1.3562 read 1.0783 corr 0.3911 ce 2.2260 chg 0.1603 haz 0.3304 jmp 0.5204 ent 0.0092 sw 0.0070 bal 0.0919 kappa [0.5170000195503235, 0.5099999904632568] lr 9.83e-05 1.24s/batch gpu 1.56GB rss 4.65GB
+[00:52:43] epoch 1/6 batch 51/51 total 1.3488 read 1.0704 corr 0.3885 ce 2.2274 chg 0.1611 haz 0.3299 jmp 0.5223 ent 0.0090 sw 0.0070 bal 0.0964 kappa [0.5180000066757202, 0.5109999775886536] lr 9.65e-05 1.18s/batch gpu 1.56GB rss 3.71GB
+/usr/local/lib/python3.12/dist-packages/torch/nn/modules/rnn.py:1438: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+  result = _VF.gru(
+[00:52:49] epoch 1 eval (256 H seqs, EMA): WP 0.675739 (t0 0.656998 t1 0.694479) kappa [0.518, 0.51] regime entropy 0.00824765907600522 switch 0.006444431934505701
+[00:53:08] epoch 2/6 batch 20/51 total 1.3304 read 1.0538 corr 0.3838 ce 2.2195 chg 0.1590 haz 0.3275 jmp 0.5170 ent 0.0095 sw 0.0073 bal 0.0865 kappa [0.5180000066757202, 0.5109999775886536] lr 9.15e-05 0.96s/batch gpu 1.56GB rss 4.75GB
+[00:53:27] epoch 2/6 batch 40/51 total 1.3367 read 1.0617 corr 0.3844 ce 2.2098 chg 0.1583 haz 0.3285 jmp 0.5136 ent 0.0099 sw 0.0076 bal 0.0776 kappa [0.5189999938011169, 0.5120000243186951] lr 8.47e-05 0.95s/batch gpu 1.56GB rss 4.75GB
+[00:53:37] epoch 2/6 batch 51/51 total 1.3392 read 1.0625 corr 0.3844 ce 2.2217 chg 0.1608 haz 0.3290 jmp 0.5212 ent 0.0103 sw 0.0079 bal 0.0769 kappa [0.5189999938011169, 0.5120000243186951] lr 8.03e-05 0.94s/batch gpu 1.56GB rss 3.82GB
+[00:53:44] epoch 2 eval (256 H seqs, EMA): WP 0.678003 (t0 0.660742 t1 0.695264) kappa [0.519, 0.511] regime entropy 0.01037482290994376 switch 0.007898641377687454
+[00:54:03] epoch 3/6 batch 20/51 total 1.3322 read 1.0571 corr 0.3761 ce 2.2160 chg 0.1551 haz 0.3234 jmp 0.5074 ent 0.0107 sw 0.0082 bal 0.0806 kappa [0.5189999938011169, 0.5120000243186951] lr 7.13e-05 0.96s/batch gpu 1.56GB rss 4.76GB
+[00:54:22] epoch 3/6 batch 40/51 total 1.3285 read 1.0515 corr 0.3761 ce 2.2259 chg 0.1606 haz 0.3263 jmp 0.5238 ent 0.0113 sw 0.0086 bal 0.0733 kappa [0.5189999938011169, 0.5120000243186951] lr 6.13e-05 0.95s/batch gpu 1.56GB rss 4.73GB
+[00:54:32] epoch 3/6 batch 51/51 total 1.3212 read 1.0451 corr 0.3779 ce 2.2178 chg 0.1605 haz 0.3278 jmp 0.5203 ent 0.0114 sw 0.0087 bal 0.0747 kappa [0.5189999938011169, 0.5120000243186951] lr 5.56e-05 0.94s/batch gpu 1.56GB rss 3.78GB
+[00:54:39] epoch 3 eval (256 H seqs, EMA): WP 0.678554 (t0 0.662271 t1 0.694837) kappa [0.519, 0.512] regime entropy 0.010022814059630037 switch 0.007567620743066073
+[00:54:58] epoch 4/6 batch 20/51 total 1.3020 read 1.0230 corr 0.3703 ce 2.2355 chg 0.1634 haz 0.3265 jmp 0.5339 ent 0.0123 sw 0.0092 bal 0.0811 kappa [0.5199999809265137, 0.5130000114440918] lr 4.52e-05 0.96s/batch gpu 1.56GB rss 4.73GB
+[00:55:17] epoch 4/6 batch 40/51 total 1.3073 read 1.0317 corr 0.3722 ce 2.2148 chg 0.1606 haz 0.3279 jmp 0.5221 ent 0.0125 sw 0.0094 bal 0.0668 kappa [0.5199999809265137, 0.5130000114440918] lr 3.50e-05 0.95s/batch gpu 1.56GB rss 4.73GB
+[00:55:27] epoch 4/6 batch 51/51 total 1.3066 read 1.0319 corr 0.3728 ce 2.2095 chg 0.1591 haz 0.3273 jmp 0.5173 ent 0.0125 sw 0.0094 bal 0.0656 kappa [0.5199999809265137, 0.5130000114440918] lr 2.97e-05 0.95s/batch gpu 1.56GB rss 3.74GB
+[00:55:33] epoch 4 eval (256 H seqs, EMA): WP 0.678445 (t0 0.663000 t1 0.693890) kappa [0.52, 0.513] regime entropy 0.011262927786447108 switch 0.008473213925026358
+[00:55:53] epoch 5/6 batch 20/51 total 1.2998 read 1.0272 corr 0.3681 ce 2.2001 chg 0.1582 haz 0.3283 jmp 0.5147 ent 0.0123 sw 0.0094 bal 0.0465 kappa [0.5199999809265137, 0.5130000114440918] lr 2.10e-05 0.97s/batch gpu 1.56GB rss 4.77GB
+[00:56:11] epoch 5/6 batch 40/51 total 1.3017 read 1.0280 corr 0.3699 ce 2.2061 chg 0.1587 haz 0.3279 jmp 0.5170 ent 0.0124 sw 0.0094 bal 0.0542 kappa [0.5199999809265137, 0.5130000114440918] lr 1.36e-05 0.95s/batch gpu 1.56GB rss 4.74GB
+[00:56:22] epoch 5/6 batch 51/51 total 1.2919 read 1.0181 corr 0.3669 ce 2.2062 chg 0.1591 haz 0.3271 jmp 0.5177 ent 0.0124 sw 0.0094 bal 0.0562 kappa [0.5199999809265137, 0.5130000114440918] lr 1.03e-05 0.94s/batch gpu 1.56GB rss 3.79GB
+[00:56:28] epoch 5 eval (256 H seqs, EMA): WP 0.679165 (t0 0.664290 t1 0.694040) kappa [0.52, 0.513] regime entropy 0.011176544125191867 switch 0.008500301511958241
+[00:56:47] epoch 6/6 batch 20/51 total 1.2665 read 0.9928 corr 0.3563 ce 2.1951 chg 0.1596 haz 0.3271 jmp 0.5191 ent 0.0130 sw 0.0098 bal 0.0729 kappa [0.5199999809265137, 0.5130000114440918] lr 5.75e-06 0.95s/batch gpu 1.56GB rss 4.74GB
+[00:57:06] epoch 6/6 batch 40/51 total 1.2764 read 1.0017 corr 0.3579 ce 2.2101 chg 0.1608 haz 0.3271 jmp 0.5246 ent 0.0128 sw 0.0098 bal 0.0566 kappa [0.5199999809265137, 0.5130000114440918] lr 3.36e-06 0.95s/batch gpu 1.56GB rss 4.73GB
+[00:57:16] epoch 6/6 batch 51/51 total 1.2856 read 1.0119 corr 0.3636 ce 2.2030 chg 0.1590 haz 0.3272 jmp 0.5178 ent 0.0128 sw 0.0097 bal 0.0580 kappa [0.5199999809265137, 0.5130000114440918] lr 3.00e-06 0.94s/batch gpu 1.56GB rss 3.74GB
+[00:57:23] epoch 6 eval (256 H seqs, EMA): WP 0.678466 (t0 0.663818 t1 0.693113) kappa [0.52, 0.513] regime entropy 0.01116539491340518 switch 0.008488041441887617
+[00:57:23] done

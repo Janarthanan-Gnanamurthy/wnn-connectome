@@ -1,0 +1,75 @@
+(1) i0 column j vs i1 column j+52: quantile distance (in i0 sd units, q01..q99) | change rate i0 / i1
+  bid p0     qdist  0.094  best i1 partner bid p0      chg 0.178 / 0.109
+  bid p1     qdist  0.161  best i1 partner bid p1      chg 0.178 / 0.109
+  bid p2     qdist  0.138  best i1 partner bid p2      chg 0.178 / 0.109
+  bid p3     qdist  0.113  best i1 partner bid p3      chg 0.178 / 0.109
+  bid p4     qdist  0.117  best i1 partner bid p4      chg 0.178 / 0.109
+  bid p5     qdist  0.126  best i1 partner bid p5      chg 0.178 / 0.109
+  bid p6     qdist  0.082  best i1 partner bid p6      chg 0.178 / 0.109
+  bid p7     qdist  0.072  best i1 partner bid p7      chg 0.178 / 0.109
+  bid p8     qdist  0.051  best i1 partner bid p8      chg 0.178 / 0.109
+  bid p9     qdist  0.104  best i1 partner bid p9      chg 0.178 / 0.109
+  bid p10    qdist  0.056  best i1 partner bid p10     chg 0.178 / 0.109
+  ask p0     qdist  0.047  best i1 partner ask p0      chg 0.178 / 0.109
+  ask p1     qdist  0.109  best i1 partner ask p1      chg 0.178 / 0.109
+  ask p2     qdist  0.072  best i1 partner ask p2      chg 0.178 / 0.109
+  ask p3     qdist  0.068  best i1 partner ask p3      chg 0.178 / 0.109
+  ask p4     qdist  0.092  best i1 partner ask p4      chg 0.178 / 0.109
+  ask p5     qdist  0.069  best i1 partner ask p5      chg 0.178 / 0.109
+  ask p6     qdist  0.223  best i1 partner ask p6      chg 0.178 / 0.109
+  ask p7     qdist  0.119  best i1 partner ask p7      chg 0.178 / 0.109
+  ask p8     qdist  0.090  best i1 partner ask p8      chg 0.178 / 0.109
+  ask p9     qdist  0.159  best i1 partner ask p9      chg 0.178 / 0.109
+  ask p10    qdist  0.075  best i1 partner ask p10     chg 0.178 / 0.109
+  bid v0     qdist  0.492  best i1 partner bid v0      chg 0.649 / 0.373
+  bid v1     qdist  0.217  best i1 partner ask v1      chg 0.649 / 0.374
+  bid v2     qdist  0.526  best i1 partner bid v3      chg 0.649 / 0.371
+  bid v3     qdist  0.449  best i1 partner ask v6      chg 0.649 / 0.372
+  bid v4     qdist  0.305  best i1 partner bid v0      chg 0.649 / 0.374
+  bid v5     qdist  0.318  best i1 partner bid v8      chg 0.649 / 0.373
+  bid v6     qdist  0.196  best i1 partner bid v8      chg 0.649 / 0.373
+  bid v7     qdist  0.102  best i1 partner bid v7      chg 0.649 / 0.374
+  bid v8     qdist  0.213  best i1 partner bid v4      chg 0.649 / 0.373
+  bid v9     qdist  0.455  best i1 partner ask v6      chg 0.649 / 0.374
+  bid v10    qdist  0.173  best i1 partner ask v9      chg 0.649 / 0.375
+  ask v0     qdist  0.393  best i1 partner bid v2      chg 0.633 / 0.366
+  ask v1     qdist  0.248  best i1 partner ask v10     chg 0.633 / 0.366
+  ask v2     qdist  0.113  best i1 partner ask v2      chg 0.633 / 0.366
+  ask v3     qdist  0.439  best i1 partner ask v4      chg 0.633 / 0.366
+  ask v4     qdist  0.516  best i1 partner bid v3      chg 0.633 / 0.366
+  ask v5     qdist  0.296  best i1 partner ask v3      chg 0.633 / 0.366
+  ask v6     qdist  0.483  best i1 partner ask v6      chg 0.633 / 0.366
+  ask v7     qdist  0.321  best i1 partner ask v3      chg 0.633 / 0.366
+  ask v8     qdist  0.302  best i1 partner bid v6      chg 0.633 / 0.366
+  ask v9     qdist  0.188  best i1 partner ask v8      chg 0.633 / 0.366
+  ask v10    qdist  0.271  best i1 partner ask v7      chg 0.633 / 0.366
+  trade p0   qdist  0.314  best i1 partner trade p0    chg 0.272 / 0.243
+  trade p1   qdist  0.229  best i1 partner trade p1    chg 0.272 / 0.243
+  trade p2   qdist  0.256  best i1 partner trade p2    chg 0.272 / 0.243
+  trade p3   qdist  0.097  best i1 partner trade p3    chg 0.272 / 0.243
+  trade v0   qdist  0.325  best i1 partner trade v1    chg 0.147 / 0.281
+  trade v1   qdist  0.339  best i1 partner trade v1    chg 0.147 / 0.281
+  trade v2   qdist  0.399  best i1 partner trade v1    chg 0.147 / 0.281
+  trade v3   qdist  0.297  best i1 partner trade v1    chg 0.147 / 0.281
+  same-index best partner: 31/52
+
+(2) a6 marker vs events (pooled rows t>=1)
+  marker rate 0.1069
+  i0 any price chg   rate 0.1806 | P(event|marker) 1.000 | P(marker|event) 0.592
+  i0 any trade chg   rate 0.2847 | P(event|marker) 1.000 | P(marker|event) 0.375
+  i0 best quote chg  rate 0.1806 | P(event|marker) 1.000 | P(marker|event) 0.592
+  i0 quote&trade     rate 0.1758 | P(event|marker) 1.000 | P(marker|event) 0.608
+  i0 price&trade     rate 0.1758 | P(event|marker) 1.000 | P(marker|event) 0.608
+  i1 any price chg   rate 0.1125 | P(event|marker) 0.084 | P(marker|event) 0.079
+  i1 any trade chg   rate 0.3054 | P(event|marker) 0.155 | P(marker|event) 0.054
+  i1 quote&trade     rate 0.1096 | P(event|marker) 0.075 | P(marker|event) 0.073
+
+(3) a-feature change vs i0 / i1 events: P(a_k changes | i0 price chg), P(.. | i1 price chg), P(.. | neither)
+  a0: change rate 0.994 | i0 0.994 | i1 0.999 | neither 0.993 | distinct 195155
+  a1: change rate 1.000 | i0 1.000 | i1 1.000 | neither 1.000 | distinct 454140
+  a2: change rate 1.000 | i0 1.000 | i1 1.000 | neither 1.000 | distinct 794873
+  a3: change rate 1.000 | i0 1.000 | i1 1.000 | neither 1.000 | distinct 794555
+  a4: change rate 1.000 | i0 1.000 | i1 1.000 | neither 1.000 | distinct 698557
+  a5: change rate 0.931 | i0 0.894 | i1 0.920 | neither 0.941 | distinct 557044
+  a6: change rate 0.940 | i0 0.784 | i1 0.973 | neither 0.973 | distinct 508859
+  a7: change rate 0.629 | i0 0.773 | i1 0.478 | neither 0.617 | distinct 141

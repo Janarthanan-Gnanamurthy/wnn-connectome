@@ -1,0 +1,12 @@
+[23:08:27] finisher start (pod cosmic-matrix-a6, port 40310)
+[00:00:53] pull_arch.sh returned (PULL_DONE in pull.log: 1)
+ftCTRL_H: e1 0.67683 e2 0.67919 e3 0.67979 e4 0.67919 e5 0.67911 e6 0.67777  best e3 0.67979
+ftTFM256L4_H: e1 0.67544 e2 0.67880 e3 0.67758 e4 0.67398 e5 0.66874 e6 0.66510  best e2 0.67880
+ftMGU256L4_H: e1 0.67780 e2 0.68003 e3 0.67889 e4 0.67357 e5 0.66354 e6 0.65392  best e2 0.68003
+ftHYB256_H: e1 0.67617 e2 0.67802 e3 0.67752 e4 0.67503 e5 0.67129 e6 0.66650  best e2 0.67802
+[00:00:55] pull complete -> removing pod cosmic-matrix-a6
+[00:00:58] lium rm exit=0: Workspace: Janarthanan Gnanamurthy's workspace (owner) · personal
+Removed 1 pod(s): cosmic-matrix-a6
+removed Wild Falcon Machine — 1.9h at $0.76/h ≈ $1.48
+[00:00:58] POD_REMOVED
+[00:00:58] FINISH_DONE

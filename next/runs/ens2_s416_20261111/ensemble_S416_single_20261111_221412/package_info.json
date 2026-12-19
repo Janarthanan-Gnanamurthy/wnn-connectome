@@ -1,0 +1,32 @@
+{
+  "zip": "D:\\wnn_connectome_starterpack\\next\\runs\\ens2_s416_20261111\\ensemble_S416_single_20261111_221412\\candidate_c.zip",
+  "zip_bytes": 18310485,
+  "out_dir": "D:\\wnn_connectome_starterpack\\next\\runs\\ens2_s416_20261111\\ensemble_S416_single_20261111_221412\\candidate_c",
+  "members": 1,
+  "fp16": true,
+  "weights": [
+    1.0
+  ],
+  "bank": [
+    [
+      0.1,
+      0
+    ]
+  ],
+  "fallback_members": 1,
+  "md5": {
+    "solution.py": "a5f2a8a92d8b761d3b8e91aa600d0ee9",
+    "gru_engine.c": "2b674f761d4cd4d036f398996ffa1ca7",
+    "weights.npz": "485f652eda62e98775c72f95fbc2a921",
+    "model_fallback.onnx": "f3825aef54a1fd68ad7da3cc20c98c0a"
+  },
+  "packager": "engine2 (next/engine2/e2_package.py)",
+  "calibration": "ckpt",
+  "check": [
+    {
+      "group": 1,
+      "engine": "c",
+      "max_abs_vs_torch_weighted_mean": 0.0002989768981933594
+    }
+  ]
+}

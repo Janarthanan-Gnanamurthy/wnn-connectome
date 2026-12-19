@@ -1,0 +1,18 @@
+[20:31:02] run dir /root/wnn_connectome_starterpack/next/runs/ISW_S320F_s42_20261111_203101 device cuda params 2,637,414 arch {'raw_input_dim': 112, 'hidden_dim': 320, 'head_dim': 64, 'output_dim': 2, 'dropout': 0.1, 'n_layers': 3, 'input_variant': 'stream', 'use_in_norm': True, 'clamp_value': 8.0} loss {'w_floor': 0.1, 'lambda_jump': 0.05, 'lambda_delta': 0.05, 'lambda_corr': 0.15, 'tau': 0.05, 'huber_delta': 1.0, 'pos_weight': (3.5, 3.5), 'norm': 'chunk', 'eps': 1e-06, 'lambda_rank': 0.0, 'rank_pairs': 8192, 'rank_tau': 0.5, 'lambda_level': 0.0, 'lambda_seq': 0.0, 'level_weight': 'uniform', 'level_floor': 0.1, 'target_weights': (1.0, 1.0), 'lambda_stair': 0.0, 'stair_floor': 0.1, 'stair_corr': 0.15, 'lambda_jumpk': 0.0, 'latch_rate': 0.02, 'latch_dual_lr': 1.0, 'latch_ramp': 0, 'latch_hit': 0.0, 'latch_hit_big': 1.0, 'lambda_move_seq': 0.0, 'lambda_dir': 0.0, 'dir_tau': 0.35, 'dir_min_move': 1.2}
+[20:31:02] instrument swap: 10607 swapped train sequences added (frac 1, seed 7)
+[20:31:04] label check: WARNING 63642 (sequence, producer) pairs with unknown provenance (train labels)
+[20:31:04] label check OK: 21214 sequences, 21214 label rows scanned finite, eval-leak free (2.3s)
+[20:31:04] optimizer: AdamW lr=0.0006 wd=0.01 betas=(0.9, 0.98) trainable=2,637,414 loaded_state=False
+[20:31:04] soft targets: yt = 0*clip(y) + 1*clip(L), L = train: 0.5*trainBig2_causal_mean.npy + 0.5*trainLA_LAe2e_la.npy; trainswap: 0.5*trainSWAP_causal_mean.npy + 0.5*trainSWAP_la.npy (weights / aux / eval on the hard label)
+/root/wnn_connectome_starterpack/next/softlabels.py:787: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:838.)
+  bl["total"] += float(loss)
+[20:31:54] epoch 1/7 batch 20/332 loss 0.36744 (level 0.28000 corr 0.3975) lr 1.04e-04 2.46s/batch gpu 4.53GB rss 5.93GB
+[20:33:15] epoch 1/7 batch 40/332 loss 0.28119 (level 0.21973 corr 0.2890) lr 2.07e-04 3.27s/batch gpu 4.53GB rss 6.04GB
+[20:34:42] epoch 1/7 batch 60/332 loss 0.23781 (level 0.18765 corr 0.2395) lr 3.10e-04 3.62s/batch gpu 4.53GB rss 6.10GB
+[20:36:08] epoch 1/7 batch 80/332 loss 0.21286 (level 0.16872 corr 0.2136) lr 4.13e-04 3.79s/batch gpu 4.53GB rss 6.18GB
+[20:37:34] epoch 1/7 batch 100/332 loss 0.19667 (level 0.15662 corr 0.1950) lr 5.17e-04 3.90s/batch gpu 4.53GB rss 6.24GB
+[20:39:00] epoch 1/7 batch 120/332 loss 0.18443 (level 0.14730 corr 0.1817) lr 6.00e-04 3.96s/batch gpu 4.53GB rss 6.30GB
+[20:40:26] epoch 1/7 batch 140/332 loss 0.17530 (level 0.14038 corr 0.1716) lr 6.00e-04 4.01s/batch gpu 4.53GB rss 6.36GB
+[20:41:53] epoch 1/7 batch 160/332 loss 0.16793 (level 0.13475 corr 0.1637) lr 5.99e-04 4.05s/batch gpu 4.53GB rss 6.41GB
+[20:43:19] epoch 1/7 batch 180/332 loss 0.16230 (level 0.13045 corr 0.1576) lr 5.99e-04 4.08s/batch gpu 4.53GB rss 6.46GB
