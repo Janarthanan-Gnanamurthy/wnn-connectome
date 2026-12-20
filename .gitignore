@@ -19,4 +19,4 @@ __pycache__/
 *.pdf
 
 # Excerpts of competition data (validation targets)
-prediction_plots/seq_0000_*.csv
+archive/prediction_plots/seq_0000_*.csv
