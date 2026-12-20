@@ -1,0 +1,4 @@
+[04:56:40] wrote runs\baseline_calibrated\submission.zip with 1 model(s) (0.72 MB of the 20 MB limit)
+[04:56:42] solution.py vs PyTorch on one 20,000-row sequence: max |difference| = 2.94e-05
+[04:56:44] inference: 16.5 us/row -> 11 min for the 39.4M-row test set on this machine (limit 60 min on the scorer's single vCPU)
+[04:56:45] baseline.onnx here: 29.5 us/row, so this model needs 0.56x the baseline's time. The scorer's CPU is unknown; staying near 1x is the safe choice.

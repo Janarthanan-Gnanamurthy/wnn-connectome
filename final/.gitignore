@@ -1,0 +1,8 @@
+# The repository root ignores archives, weights and arrays. Keep the packaged submissions here.
+!*.zip
+!*.npz
+!*.onnx
+!runs/*/submission/rows.npy
+
+# Competition data stays out; checkpoints (*.pt) and caches (*.npy) are ignored by the root rules.
+datasets/

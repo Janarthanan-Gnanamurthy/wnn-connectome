@@ -1,3 +1,13 @@
+## About this repository
+
+My code for the Wunder Alfa Connectome challenge. The competition's starter-pack README follows the line below.
+
+- **`final/`**: a stateful GRU trained from scratch with `final/train.py`, packaged with a compiled C engine (Nov 13–15, 2026). Its two leaderboard uploads scored 0.65082 and 0.65052. See [`final/README.md`](final/README.md).
+- **`next/`**: the distilled GRU pipeline trained on rented cloud GPUs, with the int8/int4 C engines. Its `solc_*` uploads scored up to 0.66551 on the public leaderboard. See [`next/README.md`](next/README.md) and [`next/ready_zips/MANIFEST.md`](next/ready_zips/MANIFEST.md).
+- The other folders hold earlier experiments.
+
+---
+
 # Alfa Connectome: ML competition by Wunder Fund
 
 Predict `t0` and `t1`, two indicators of future price movements of instrument

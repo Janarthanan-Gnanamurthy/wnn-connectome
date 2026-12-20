@@ -1,0 +1,6 @@
+[12:56:22] wrote runs\engine_quad\submission.zip with 4 model(s) (6.30 MB of the 20 MB limit)
+[12:56:44] solution.py (numpy) vs PyTorch on one 20,000-row sequence: max |difference| = 9.95e-06
+[12:56:47] solution.py (compiled: gcc -O3 -march=native -fno-math-errno -fno-trapping-math -DHALF_PRECISION, half precision) vs PyTorch on one 20,000-row sequence: max |difference| = 1.02e-04
+[12:57:13] inference, compiled engine: 74.9 us/row -> 49 min for the 39.4M-row test set on this machine, 2.12x the time of baseline.onnx here (35.4 us/row)
+[12:57:13] inference, numpy fallback: 157.2 us/row -> 103 min for the 39.4M-row test set on this machine, 4.44x the time of baseline.onnx here (35.4 us/row)
+[12:57:13] The limit is 60 min on the scorer's single vCPU, whose speed is unknown. The compiled engine is used if the scorer can compile engine.c; otherwise the numpy time applies.

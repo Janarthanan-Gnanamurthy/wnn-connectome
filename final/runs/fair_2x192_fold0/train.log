@@ -1,0 +1,259 @@
+[23:11:45] GRU 2 x 192: 399,171 parameters (baseline: 192,258) on cuda
+[23:11:46] initialised from runs/gru_2x192/last.pt (step 26000)
+[23:11:46] training on 10607 train sequences and 1498 validation sequences (x1, is_scored labels only); scoring on 375 validation sequences (held out)
+[23:11:46] 7565 steps per epoch, 22695 steps in total
+[23:11:53] step 100/22695 (epoch 0.01)  loss 1.2797  train WP 0.4826  mask loss 0.278  lr 1.67e-04  561k rows/s  training time left 21 min
+[23:11:58] step 200/22695 (epoch 0.03)  loss 1.2862  train WP 0.4874  mask loss 0.288  lr 3.33e-04  624k rows/s  training time left 19 min
+[23:12:03] step 300/22695 (epoch 0.04)  loss 1.3984  train WP 0.4423  mask loss 0.287  lr 5.00e-04  624k rows/s  training time left 19 min
+[23:12:08] step 400/22695 (epoch 0.05)  loss 1.2940  train WP 0.4879  mask loss 0.248  lr 5.00e-04  620k rows/s  training time left 19 min
+[23:12:14] step 500/22695 (epoch 0.07)  loss 1.2910  train WP 0.5063  mask loss 0.245  lr 5.00e-04  610k rows/s  training time left 19 min
+[23:12:19] step 600/22695 (epoch 0.08)  loss 1.2870  train WP 0.5274  mask loss 0.227  lr 5.00e-04  623k rows/s  training time left 19 min
+[23:12:24] step 700/22695 (epoch 0.09)  loss 1.2794  train WP 0.5295  mask loss 0.259  lr 5.00e-04  617k rows/s  training time left 19 min
+[23:12:29] step 800/22695 (epoch 0.11)  loss 1.3723  train WP 0.5084  mask loss 0.204  lr 4.99e-04  613k rows/s  training time left 19 min
+[23:12:34] step 900/22695 (epoch 0.12)  loss 1.3512  train WP 0.5158  mask loss 0.207  lr 4.99e-04  621k rows/s  training time left 19 min
+[23:12:39] step 1000/22695 (epoch 0.13)  loss 1.2829  train WP 0.5454  mask loss 0.209  lr 4.99e-04  615k rows/s  training time left 19 min
+[23:12:48] validation at step 1000: WP 0.67111 on scored rows (t0 0.66634, t1 0.67588), 0.49608 on all rows, is_scored AUC 0.860  <- best  [9 s]
+[23:12:54] step 1100/22695 (epoch 0.15)  loss 1.3897  train WP 0.4998  mask loss 0.220  lr 4.98e-04  596k rows/s  training time left 19 min
+[23:12:59] step 1200/22695 (epoch 0.16)  loss 1.2676  train WP 0.5474  mask loss 0.226  lr 4.98e-04  626k rows/s  training time left 18 min
+[23:13:04] step 1300/22695 (epoch 0.17)  loss 1.2930  train WP 0.5653  mask loss 0.214  lr 4.98e-04  623k rows/s  training time left 18 min
+[23:13:09] step 1400/22695 (epoch 0.19)  loss 1.3022  train WP 0.5549  mask loss 0.187  lr 4.97e-04  622k rows/s  training time left 18 min
+[23:13:14] step 1500/22695 (epoch 0.20)  loss 1.2340  train WP 0.5397  mask loss 0.216  lr 4.97e-04  616k rows/s  training time left 18 min
+[23:13:19] step 1600/22695 (epoch 0.21)  loss 1.2541  train WP 0.5623  mask loss 0.232  lr 4.96e-04  619k rows/s  training time left 18 min
+[23:13:25] step 1700/22695 (epoch 0.22)  loss 1.2589  train WP 0.5627  mask loss 0.238  lr 4.95e-04  620k rows/s  training time left 18 min
+[23:13:30] step 1800/22695 (epoch 0.24)  loss 1.3277  train WP 0.5396  mask loss 0.242  lr 4.95e-04  610k rows/s  training time left 18 min
+[23:13:35] step 1900/22695 (epoch 0.25)  loss 1.2752  train WP 0.5279  mask loss 0.192  lr 4.94e-04  611k rows/s  training time left 18 min
+[23:13:40] step 2000/22695 (epoch 0.26)  loss 1.2814  train WP 0.5516  mask loss 0.191  lr 4.93e-04  617k rows/s  training time left 18 min
+[23:13:49] validation at step 2000: WP 0.67443 on scored rows (t0 0.67006, t1 0.67881), 0.49939 on all rows, is_scored AUC 0.890  <- best  [9 s]
+[23:13:54] step 2100/22695 (epoch 0.28)  loss 1.2804  train WP 0.5658  mask loss 0.201  lr 4.92e-04  597k rows/s  training time left 18 min
+[23:14:00] step 2200/22695 (epoch 0.29)  loss 1.3007  train WP 0.5396  mask loss 0.235  lr 4.91e-04  617k rows/s  training time left 18 min
+[23:14:05] step 2300/22695 (epoch 0.30)  loss 1.2507  train WP 0.5607  mask loss 0.244  lr 4.90e-04  616k rows/s  training time left 18 min
+[23:14:10] step 2400/22695 (epoch 0.32)  loss 1.2743  train WP 0.5450  mask loss 0.184  lr 4.89e-04  615k rows/s  training time left 18 min
+[23:14:15] step 2500/22695 (epoch 0.33)  loss 1.2745  train WP 0.5684  mask loss 0.232  lr 4.88e-04  613k rows/s  training time left 18 min
+[23:14:20] step 2600/22695 (epoch 0.34)  loss 1.2712  train WP 0.5608  mask loss 0.189  lr 4.87e-04  609k rows/s  training time left 18 min
+[23:14:26] step 2700/22695 (epoch 0.36)  loss 1.3184  train WP 0.5476  mask loss 0.202  lr 4.86e-04  615k rows/s  training time left 17 min
+[23:14:31] step 2800/22695 (epoch 0.37)  loss 1.2807  train WP 0.5605  mask loss 0.190  lr 4.85e-04  618k rows/s  training time left 17 min
+[23:14:36] step 2900/22695 (epoch 0.38)  loss 1.2535  train WP 0.5596  mask loss 0.170  lr 4.84e-04  615k rows/s  training time left 17 min
+[23:14:41] step 3000/22695 (epoch 0.40)  loss 1.2693  train WP 0.5680  mask loss 0.220  lr 4.83e-04  614k rows/s  training time left 17 min
+[23:14:50] validation at step 3000: WP 0.67295 on scored rows (t0 0.67329, t1 0.67260), 0.49738 on all rows, is_scored AUC 0.898  [9 s]
+[23:14:55] step 3100/22695 (epoch 0.41)  loss 1.2452  train WP 0.5922  mask loss 0.179  lr 4.81e-04  617k rows/s  training time left 17 min
+[23:15:00] step 3200/22695 (epoch 0.42)  loss 1.2538  train WP 0.5387  mask loss 0.185  lr 4.80e-04  616k rows/s  training time left 17 min
+[23:15:06] step 3300/22695 (epoch 0.44)  loss 1.3472  train WP 0.5353  mask loss 0.210  lr 4.79e-04  627k rows/s  training time left 16 min
+[23:15:11] step 3400/22695 (epoch 0.45)  loss 1.2122  train WP 0.5779  mask loss 0.183  lr 4.77e-04  627k rows/s  training time left 16 min
+[23:15:16] step 3500/22695 (epoch 0.46)  loss 1.3186  train WP 0.5482  mask loss 0.207  lr 4.76e-04  616k rows/s  training time left 17 min
+[23:15:21] step 3600/22695 (epoch 0.48)  loss 1.3191  train WP 0.5493  mask loss 0.164  lr 4.74e-04  621k rows/s  training time left 16 min
+[23:15:26] step 3700/22695 (epoch 0.49)  loss 1.1837  train WP 0.5823  mask loss 0.165  lr 4.73e-04  615k rows/s  training time left 16 min
+[23:15:31] step 3800/22695 (epoch 0.50)  loss 1.3375  train WP 0.5376  mask loss 0.200  lr 4.71e-04  617k rows/s  training time left 16 min
+[23:15:37] step 3900/22695 (epoch 0.52)  loss 1.2877  train WP 0.5643  mask loss 0.212  lr 4.69e-04  609k rows/s  training time left 16 min
+[23:15:42] step 4000/22695 (epoch 0.53)  loss 1.2727  train WP 0.5427  mask loss 0.184  lr 4.68e-04  619k rows/s  training time left 16 min
+[23:15:51] validation at step 4000: WP 0.67400 on scored rows (t0 0.67141, t1 0.67659), 0.49805 on all rows, is_scored AUC 0.899  [9 s]
+[23:15:56] step 4100/22695 (epoch 0.54)  loss 1.2476  train WP 0.5970  mask loss 0.179  lr 4.66e-04  610k rows/s  training time left 16 min
+[23:16:01] step 4200/22695 (epoch 0.56)  loss 1.2881  train WP 0.5435  mask loss 0.203  lr 4.64e-04  602k rows/s  training time left 16 min
+[23:16:06] step 4300/22695 (epoch 0.57)  loss 1.3849  train WP 0.5388  mask loss 0.200  lr 4.62e-04  618k rows/s  training time left 16 min
+[23:16:12] step 4400/22695 (epoch 0.58)  loss 1.1699  train WP 0.5842  mask loss 0.227  lr 4.61e-04  613k rows/s  training time left 16 min
+[23:16:17] step 4500/22695 (epoch 0.59)  loss 1.2544  train WP 0.5359  mask loss 0.199  lr 4.59e-04  613k rows/s  training time left 16 min
+[23:16:22] step 4600/22695 (epoch 0.61)  loss 1.2525  train WP 0.5725  mask loss 0.181  lr 4.57e-04  614k rows/s  training time left 16 min
+[23:16:27] step 4700/22695 (epoch 0.62)  loss 1.2894  train WP 0.5649  mask loss 0.201  lr 4.55e-04  621k rows/s  training time left 15 min
+[23:16:32] step 4800/22695 (epoch 0.63)  loss 1.2690  train WP 0.5641  mask loss 0.170  lr 4.53e-04  614k rows/s  training time left 16 min
+[23:16:38] step 4900/22695 (epoch 0.65)  loss 1.3126  train WP 0.5768  mask loss 0.181  lr 4.51e-04  611k rows/s  training time left 16 min
+[23:16:43] step 5000/22695 (epoch 0.66)  loss 1.2716  train WP 0.5776  mask loss 0.165  lr 4.49e-04  620k rows/s  training time left 15 min
+[23:16:52] validation at step 5000: WP 0.67284 on scored rows (t0 0.66920, t1 0.67649), 0.49531 on all rows, is_scored AUC 0.912  [9 s]
+[23:16:57] step 5100/22695 (epoch 0.67)  loss 1.2409  train WP 0.5683  mask loss 0.189  lr 4.47e-04  615k rows/s  training time left 15 min
+[23:17:02] step 5200/22695 (epoch 0.69)  loss 1.3127  train WP 0.5598  mask loss 0.196  lr 4.44e-04  614k rows/s  training time left 15 min
+[23:17:07] step 5300/22695 (epoch 0.70)  loss 1.2292  train WP 0.5688  mask loss 0.166  lr 4.42e-04  627k rows/s  training time left 15 min
+[23:17:12] step 5400/22695 (epoch 0.71)  loss 1.2235  train WP 0.5909  mask loss 0.208  lr 4.40e-04  618k rows/s  training time left 15 min
+[23:17:17] step 5500/22695 (epoch 0.73)  loss 1.2895  train WP 0.5605  mask loss 0.169  lr 4.38e-04  618k rows/s  training time left 15 min
+[23:17:23] step 5600/22695 (epoch 0.74)  loss 1.2451  train WP 0.5766  mask loss 0.199  lr 4.35e-04  620k rows/s  training time left 15 min
+[23:17:28] step 5700/22695 (epoch 0.75)  loss 1.3030  train WP 0.5521  mask loss 0.218  lr 4.33e-04  617k rows/s  training time left 15 min
+[23:17:33] step 5800/22695 (epoch 0.77)  loss 1.3411  train WP 0.5548  mask loss 0.169  lr 4.31e-04  615k rows/s  training time left 15 min
+[23:17:38] step 5900/22695 (epoch 0.78)  loss 1.2887  train WP 0.5463  mask loss 0.227  lr 4.28e-04  613k rows/s  training time left 15 min
+[23:17:43] step 6000/22695 (epoch 0.79)  loss 1.2568  train WP 0.5635  mask loss 0.235  lr 4.26e-04  618k rows/s  training time left 14 min
+[23:17:52] validation at step 6000: WP 0.67535 on scored rows (t0 0.67252, t1 0.67818), 0.49799 on all rows, is_scored AUC 0.910  <- best  [9 s]
+[23:17:57] step 6100/22695 (epoch 0.81)  loss 1.2675  train WP 0.5637  mask loss 0.171  lr 4.23e-04  609k rows/s  training time left 15 min
+[23:18:03] step 6200/22695 (epoch 0.82)  loss 1.3022  train WP 0.5530  mask loss 0.207  lr 4.21e-04  614k rows/s  training time left 14 min
+[23:18:08] step 6300/22695 (epoch 0.83)  loss 1.3207  train WP 0.5581  mask loss 0.198  lr 4.18e-04  620k rows/s  training time left 14 min
+[23:18:13] step 6400/22695 (epoch 0.85)  loss 1.2889  train WP 0.5800  mask loss 0.198  lr 4.16e-04  623k rows/s  training time left 14 min
+[23:18:18] step 6500/22695 (epoch 0.86)  loss 1.3142  train WP 0.5199  mask loss 0.193  lr 4.13e-04  615k rows/s  training time left 14 min
+[23:18:23] step 6600/22695 (epoch 0.87)  loss 1.3390  train WP 0.5533  mask loss 0.191  lr 4.10e-04  622k rows/s  training time left 14 min
+[23:18:29] step 6700/22695 (epoch 0.89)  loss 1.3238  train WP 0.5473  mask loss 0.212  lr 4.08e-04  618k rows/s  training time left 14 min
+[23:18:34] step 6800/22695 (epoch 0.90)  loss 1.3323  train WP 0.5548  mask loss 0.179  lr 4.05e-04  619k rows/s  training time left 14 min
+[23:18:39] step 6900/22695 (epoch 0.91)  loss 1.2841  train WP 0.5721  mask loss 0.206  lr 4.02e-04  614k rows/s  training time left 14 min
+[23:18:44] step 7000/22695 (epoch 0.93)  loss 1.2858  train WP 0.5395  mask loss 0.195  lr 4.00e-04  618k rows/s  training time left 14 min
+[23:18:53] validation at step 7000: WP 0.67663 on scored rows (t0 0.67186, t1 0.68140), 0.50082 on all rows, is_scored AUC 0.913  <- best  [9 s]
+[23:18:58] step 7100/22695 (epoch 0.94)  loss 1.2826  train WP 0.5675  mask loss 0.150  lr 3.97e-04  617k rows/s  training time left 13 min
+[23:19:03] step 7200/22695 (epoch 0.95)  loss 1.2731  train WP 0.5719  mask loss 0.164  lr 3.94e-04  609k rows/s  training time left 14 min
+[23:19:09] step 7300/22695 (epoch 0.96)  loss 1.3100  train WP 0.5650  mask loss 0.189  lr 3.91e-04  625k rows/s  training time left 13 min
+[23:19:14] step 7400/22695 (epoch 0.98)  loss 1.3172  train WP 0.5457  mask loss 0.203  lr 3.88e-04  617k rows/s  training time left 13 min
+[23:19:19] step 7500/22695 (epoch 0.99)  loss 1.2972  train WP 0.5627  mask loss 0.202  lr 3.85e-04  616k rows/s  training time left 13 min
+[23:19:24] step 7600/22695 (epoch 1.00)  loss 1.2263  train WP 0.5753  mask loss 0.162  lr 3.82e-04  621k rows/s  training time left 13 min
+[23:19:29] step 7700/22695 (epoch 1.02)  loss 1.3111  train WP 0.5703  mask loss 0.139  lr 3.79e-04  622k rows/s  training time left 13 min
+[23:19:34] step 7800/22695 (epoch 1.03)  loss 1.2331  train WP 0.5730  mask loss 0.192  lr 3.76e-04  620k rows/s  training time left 13 min
+[23:19:40] step 7900/22695 (epoch 1.04)  loss 1.2267  train WP 0.5782  mask loss 0.184  lr 3.73e-04  611k rows/s  training time left 13 min
+[23:19:45] step 8000/22695 (epoch 1.06)  loss 1.2062  train WP 0.5754  mask loss 0.177  lr 3.70e-04  619k rows/s  training time left 13 min
+[23:19:54] validation at step 8000: WP 0.67462 on scored rows (t0 0.66814, t1 0.68110), 0.50033 on all rows, is_scored AUC 0.916  [9 s]
+[23:19:59] step 8100/22695 (epoch 1.07)  loss 1.2291  train WP 0.5882  mask loss 0.229  lr 3.67e-04  616k rows/s  training time left 13 min
+[23:20:04] step 8200/22695 (epoch 1.08)  loss 1.2765  train WP 0.5766  mask loss 0.203  lr 3.64e-04  619k rows/s  training time left 12 min
+[23:20:09] step 8300/22695 (epoch 1.10)  loss 1.2446  train WP 0.5936  mask loss 0.185  lr 3.61e-04  632k rows/s  training time left 12 min
+[23:20:14] step 8400/22695 (epoch 1.11)  loss 1.2451  train WP 0.5878  mask loss 0.185  lr 3.58e-04  628k rows/s  training time left 12 min
+[23:20:19] step 8500/22695 (epoch 1.12)  loss 1.1859  train WP 0.5961  mask loss 0.162  lr 3.55e-04  626k rows/s  training time left 12 min
+[23:20:24] step 8600/22695 (epoch 1.14)  loss 1.1951  train WP 0.5747  mask loss 0.182  lr 3.52e-04  623k rows/s  training time left 12 min
+[23:20:30] step 8700/22695 (epoch 1.15)  loss 1.2594  train WP 0.5889  mask loss 0.186  lr 3.49e-04  620k rows/s  training time left 12 min
+[23:20:35] step 8800/22695 (epoch 1.16)  loss 1.2839  train WP 0.5736  mask loss 0.197  lr 3.46e-04  621k rows/s  training time left 12 min
+[23:20:40] step 8900/22695 (epoch 1.18)  loss 1.3421  train WP 0.5489  mask loss 0.181  lr 3.42e-04  620k rows/s  training time left 12 min
+[23:20:45] step 9000/22695 (epoch 1.19)  loss 1.2274  train WP 0.5911  mask loss 0.172  lr 3.39e-04  618k rows/s  training time left 12 min
+[23:20:54] validation at step 9000: WP 0.67857 on scored rows (t0 0.67570, t1 0.68143), 0.49847 on all rows, is_scored AUC 0.917  <- best  [9 s]
+[23:20:59] step 9100/22695 (epoch 1.20)  loss 1.1947  train WP 0.5905  mask loss 0.179  lr 3.36e-04  613k rows/s  training time left 12 min
+[23:21:04] step 9200/22695 (epoch 1.22)  loss 1.3333  train WP 0.5467  mask loss 0.165  lr 3.33e-04  618k rows/s  training time left 12 min
+[23:21:09] step 9300/22695 (epoch 1.23)  loss 1.3248  train WP 0.5552  mask loss 0.198  lr 3.29e-04  619k rows/s  training time left 12 min
+[23:21:15] step 9400/22695 (epoch 1.24)  loss 1.3443  train WP 0.5594  mask loss 0.212  lr 3.26e-04  612k rows/s  training time left 12 min
+[23:21:20] step 9500/22695 (epoch 1.26)  loss 1.2070  train WP 0.6075  mask loss 0.152  lr 3.23e-04  617k rows/s  training time left 11 min
+[23:21:25] step 9600/22695 (epoch 1.27)  loss 1.2474  train WP 0.5898  mask loss 0.199  lr 3.19e-04  616k rows/s  training time left 11 min
+[23:21:30] step 9700/22695 (epoch 1.28)  loss 1.2875  train WP 0.5686  mask loss 0.158  lr 3.16e-04  616k rows/s  training time left 11 min
+[23:21:35] step 9800/22695 (epoch 1.30)  loss 1.1858  train WP 0.5981  mask loss 0.171  lr 3.13e-04  619k rows/s  training time left 11 min
+[23:21:41] step 9900/22695 (epoch 1.31)  loss 1.2779  train WP 0.5645  mask loss 0.190  lr 3.09e-04  608k rows/s  training time left 11 min
+[23:21:46] step 10000/22695 (epoch 1.32)  loss 1.3542  train WP 0.5395  mask loss 0.184  lr 3.06e-04  615k rows/s  training time left 11 min
+[23:21:55] validation at step 10000: WP 0.67266 on scored rows (t0 0.66901, t1 0.67630), 0.49191 on all rows, is_scored AUC 0.917  [9 s]
+[23:22:00] step 10100/22695 (epoch 1.34)  loss 1.2885  train WP 0.5653  mask loss 0.192  lr 3.03e-04  611k rows/s  training time left 11 min
+[23:22:05] step 10200/22695 (epoch 1.35)  loss 1.2803  train WP 0.5683  mask loss 0.186  lr 2.99e-04  618k rows/s  training time left 11 min
+[23:22:10] step 10300/22695 (epoch 1.36)  loss 1.2749  train WP 0.5584  mask loss 0.225  lr 2.96e-04  627k rows/s  training time left 11 min
+[23:22:15] step 10400/22695 (epoch 1.37)  loss 1.3055  train WP 0.5638  mask loss 0.180  lr 2.93e-04  626k rows/s  training time left 10 min
+[23:22:21] step 10500/22695 (epoch 1.39)  loss 1.2411  train WP 0.5807  mask loss 0.181  lr 2.89e-04  616k rows/s  training time left 11 min
+[23:22:26] step 10600/22695 (epoch 1.40)  loss 1.2803  train WP 0.5594  mask loss 0.197  lr 2.86e-04  616k rows/s  training time left 10 min
+[23:22:31] step 10700/22695 (epoch 1.41)  loss 1.1945  train WP 0.5680  mask loss 0.183  lr 2.82e-04  620k rows/s  training time left 10 min
+[23:22:36] step 10800/22695 (epoch 1.43)  loss 1.2506  train WP 0.5602  mask loss 0.143  lr 2.79e-04  617k rows/s  training time left 10 min
+[23:22:41] step 10900/22695 (epoch 1.44)  loss 1.2717  train WP 0.5729  mask loss 0.183  lr 2.76e-04  618k rows/s  training time left 10 min
+[23:22:46] step 11000/22695 (epoch 1.45)  loss 1.2573  train WP 0.5735  mask loss 0.196  lr 2.72e-04  620k rows/s  training time left 10 min
+[23:22:55] validation at step 11000: WP 0.67630 on scored rows (t0 0.67295, t1 0.67966), 0.49673 on all rows, is_scored AUC 0.911  [9 s]
+[23:23:01] step 11100/22695 (epoch 1.47)  loss 1.2353  train WP 0.5888  mask loss 0.196  lr 2.69e-04  615k rows/s  training time left 10 min
+[23:23:06] step 11200/22695 (epoch 1.48)  loss 1.2371  train WP 0.5759  mask loss 0.195  lr 2.65e-04  615k rows/s  training time left 10 min
+[23:23:11] step 11300/22695 (epoch 1.49)  loss 1.2406  train WP 0.5791  mask loss 0.179  lr 2.62e-04  626k rows/s  training time left 10 min
+[23:23:16] step 11400/22695 (epoch 1.51)  loss 1.3423  train WP 0.5571  mask loss 0.185  lr 2.58e-04  623k rows/s  training time left 10 min
+[23:23:21] step 11500/22695 (epoch 1.52)  loss 1.2662  train WP 0.5800  mask loss 0.163  lr 2.55e-04  620k rows/s  training time left 10 min
+[23:23:26] step 11600/22695 (epoch 1.53)  loss 1.2201  train WP 0.5792  mask loss 0.194  lr 2.52e-04  620k rows/s  training time left 10 min
+[23:23:32] step 11700/22695 (epoch 1.55)  loss 1.2458  train WP 0.5850  mask loss 0.201  lr 2.48e-04  620k rows/s  training time left 9 min
+[23:23:37] step 11800/22695 (epoch 1.56)  loss 1.2488  train WP 0.5909  mask loss 0.178  lr 2.45e-04  617k rows/s  training time left 9 min
+[23:23:42] step 11900/22695 (epoch 1.57)  loss 1.2564  train WP 0.5678  mask loss 0.180  lr 2.41e-04  613k rows/s  training time left 9 min
+[23:23:47] step 12000/22695 (epoch 1.59)  loss 1.2319  train WP 0.6035  mask loss 0.163  lr 2.38e-04  621k rows/s  training time left 9 min
+[23:23:56] validation at step 12000: WP 0.67644 on scored rows (t0 0.67202, t1 0.68086), 0.50185 on all rows, is_scored AUC 0.921  [9 s]
+[23:24:01] step 12100/22695 (epoch 1.60)  loss 1.1408  train WP 0.6189  mask loss 0.191  lr 2.34e-04  597k rows/s  training time left 9 min
+[23:24:06] step 12200/22695 (epoch 1.61)  loss 1.2314  train WP 0.5853  mask loss 0.189  lr 2.31e-04  618k rows/s  training time left 9 min
+[23:24:12] step 12300/22695 (epoch 1.63)  loss 1.1671  train WP 0.6084  mask loss 0.168  lr 2.28e-04  626k rows/s  training time left 9 min
+[23:24:17] step 12400/22695 (epoch 1.64)  loss 1.1796  train WP 0.6096  mask loss 0.163  lr 2.24e-04  615k rows/s  training time left 9 min
+[23:24:22] step 12500/22695 (epoch 1.65)  loss 1.2649  train WP 0.5929  mask loss 0.205  lr 2.21e-04  614k rows/s  training time left 9 min
+[23:24:27] step 12600/22695 (epoch 1.67)  loss 1.2707  train WP 0.5832  mask loss 0.200  lr 2.17e-04  614k rows/s  training time left 9 min
+[23:24:32] step 12700/22695 (epoch 1.68)  loss 1.2307  train WP 0.5687  mask loss 0.156  lr 2.14e-04  618k rows/s  training time left 9 min
+[23:24:38] step 12800/22695 (epoch 1.69)  loss 1.3145  train WP 0.5584  mask loss 0.169  lr 2.11e-04  614k rows/s  training time left 9 min
+[23:24:43] step 12900/22695 (epoch 1.71)  loss 1.2842  train WP 0.5726  mask loss 0.178  lr 2.07e-04  614k rows/s  training time left 9 min
+[23:24:48] step 13000/22695 (epoch 1.72)  loss 1.2870  train WP 0.5631  mask loss 0.162  lr 2.04e-04  620k rows/s  training time left 8 min
+[23:24:57] validation at step 13000: WP 0.67645 on scored rows (t0 0.67306, t1 0.67984), 0.50099 on all rows, is_scored AUC 0.921  [9 s]
+[23:25:02] step 13100/22695 (epoch 1.73)  loss 1.2532  train WP 0.5750  mask loss 0.159  lr 2.00e-04  613k rows/s  training time left 8 min
+[23:25:07] step 13200/22695 (epoch 1.74)  loss 1.2627  train WP 0.5777  mask loss 0.185  lr 1.97e-04  613k rows/s  training time left 8 min
+[23:25:12] step 13300/22695 (epoch 1.76)  loss 1.2748  train WP 0.5743  mask loss 0.177  lr 1.94e-04  624k rows/s  training time left 8 min
+[23:25:18] step 13400/22695 (epoch 1.77)  loss 1.2571  train WP 0.5858  mask loss 0.215  lr 1.90e-04  619k rows/s  training time left 8 min
+[23:25:23] step 13500/22695 (epoch 1.78)  loss 1.2422  train WP 0.5772  mask loss 0.191  lr 1.87e-04  618k rows/s  training time left 8 min
+[23:25:28] step 13600/22695 (epoch 1.80)  loss 1.2630  train WP 0.5737  mask loss 0.171  lr 1.84e-04  617k rows/s  training time left 8 min
+[23:25:33] step 13700/22695 (epoch 1.81)  loss 1.2555  train WP 0.5782  mask loss 0.202  lr 1.81e-04  608k rows/s  training time left 8 min
+[23:25:38] step 13800/22695 (epoch 1.82)  loss 1.2191  train WP 0.5936  mask loss 0.195  lr 1.77e-04  616k rows/s  training time left 8 min
+[23:25:44] step 13900/22695 (epoch 1.84)  loss 1.2437  train WP 0.5786  mask loss 0.197  lr 1.74e-04  613k rows/s  training time left 8 min
+[23:25:49] step 14000/22695 (epoch 1.85)  loss 1.2373  train WP 0.6022  mask loss 0.161  lr 1.71e-04  615k rows/s  training time left 8 min
+[23:25:58] validation at step 14000: WP 0.67765 on scored rows (t0 0.67358, t1 0.68173), 0.49989 on all rows, is_scored AUC 0.923  [9 s]
+[23:26:03] step 14100/22695 (epoch 1.86)  loss 1.1758  train WP 0.6063  mask loss 0.157  lr 1.68e-04  608k rows/s  training time left 8 min
+[23:26:08] step 14200/22695 (epoch 1.88)  loss 1.2161  train WP 0.5831  mask loss 0.158  lr 1.64e-04  613k rows/s  training time left 7 min
+[23:26:13] step 14300/22695 (epoch 1.89)  loss 1.2518  train WP 0.5687  mask loss 0.174  lr 1.61e-04  625k rows/s  training time left 7 min
+[23:26:18] step 14400/22695 (epoch 1.90)  loss 1.3022  train WP 0.5643  mask loss 0.181  lr 1.58e-04  622k rows/s  training time left 7 min
+[23:26:24] step 14500/22695 (epoch 1.92)  loss 1.1848  train WP 0.6091  mask loss 0.166  lr 1.55e-04  610k rows/s  training time left 7 min
+[23:26:29] step 14600/22695 (epoch 1.93)  loss 1.2154  train WP 0.6062  mask loss 0.156  lr 1.52e-04  618k rows/s  training time left 7 min
+[23:26:34] step 14700/22695 (epoch 1.94)  loss 1.1871  train WP 0.6014  mask loss 0.154  lr 1.49e-04  621k rows/s  training time left 7 min
+[23:26:39] step 14800/22695 (epoch 1.96)  loss 1.1879  train WP 0.5903  mask loss 0.188  lr 1.46e-04  618k rows/s  training time left 7 min
+[23:26:44] step 14900/22695 (epoch 1.97)  loss 1.1699  train WP 0.6034  mask loss 0.163  lr 1.42e-04  618k rows/s  training time left 7 min
+[23:26:50] step 15000/22695 (epoch 1.98)  loss 1.2895  train WP 0.5733  mask loss 0.165  lr 1.39e-04  611k rows/s  training time left 7 min
+[23:26:58] validation at step 15000: WP 0.67834 on scored rows (t0 0.67488, t1 0.68179), 0.49925 on all rows, is_scored AUC 0.923  [9 s]
+[23:27:04] step 15100/22695 (epoch 2.00)  loss 1.2254  train WP 0.5939  mask loss 0.152  lr 1.36e-04  617k rows/s  training time left 7 min
+[23:27:09] step 15200/22695 (epoch 2.01)  loss 1.1749  train WP 0.6011  mask loss 0.195  lr 1.33e-04  619k rows/s  training time left 6 min
+[23:27:14] step 15300/22695 (epoch 2.02)  loss 1.2178  train WP 0.5970  mask loss 0.203  lr 1.30e-04  627k rows/s  training time left 6 min
+[23:27:19] step 15400/22695 (epoch 2.04)  loss 1.2298  train WP 0.5934  mask loss 0.192  lr 1.28e-04  628k rows/s  training time left 6 min
+[23:27:24] step 15500/22695 (epoch 2.05)  loss 1.2234  train WP 0.6028  mask loss 0.151  lr 1.25e-04  615k rows/s  training time left 6 min
+[23:27:29] step 15600/22695 (epoch 2.06)  loss 1.2165  train WP 0.6124  mask loss 0.200  lr 1.22e-04  616k rows/s  training time left 6 min
+[23:27:35] step 15700/22695 (epoch 2.08)  loss 1.2039  train WP 0.6000  mask loss 0.146  lr 1.19e-04  613k rows/s  training time left 6 min
+[23:27:40] step 15800/22695 (epoch 2.09)  loss 1.2182  train WP 0.5960  mask loss 0.169  lr 1.16e-04  614k rows/s  training time left 6 min
+[23:27:45] step 15900/22695 (epoch 2.10)  loss 1.2058  train WP 0.6044  mask loss 0.213  lr 1.13e-04  618k rows/s  training time left 6 min
+[23:27:50] step 16000/22695 (epoch 2.12)  loss 1.1856  train WP 0.6140  mask loss 0.196  lr 1.10e-04  617k rows/s  training time left 6 min
+[23:27:59] validation at step 16000: WP 0.67755 on scored rows (t0 0.67434, t1 0.68076), 0.49669 on all rows, is_scored AUC 0.923  [9 s]
+[23:28:04] step 16100/22695 (epoch 2.13)  loss 1.2570  train WP 0.5935  mask loss 0.218  lr 1.08e-04  603k rows/s  training time left 6 min
+[23:28:09] step 16200/22695 (epoch 2.14)  loss 1.1476  train WP 0.6093  mask loss 0.176  lr 1.05e-04  620k rows/s  training time left 6 min
+[23:28:14] step 16300/22695 (epoch 2.15)  loss 1.1936  train WP 0.6077  mask loss 0.178  lr 1.02e-04  624k rows/s  training time left 5 min
+[23:28:20] step 16400/22695 (epoch 2.17)  loss 1.1904  train WP 0.6086  mask loss 0.163  lr 9.95e-05  624k rows/s  training time left 5 min
+[23:28:25] step 16500/22695 (epoch 2.18)  loss 1.2403  train WP 0.6015  mask loss 0.167  lr 9.69e-05  620k rows/s  training time left 5 min
+[23:28:30] step 16600/22695 (epoch 2.19)  loss 1.2402  train WP 0.5908  mask loss 0.186  lr 9.43e-05  611k rows/s  training time left 5 min
+[23:28:35] step 16700/22695 (epoch 2.21)  loss 1.1859  train WP 0.6203  mask loss 0.186  lr 9.17e-05  616k rows/s  training time left 5 min
+[23:28:40] step 16800/22695 (epoch 2.22)  loss 1.2031  train WP 0.5989  mask loss 0.154  lr 8.91e-05  609k rows/s  training time left 5 min
+[23:28:46] step 16900/22695 (epoch 2.23)  loss 1.2552  train WP 0.5673  mask loss 0.172  lr 8.66e-05  618k rows/s  training time left 5 min
+[23:28:51] step 17000/22695 (epoch 2.25)  loss 1.1940  train WP 0.6189  mask loss 0.189  lr 8.41e-05  616k rows/s  training time left 5 min
+[23:29:00] validation at step 17000: WP 0.67792 on scored rows (t0 0.67511, t1 0.68073), 0.49601 on all rows, is_scored AUC 0.923  [9 s]
+[23:29:05] step 17100/22695 (epoch 2.26)  loss 1.2188  train WP 0.6037  mask loss 0.162  lr 8.17e-05  607k rows/s  training time left 5 min
+[23:29:10] step 17200/22695 (epoch 2.27)  loss 1.2549  train WP 0.5882  mask loss 0.172  lr 7.93e-05  617k rows/s  training time left 5 min
+[23:29:15] step 17300/22695 (epoch 2.29)  loss 1.1726  train WP 0.6116  mask loss 0.212  lr 7.69e-05  627k rows/s  training time left 5 min
+[23:29:20] step 17400/22695 (epoch 2.30)  loss 1.2351  train WP 0.6063  mask loss 0.145  lr 7.46e-05  624k rows/s  training time left 5 min
+[23:29:26] step 17500/22695 (epoch 2.31)  loss 1.1913  train WP 0.5932  mask loss 0.177  lr 7.23e-05  621k rows/s  training time left 4 min
+[23:29:31] step 17600/22695 (epoch 2.33)  loss 1.2403  train WP 0.5752  mask loss 0.184  lr 7.00e-05  602k rows/s  training time left 5 min
+[23:29:36] step 17700/22695 (epoch 2.34)  loss 1.2273  train WP 0.5912  mask loss 0.165  lr 6.77e-05  616k rows/s  training time left 4 min
+[23:29:41] step 17800/22695 (epoch 2.35)  loss 1.2380  train WP 0.5838  mask loss 0.175  lr 6.55e-05  610k rows/s  training time left 4 min
+[23:29:46] step 17900/22695 (epoch 2.37)  loss 1.1800  train WP 0.6071  mask loss 0.183  lr 6.34e-05  613k rows/s  training time left 4 min
+[23:29:52] step 18000/22695 (epoch 2.38)  loss 1.1932  train WP 0.6103  mask loss 0.176  lr 6.13e-05  606k rows/s  training time left 4 min
+[23:30:01] validation at step 18000: WP 0.67653 on scored rows (t0 0.67378, t1 0.67928), 0.49486 on all rows, is_scored AUC 0.924  [9 s]
+[23:30:06] step 18100/22695 (epoch 2.39)  loss 1.1646  train WP 0.6020  mask loss 0.181  lr 5.92e-05  608k rows/s  training time left 4 min
+[23:30:11] step 18200/22695 (epoch 2.41)  loss 1.1787  train WP 0.6140  mask loss 0.152  lr 5.71e-05  617k rows/s  training time left 4 min
+[23:30:16] step 18300/22695 (epoch 2.42)  loss 1.1652  train WP 0.6111  mask loss 0.119  lr 5.51e-05  625k rows/s  training time left 4 min
+[23:30:21] step 18400/22695 (epoch 2.43)  loss 1.1948  train WP 0.6146  mask loss 0.151  lr 5.32e-05  625k rows/s  training time left 4 min
+[23:30:26] step 18500/22695 (epoch 2.45)  loss 1.1652  train WP 0.6138  mask loss 0.212  lr 5.12e-05  620k rows/s  training time left 4 min
+[23:30:32] step 18600/22695 (epoch 2.46)  loss 1.1983  train WP 0.5921  mask loss 0.214  lr 4.93e-05  607k rows/s  training time left 4 min
+[23:30:37] step 18700/22695 (epoch 2.47)  loss 1.1430  train WP 0.6185  mask loss 0.158  lr 4.75e-05  615k rows/s  training time left 3 min
+[23:30:42] step 18800/22695 (epoch 2.49)  loss 1.1865  train WP 0.6205  mask loss 0.186  lr 4.57e-05  619k rows/s  training time left 3 min
+[23:30:47] step 18900/22695 (epoch 2.50)  loss 1.2260  train WP 0.5843  mask loss 0.168  lr 4.39e-05  612k rows/s  training time left 3 min
+[23:30:52] step 19000/22695 (epoch 2.51)  loss 1.2305  train WP 0.5860  mask loss 0.233  lr 4.22e-05  618k rows/s  training time left 3 min
+[23:31:01] validation at step 19000: WP 0.67788 on scored rows (t0 0.67543, t1 0.68034), 0.49635 on all rows, is_scored AUC 0.924  [9 s]
+[23:31:07] step 19100/22695 (epoch 2.52)  loss 1.1997  train WP 0.6141  mask loss 0.158  lr 4.05e-05  607k rows/s  training time left 3 min
+[23:31:12] step 19200/22695 (epoch 2.54)  loss 1.2592  train WP 0.5799  mask loss 0.158  lr 3.89e-05  620k rows/s  training time left 3 min
+[23:31:17] step 19300/22695 (epoch 2.55)  loss 1.2262  train WP 0.5975  mask loss 0.152  lr 3.73e-05  629k rows/s  training time left 3 min
+[23:31:22] step 19400/22695 (epoch 2.56)  loss 1.1684  train WP 0.6166  mask loss 0.140  lr 3.57e-05  620k rows/s  training time left 3 min
+[23:31:27] step 19500/22695 (epoch 2.58)  loss 1.1962  train WP 0.6223  mask loss 0.196  lr 3.42e-05  616k rows/s  training time left 3 min
+[23:31:32] step 19600/22695 (epoch 2.59)  loss 1.2330  train WP 0.5905  mask loss 0.172  lr 3.27e-05  615k rows/s  training time left 3 min
+[23:31:38] step 19700/22695 (epoch 2.60)  loss 1.2399  train WP 0.5777  mask loss 0.158  lr 3.13e-05  615k rows/s  training time left 3 min
+[23:31:43] step 19800/22695 (epoch 2.62)  loss 1.2279  train WP 0.6029  mask loss 0.179  lr 2.99e-05  614k rows/s  training time left 3 min
+[23:31:48] step 19900/22695 (epoch 2.63)  loss 1.2297  train WP 0.6013  mask loss 0.195  lr 2.86e-05  612k rows/s  training time left 2 min
+[23:31:53] step 20000/22695 (epoch 2.64)  loss 1.2026  train WP 0.6038  mask loss 0.172  lr 2.73e-05  616k rows/s  training time left 2 min
+[23:32:02] validation at step 20000: WP 0.67749 on scored rows (t0 0.67472, t1 0.68026), 0.49676 on all rows, is_scored AUC 0.924  [9 s]
+[23:32:07] step 20100/22695 (epoch 2.66)  loss 1.2297  train WP 0.5827  mask loss 0.179  lr 2.61e-05  603k rows/s  training time left 2 min
+[23:32:13] step 20200/22695 (epoch 2.67)  loss 1.1882  train WP 0.6208  mask loss 0.154  lr 2.49e-05  616k rows/s  training time left 2 min
+[23:32:18] step 20300/22695 (epoch 2.68)  loss 1.1345  train WP 0.6283  mask loss 0.170  lr 2.37e-05  621k rows/s  training time left 2 min
+[23:32:23] step 20400/22695 (epoch 2.70)  loss 1.1171  train WP 0.6316  mask loss 0.198  lr 2.26e-05  618k rows/s  training time left 2 min
+[23:32:28] step 20500/22695 (epoch 2.71)  loss 1.2179  train WP 0.5892  mask loss 0.202  lr 2.15e-05  617k rows/s  training time left 2 min
+[23:32:33] step 20600/22695 (epoch 2.72)  loss 1.1634  train WP 0.6296  mask loss 0.153  lr 2.05e-05  618k rows/s  training time left 2 min
+[23:32:38] step 20700/22695 (epoch 2.74)  loss 1.1952  train WP 0.6033  mask loss 0.185  lr 1.95e-05  616k rows/s  training time left 2 min
+[23:32:44] step 20800/22695 (epoch 2.75)  loss 1.1293  train WP 0.6116  mask loss 0.185  lr 1.86e-05  612k rows/s  training time left 2 min
+[23:32:49] step 20900/22695 (epoch 2.76)  loss 1.2239  train WP 0.6065  mask loss 0.191  lr 1.77e-05  614k rows/s  training time left 2 min
+[23:32:54] step 21000/22695 (epoch 2.78)  loss 1.1836  train WP 0.6120  mask loss 0.142  lr 1.69e-05  621k rows/s  training time left 1 min
+[23:33:03] validation at step 21000: WP 0.67713 on scored rows (t0 0.67460, t1 0.67966), 0.49632 on all rows, is_scored AUC 0.924  [9 s]
+[23:33:08] step 21100/22695 (epoch 2.79)  loss 1.1657  train WP 0.5986  mask loss 0.156  lr 1.61e-05  606k rows/s  training time left 1 min
+[23:33:13] step 21200/22695 (epoch 2.80)  loss 1.2084  train WP 0.5963  mask loss 0.172  lr 1.54e-05  617k rows/s  training time left 1 min
+[23:33:18] step 21300/22695 (epoch 2.82)  loss 1.1939  train WP 0.5993  mask loss 0.164  lr 1.47e-05  623k rows/s  training time left 1 min
+[23:33:24] step 21400/22695 (epoch 2.83)  loss 1.2497  train WP 0.6063  mask loss 0.156  lr 1.40e-05  623k rows/s  training time left 1 min
+[23:33:29] step 21500/22695 (epoch 2.84)  loss 1.1441  train WP 0.6225  mask loss 0.176  lr 1.34e-05  615k rows/s  training time left 1 min
+[23:33:34] step 21600/22695 (epoch 2.86)  loss 1.1481  train WP 0.6333  mask loss 0.164  lr 1.29e-05  614k rows/s  training time left 1 min
+[23:33:39] step 21700/22695 (epoch 2.87)  loss 1.1886  train WP 0.6078  mask loss 0.221  lr 1.24e-05  614k rows/s  training time left 1 min
+[23:33:44] step 21800/22695 (epoch 2.88)  loss 1.2420  train WP 0.5840  mask loss 0.168  lr 1.19e-05  614k rows/s  training time left 1 min
+[23:33:50] step 21900/22695 (epoch 2.89)  loss 1.1589  train WP 0.6167  mask loss 0.163  lr 1.15e-05  618k rows/s  training time left 1 min
+[23:33:55] step 22000/22695 (epoch 2.91)  loss 1.1949  train WP 0.6034  mask loss 0.175  lr 1.12e-05  613k rows/s  training time left 1 min
+[23:34:04] validation at step 22000: WP 0.67714 on scored rows (t0 0.67456, t1 0.67972), 0.49644 on all rows, is_scored AUC 0.924  [9 s]
+[23:34:09] step 22100/22695 (epoch 2.92)  loss 1.2202  train WP 0.5959  mask loss 0.154  lr 1.09e-05  602k rows/s  training time left 1 min
+[23:34:14] step 22200/22695 (epoch 2.93)  loss 1.2384  train WP 0.5992  mask loss 0.168  lr 1.06e-05  612k rows/s  training time left 0 min
+[23:34:19] step 22300/22695 (epoch 2.95)  loss 1.2566  train WP 0.5943  mask loss 0.191  lr 1.04e-05  624k rows/s  training time left 0 min
+[23:34:24] step 22400/22695 (epoch 2.96)  loss 1.2113  train WP 0.6070  mask loss 0.171  lr 1.02e-05  619k rows/s  training time left 0 min
+[23:34:30] step 22500/22695 (epoch 2.97)  loss 1.2252  train WP 0.5986  mask loss 0.189  lr 1.01e-05  622k rows/s  training time left 0 min
+[23:34:35] step 22600/22695 (epoch 2.99)  loss 1.2393  train WP 0.5685  mask loss 0.176  lr 1.00e-05  611k rows/s  training time left 0 min
+[23:34:40] step 22695/22695 (epoch 3.00)  loss 1.2353  train WP 0.5893  mask loss 0.144  lr 1.00e-05  605k rows/s  training time left 0 min
+[23:34:49] validation at step 22695: WP 0.67735 on scored rows (t0 0.67479, t1 0.67992), 0.49657 on all rows, is_scored AUC 0.924  [9 s]
+[23:34:49] packaging runs\fair_2x192_fold0\best.pt (step 9000, validation WP 0.67857)
+[23:34:49] wrote runs\fair_2x192_fold0\submission.zip (1.49 MB of the 20 MB limit)
+[23:34:53] solution.py vs PyTorch on one 20,000-row sequence: max |difference| = 8.96e-06
+[23:34:56] inference: 24.7 us/row -> 16 min for the 39.4M-row test set on this machine (limit 60 min on the scorer's single vCPU)
+[23:34:57] baseline.onnx here: 31.4 us/row, so this model needs 0.79x the baseline's time. The scorer's CPU is unknown; staying near 1x is the safe choice.
